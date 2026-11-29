@@ -494,14 +494,16 @@
    "rec": "8-3",
    "pf": "1478.04",
    "ap": "73-48",
-   "since": "2020",
+   "since": "2019",
    "titles": 0,
    "past": [
     "LaPorta Potty (2025, 10-4)",
     "Fire Sale (2024, third place)",
     "Live Laugh LaPorta (2023, third place)",
     "Fuck Nick Folk (2022)",
-    "Passion of the Clitoris (2021)"
+    "Passion of the Clitoris (2021)",
+    "Pattys Pub (2020)",
+    "The worst biggest wiener (2019, as ThrockMorton515)"
    ],
    "w7": "vs. Trevor Have I Ever · Picken Weiners 76% favorite (by 22) · live 63.16-34.10 after Friday",
    "inj": [
@@ -631,9 +633,11 @@
    "rec": "6-5",
    "pf": "1240.72",
    "ap": "50-71",
-   "since": "2026",
+   "since": "2025",
    "titles": 0,
-   "past": [],
+   "past": [
+    "Name Under Construction (2025, 5-9, as bucaneer50)"
+   ],
    "w7": "vs. Hurts So Good · Hurts So Good 96% favorite (by 53) · live 38.92-90.30 after Friday",
    "inj": [
     "Jeremiyah Love (IR)",
@@ -679,12 +683,16 @@
    "rec": "3-8",
    "pf": "1070.04",
    "ap": "28-93",
-   "since": "2023",
+   "since": "2019",
    "titles": 0,
    "past": [
     "I'm Not Worthy! (2025, 5-9)",
     "My Purdy Average Team (2024, 4-10)",
-    "Not the Sacko (2023, 5-9)"
+    "Not the Sacko (2023, 5-9)",
+    "Kareem Pie Surprise (2022, 8-6, as Besch42)",
+    "Kareem Pie Surprise (2021, runner-up, as Besch42)",
+    "Marky Mark's Funky Bunch (2020, as Besch42)",
+    "Saved By Le Bell (2019, runner-up, as Besch42)"
    ],
    "w7": "vs. Young Love Hunters · Prepetente is the GOAT! 67% favorite (by 14) · live 9.50-23.72 after Friday",
    "inj": [
@@ -1100,7 +1108,7 @@
     "2021",
     "TotesMagoat",
     "Taylor (&) Swift",
-    "Besch42",
+    "Marco_Polo",
     "GoFantYourself"
    ],
    [
@@ -1114,7 +1122,7 @@
     "2019",
     "superdog91",
     "50 Shades of RAE",
-    "Besch42",
+    "Marco_Polo",
     "ChuckJ10"
    ]
   ],
@@ -1129,11 +1137,15 @@
    ],
    [
     "The Bottom",
-    "G8rDuc went 1-12 in 2020 and 1-13 in 2023. He's 23-84 all time and has never made the playoffs."
+    "G8rDuc went 1-12 in 2020 and 1-13 in 2023. He's 24-83 all time and has never made the playoffs."
    ],
    [
-    "Same Name, Same Result",
-    "LAWRENCEndORDER (2022) and NixInTheStix (2023) both named their team \"Wilson is a flop\" and both went home after one season."
+    "Same Guy, Same Result",
+    "BeauBeau86 (2019-20), GoFantYourself (2021), LAWRENCEndORDER (2022) and NixInTheStix (2023) were all one manager. He changed his username four times and named the team \"Wilson is a flop\" two years running. Then he left."
+   ],
+   [
+    "Besch42 Is Marco_Polo",
+    "Marco_Polo played 2019-2022 as Besch42, made the playoffs all four years and lost the final in 2019 and 2021. Since the name change: 0 playoff trips."
    ],
    [
     "Fire Sale",
@@ -1151,31 +1163,37 @@
     "superdog91",
     "80-27",
     "3",
+    "7"
+   ],
+   [
+    "Bill_Buttlicker",
+    "66-41",
+    "0",
     "5"
    ],
    [
     "ChuckJ10",
     "64-43",
     "0",
-    "0"
-   ],
-   [
-    "Bill_Buttlicker",
-    "59-35",
-    "0",
-    "0"
+    "7"
    ],
    [
     "MakeItRains",
     "58-49",
     "0",
-    "0"
+    "5"
    ],
    [
     "BertDirty",
-    "52-55",
+    "51-56",
     "0",
-    "1"
+    "2"
+   ],
+   [
+    "Marco_Polo",
+    "49-58",
+    "0",
+    "4"
    ],
    [
     "RedDevil904",
@@ -1187,29 +1205,23 @@
     "RobMeyers",
     "38-69",
     "0",
-    "0"
+    "2"
    ],
    [
     "G8rDuc",
-    "23-84",
+    "24-83",
     "0",
     "0"
    ],
    [
-    "Marco_Polo",
-    "17-36",
+    "Buccaneer51",
+    "11-14",
     "0",
     "0"
    ],
    [
     "BeatULikeABoss",
     "4-21",
-    "0",
-    "0"
-   ],
-   [
-    "Buccaneer51",
-    "6-5",
     "0",
     "0"
    ]
@@ -1255,14 +1267,14 @@
       "80-27"
      ],
      [
+      "Bill_Buttlicker",
+      "66 wins",
+      "66-41 (2019 as ThrockMorton515)"
+     ],
+     [
       "ChuckJ10",
       "64 wins",
       "64-43"
-     ],
-     [
-      "Bill_Buttlicker",
-      "59 wins",
-      "59-35 (since 2020)"
      ],
      [
       "MakeItRains",
@@ -1277,8 +1289,8 @@
     "rows": [
      [
       "G8rDuc",
-      "84 losses",
-      "23-84"
+      "83 losses",
+      "24-83"
      ],
      [
       "RobMeyers",
@@ -1291,14 +1303,14 @@
       "44-63"
      ],
      [
-      "BertDirty",
-      "55 losses",
-      "52-55"
+      "Marco_Polo",
+      "58 losses",
+      "49-58 (incl. 2019-22 as Besch42)"
      ],
      [
-      "MakeItRains",
-      "49 losses",
-      "58-49"
+      "BertDirty",
+      "56 losses",
+      "51-56"
      ]
     ]
    },
@@ -1390,8 +1402,8 @@
      ],
      [
       "Bill_Buttlicker",
-      "4",
-      "Since 2020"
+      "5",
+      "2019, then 2022-2025"
      ]
     ]
    },
@@ -1410,14 +1422,14 @@
       "Eight seasons"
      ],
      [
-      "Marco_Polo",
-      "0",
-      "Four seasons"
-     ],
-     [
       "BeatULikeABoss",
       "0",
       "Two seasons"
+     ],
+     [
+      "Buccaneer51",
+      "0",
+      "Two seasons (2025 as bucaneer50)"
      ],
      [
       "RobMeyers",
@@ -1441,7 +1453,7 @@
    {
     "t": "The Lifer",
     "w": "G8rDuc",
-    "why": "23-84. Eight seasons. Zero playoff trips. Still shows up every year. Respect."
+    "why": "24-83. Eight seasons. Zero playoff trips. Still shows up every year. Respect."
    },
    {
     "t": "The 0-77",
@@ -1818,8 +1830,16 @@
  },
  "th": {
   "note": "Every trade in Sleeper history, 2019 through 2025, graded by what each side actually got. Value = PPR fantasy points each player scored from the day of the trade through Week 11 of 2026. Picks count the player who was actually drafted with that pick, from his rookie year on. It measures production, not trade value today: a 2025 rookie hasn't had time to catch up to a five-year vet.",
-  "ledgerNote": "Graded trades only. Net = points received minus points sent, added up across every trade. Former managers in italics.",
+  "ledgerNote": "Graded trades only. Net = points received minus points sent, added up across every trade. Former managers in italics. Old usernames are rolled into the manager's current name: ThrockMorton515 is Bill_Buttlicker, Besch42 is Marco_Polo, bucaneer50 is Buccaneer51, and BeauBeau86 also covers GoFantYourself and LAWRENCEndORDER.",
   "ledger": [
+   [
+    "Bill_Buttlicker",
+    62,
+    28,
+    31,
+    2365.5,
+    1
+   ],
    [
     "Scubastanky",
     27,
@@ -1827,14 +1847,6 @@
     12,
     2289.0,
     0
-   ],
-   [
-    "Bill_Buttlicker",
-    60,
-    27,
-    30,
-    2243.3,
-    1
    ],
    [
     "ChuckJ10",
@@ -1853,14 +1865,6 @@
     1
    ],
    [
-    "LAWRENCEndORDER",
-    1,
-    1,
-    0,
-    625.6,
-    0
-   ],
-   [
     "JeremyVaughn20",
     2,
     2,
@@ -1877,22 +1881,6 @@
     0
    ],
    [
-    "Marco_Polo",
-    11,
-    5,
-    4,
-    128.4,
-    1
-   ],
-   [
-    "ThrockMorton515",
-    2,
-    1,
-    1,
-    122.2,
-    0
-   ],
-   [
     "BeatULikeABoss",
     6,
     2,
@@ -1901,12 +1889,12 @@
     1
    ],
    [
-    "bucaneer50",
+    "Buccaneer51",
     3,
     0,
     2,
     -190.6,
-    0
+    1
    ],
    [
     "RedDevil904",
@@ -1915,14 +1903,6 @@
     25,
     -286.6,
     1
-   ],
-   [
-    "GoFantYourself",
-    4,
-    1,
-    3,
-    -658.0,
-    0
    ],
    [
     "G8rDuc",
@@ -1941,20 +1921,20 @@
     1
    ],
    [
-    "BeauBeau86",
-    1,
-    0,
-    1,
-    -927.7,
-    0
-   ],
-   [
     "RobMeyers",
     5,
     2,
     3,
     -934.3,
     1
+   ],
+   [
+    "BeauBeau86",
+    6,
+    2,
+    4,
+    -960.1,
+    0
    ],
    [
     "MakeItRains",
@@ -1965,12 +1945,12 @@
     1
    ],
    [
-    "Besch42",
+    "Marco_Polo",
+    19,
+    9,
     8,
-    4,
-    4,
-    -1508.2,
-    0
+    -1379.8,
+    1
    ],
    [
     "superdog91",
@@ -2010,7 +1990,7 @@
    {
     "i": 50,
     "t": "Amon-Ra for Spare Parts",
-    "take": "TotesMagoat got Amon-Ra St. Brown from Besch42 for Mecole Hardman Jr. and Quintez Cephus. St. Brown has 1,656.0 points since. Four months later, Besch42 lost the 2021 final to TotesMagoat. He'd handed him the WR1 himself."
+    "take": "TotesMagoat got Amon-Ra St. Brown from Besch42 (now Marco_Polo) for Mecole Hardman Jr. and Quintez Cephus. St. Brown has 1,656.0 points since. Four months later, Besch42 lost the 2021 final to TotesMagoat. He'd handed him the WR1 himself."
    },
    {
     "i": 33,
