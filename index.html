@@ -417,8 +417,9 @@ details.thyr .grid{margin-top:14px}
 /* wire bulletins */
 .bulletins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .bul{background:linear-gradient(180deg,#201810,var(--panel));border:1px solid var(--line);border-top:3px double var(--brass);padding:12px 14px 14px;min-width:0}
-.bul .bh{display:flex;justify-content:space-between;gap:8px;font-weight:800;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--brass);border-bottom:1px dotted var(--sign);padding-bottom:6px;margin-bottom:8px}
+.bul .bh{display:flex;justify-content:flex-start;gap:8px;font-weight:800;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--brass);border-bottom:1px dotted var(--sign);padding-bottom:6px;margin-bottom:8px}
 .bul .bh a{color:var(--dim);text-decoration:none}.bul .bh a:hover{color:var(--red)}
+.bul h3{margin:0 0 6px;font-size:21px;line-height:1.1;color:var(--fg)}
 .bul p{margin:0;font-size:14px;color:var(--soft)}
 /* members wall */
 .wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
@@ -540,7 +541,7 @@ tr.file>td{background:var(--deep)!important;padding:0}
     var h='<div class="lead"><article class="hero"><div class="kicker">'+esc(lead.kicker)+'</div><h1>'+esc(lead.title)+'</h1>'+byline(lead.by)+'<p class="dek">'+esc(lead.dek)+'</p><a class="more" href="#story-'+lead.id+'">Read the full story →</a></article>';
     h+='<aside class="rail"><div class="rt">More top stories</div>'+s.slice(1).map(function(x){return '<a href="#story-'+x.id+'"><div><div class="kicker">'+esc(x.kicker)+'</div><h3>'+esc(x.title)+'</h3>'+byline(x.by,1)+'</div><span class="arw" aria-hidden="true">→</span></a>';}).join("")+'</aside></div>';
     if(D.picks&&D.picks.items&&D.picks.items.length) h+='<div class="sec">'+head("The Weekly Report",D.picks.sub||("This week's three shows · Week "+D.week))+'<div class="posters">'+D.picks.items.map(poster).join("")+'</div></div>';
-    h+='<div class="sec">'+head("Off the Wire","Bulletins from the front desk")+'<div class="bulletins">'+D.wire.map(function(w,i){return '<div class="bul"><div class="bh"><span>Bulletin '+(i<9?'0':'')+(i+1)+'</span><a href="'+esc(w.url)+'" target="_blank" rel="noopener">'+esc(w.src)+'</a></div><p>'+esc(w.t)+'</p></div>';}).join("")+'</div></div>';
+    h+='<div class="sec">'+head("Off the Wire","Bulletins from the front desk")+'<div class="bulletins">'+D.wire.map(function(w,i){return '<div class="bul"><div class="bh"><a href="'+esc(w.url)+'" target="_blank" rel="noopener">'+esc(w.src)+'</a></div>'+(w.h?'<h3>'+esc(w.h)+'</h3>':'')+'<p>'+esc(w.t)+'</p></div>';}).join("")+'</div></div>';
     if(D.columns&&D.columns.length) h+='<div class="sec">'+head("From the Desk","Opinion & the rumor mill",["The Desk","#opinion"])+'<div class="wall">'+D.columns.map(frame).join("")+'</div></div>';
     h+='<div class="sec twocol"><div>'+head("Standings","Top six make it · dashed line is the cut")+'<div class="board">'+standingsTable()+'</div></div>'+(D.proj?'<div>'+head("Projected Playoffs",D.proj.sub||"")+'<div class="board">'+projTable()+'</div></div>':'')+'</div>';
     return h;
