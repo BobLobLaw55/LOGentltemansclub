@@ -1,5 +1,5 @@
 {
- "updated": "Friday, Dec 4, 2026 · 7:30 AM ET",
+ "updated": "Saturday, Dec 5, 2026 · 7:30 AM ET",
  "week": 13,
  "ticker": [
   [
@@ -41,69 +41,95 @@
  ],
  "wire": [
   {
-   "h": "Chiefs 17, Rams 10",
-   "t": "Kenneth Walker III scored the winning fourth-quarter touchdown and finished with 19.00 for Ceedees ships coming! 🏆. Patrick Mahomes threw for 315 yards, no touchdowns and two interceptions: 13.20 for Picken Weiners. Josh Downs (8 catches, 86 yards) scored 16.60 and Travis Kelce 7.40 for Hanging with Hernandez. Rashee Rice 9.20, Kyren Williams 2.50 (four carries) and the Rams D/ST 5.00 for Mean Machine. Blake Corum ran for 107 yards, 14.00 for Hurts So Good.",
-   "src": "ESPN",
-   "url": "https://www.espn.com/nfl/game/_/gameId/401873096"
-  },
-  {
-   "h": "Tuten sits again",
-   "t": "Bhayshul Tuten (ankle/foot) didn't practice Wednesday or Thursday and missed Week 12 with the same injury. He's in the Picken Weiners FLEX as of Friday morning, with George Kittle (13.47 a game, not on San Francisco's injury report) on the bench. Brenton Strange (concussion protocol), starting at tight end for Mean Machine, also sat both days. Jacksonville plays at Chicago at 1 PM Sunday.",
-   "src": "Jaguars Wire / Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/one-change-made-jaguars-vs-014035316.html"
-  },
-  {
-   "h": "Evans and Deebo sit twice",
-   "t": "Mike Evans (Achilles tendinitis) missed Wednesday and Thursday; in Week 12 he sat Wednesday, was limited Thursday and Friday and played. He's in the Mean Machine FLEX. Deebo Samuel Sr. (shoulder, Hurts So Good) didn't practice either day. Christian McCaffrey sat Wednesday for rest and was a full participant Thursday; he starts for Lemon Squeezy.",
-   "src": "Niners Wire / Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/mike-evanss-week-13-status-232049201.html"
-  },
-  {
-   "h": "Harvey full again",
-   "t": "RJ Harvey was a full participant for the second straight day Thursday. Denver hasn't officially activated him from IR yet and Sleeper still lists him there; he's in the I Believe in Love lineup. Every Bronco on the active roster practiced in full, which covers Jonah Coleman (Lemon Squeezy) and Pat Bryant (50 Shades of Rae).",
-   "src": "Denver Broncos",
-   "url": "https://www.denverbroncos.com/news/injuryreport/injury-report-all-broncos-on-active-roster-practice-as-full-participants-ahead-of-week-13-game-vs-dolphins"
-  },
-  {
-   "h": "Pollard's Thursday off",
-   "t": "Tony Pollard didn't practice Thursday for a non-injury reason. Tennessee has been giving him Thursdays off for weeks and he's in no danger of missing Sunday. He starts at running back for Ceedees ships coming! 🏆.",
-   "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/tony-pollard-receives-day-off-214354768.html"
-  },
-  {
-   "h": "Nabers, Cook sit Thursday",
-   "t": "Malik Nabers (heel, Lemon Squeezy) and James Cook III (illness, Trevor Have I Ever) were listed as non-participants on the league's Thursday report. Both are in their lineups. Cam Skattebo (I Believe in Love bench) and Chimere Dike (Hurts So Good) also sat.",
+   "h": "Tuten out, still in the FLEX",
+   "t": "Jacksonville ruled Bhayshul Tuten (ankle) out for Sunday at Chicago. As of Saturday morning he's still in the Picken Weiners FLEX, and George Kittle (14.51 a game, no injury designation) is still on the bench. Lineups lock at each player's kickoff, so Bill_Buttlicker has until 1 PM Sunday.",
    "src": "NFL.com",
    "url": "https://www.nfl.com/injuries/league/2026/reg13"
   },
   {
-   "h": "Byes and IR cleared out",
-   "t": "Every Week 13 lineup is now free of bye-week and IR starters except RJ Harvey, who's waiting on activation. Marco_Polo benched Mark Andrews for Mike Gesicki, RedDevil904 benched Dallas Goedert for Tucker Kraft, and G8rDuc moved Kenny Gainwell to IR and started Kyle Monangai.",
-   "src": "League matchups",
-   "url": "https://sleeper.com/leagues/1313296545755435008"
+   "h": "Strange out, still at tight end",
+   "t": "Brenton Strange (concussion) is out for Jacksonville too. He's the starting tight end for Mean Machine, which trails I Believe in Love by 5.7 in the projection with the last playoff spot on the line.",
+   "src": "NFL.com",
+   "url": "https://www.nfl.com/injuries/league/2026/reg13"
   },
   {
-   "h": "Hull, 34 seconds",
-   "t": "During Thursday night's game G8rDuc added Evan Hull, then dropped him 34 seconds later for Harrison Wallace III. Buccaneer51 dropped Andrei Iosivas Thursday afternoon, a day after adding him.",
+   "h": "Deebo, Dike, Skattebo out",
+   "t": "Deebo Samuel Sr. and Chimere Dike were ruled out. Both are on the Hurts So Good bench as of Saturday; Greg Dulcich and Darren Waller are in the FLEX. Cam Skattebo (out) is on the I Believe in Love bench.",
+   "src": "NFL.com",
+   "url": "https://www.nfl.com/injuries/league/2026/reg13"
+  },
+  {
+   "h": "Questionable starters",
+   "t": "Listed questionable and in a lineup: Mike Evans, Joe Burrow and Josh Jacobs (Mean Machine), Malik Nabers and David Njoku (Lemon Squeezy), Christian Watson (50 Shades of Rae), Tee Higgins (Chubb So Big I Waddle), Michael Pittman Jr. (Hurts So Good), DeVonta Smith (Hanging with Hernandez), Carnell Tate (Prepetente is the GOAT!) and Matthew Golden (Trevor Have I Ever).",
+   "src": "NFL.com",
+   "url": "https://www.nfl.com/injuries/league/2026/reg13"
+  },
+  {
+   "h": "Harvey questionable, still IR",
+   "t": "Denver listed RJ Harvey as questionable. Sleeper still has him on IR Saturday morning, and he's in the I Believe in Love FLEX. If Denver doesn't activate him, that's a zero.",
+   "src": "NFL.com",
+   "url": "https://www.nfl.com/injuries/league/2026/reg13"
+  },
+  {
+   "h": "Cook clears",
+   "t": "James Cook III carries no game designation for Sunday after sitting Thursday. He starts for Trevor Have I Ever.",
+   "src": "NFL.com",
+   "url": "https://www.nfl.com/injuries/league/2026/reg13"
+  },
+  {
+   "h": "Chiefs 17, Rams 10",
+   "t": "Kenneth Walker III's 5-yard touchdown run in the fourth quarter won it: 19.00 for Ceedees ships coming! 🏆. Patrick Mahomes threw for 315 yards and two interceptions, 13.20 for Picken Weiners. Josh Downs had 8 catches for 86 yards (16.60, Hanging with Hernandez) and Blake Corum 107 rushing yards (14.00, Hurts So Good).",
+   "src": "ESPN",
+   "url": "https://www.espn.com/nfl/game/_/gameId/401873096"
+  },
+  {
+   "h": "Quiet since Thursday",
+   "t": "No adds, drops or trades since G8rDuc's 34-second Evan Hull experience Thursday night. Every lineup move since then has been a lineup move, not a roster move.",
    "src": "League transactions",
    "url": "https://sleeper.com/leagues/1313296545755435008"
   }
  ],
  "stories": [
   {
-   "id": "fri1204",
-   "kicker": "Friday Lineup Check",
+   "id": "sat1205",
+   "kicker": "Saturday Lineup Check",
    "by": "tre",
-   "title": "Mahomes threw two picks. Now Bhayshul Tuten is in the FLEX after two missed practices.",
-   "dek": "Chiefs 17, Rams 10. Patrick Mahomes scored 13.20 for Picken Weiners, the line against Prepetente is the GOAT! fell from 40.2 to 21.9, and the commissioner has a running back who hasn't practiced all week in his lineup.",
+   "title": "Bhayshul Tuten is officially out. He's still in the Picken Weiners FLEX.",
+   "dek": "Jacksonville ruled him out Friday. George Kittle, 14.51 a game, is healthy and on the bench. That swap turns a 15.4-point line into 30.0.",
    "body": [
-    "Everybody else cleaned up. Marco_Polo finally benched Mark Andrews. RedDevil904 got Dallas Goedert out of the FLEX and put Tucker Kraft in. G8rDuc moved Kenny Gainwell to IR. Every lineup in this league is free of bye-week and IR starters, except RJ Harvey, who is waiting on a Denver activation that everyone expects. So naturally the commissioner is the one with the problem this morning.",
-    "Bhayshul Tuten is in the Picken Weiners FLEX. Tuten has an ankle and foot injury. He missed Week 12 with it. He didn't practice Wednesday. He didn't practice Thursday. Jacksonville's coach said they'd know more Friday. George Kittle, 13.47 a game, is healthy, isn't on San Francisco's injury report, and is on Bill_Buttlicker's bench. When Tuten plays he's good, 15.58 a game. That's the word that matters: when.",
-    "Then there was Thursday night. Chiefs 17, Rams 10, and Patrick Mahomes threw for 315 yards with no touchdowns and two interceptions. That's 13.20. Over his last two games Mahomes has 7.16 and 13.20. Cam Ward is on the bench again and plays the Commanders on Sunday. Ward's last four, all on the bench: 27.26, 20.14, 23.22, 25.42. I said Thursday it was a coin flip. The coin landed on its edge and rolled into a sewer.",
-    "Here's the damage, and it isn't fatal. Picken Weiners was a 40.2-point favorite over Prepetente is the GOAT! on Thursday morning. With Mahomes in at 13.20 and Tuten counted at half, it's 21.9 and 76%. Picken Weiners is still in the playoffs in all 20,000 simulations, average seed 3.4. Losing this game costs seeding, not a season. But this is the last real week to practice the lineup you'll use when it costs a season.",
-    "Around the league from Thursday: Kenneth Walker III ran in the winning touchdown and scored 19.00 for Ceedees ships coming! 🏆, which trails Hanging with Hernandez 24.00 to 19.00 because Josh Downs caught eight balls for 16.60. Blake Corum ran for 107 yards and 14.00 for Hurts So Good. Mean Machine got 16.70 out of three starters: Rashee Rice 9.20, Kyren Williams 2.50 on four carries, the Rams D/ST 5.00.",
-    "That's why the most important game this weekend just became a coin flip. Mean Machine against I Believe in Love was a 17.4-point line on Thursday. It's 0.4 now, 110.6 to 110.2, with Brenton Strange (concussion protocol) and Mike Evans (Achilles) both sitting out two practices and still in BertDirty's lineup. Mean Machine went from 71% to 62% for the last playoff spot. Hurts So Good is up to 29%. I Believe in Love is 9%.",
-    "Bill_Buttlicker, the Jaguars and Bears kick off at 1 PM Sunday. You have until then. Kittle is right there. Make the call before the game makes it for you."
+    "I asked nicely on Friday. Now I'm asking like a linebacker. Bhayshul Tuten didn't practice Wednesday, didn't practice Thursday, and on Friday Jacksonville made it official: out for Sunday at Chicago. As of Saturday morning he's still sitting in a FLEX slot for Picken Weiners, projecting to score exactly what he scored in Week 12. Zero.",
+    "George Kittle is on Bill_Buttlicker's bench. He's averaging 14.51 a game this season and he isn't on San Francisco's injury report. This isn't a hunch or a matchup call. It's a dead slot and a live tight end, and the commissioner owns both of them.",
+    "Here's the math. With Tuten at zero, Picken Weiners projects 115.9 to 100.5 over Prepetente is the GOAT!, a 15.4-point line and 69% to win. Put Kittle in and it's 130.4, a 30.0-point line and 83%. Patrick Mahomes' 13.20 is already banked and can't be fixed. This can.",
+    "And it's not just the commissioner. Brenton Strange is out too, and he's still the starting tight end for Mean Machine, which is fighting I Believe in Love for the last playoff spot. BertDirty has a better excuse than Bill_Buttlicker, which is not a compliment to either of them.",
+    "Credit where it's due: MakeItRains got Deebo Samuel Sr. and Chimere Dike out of the Hurts So Good lineup before Friday's report made it official. That's how you manage a roster in December. Lineups lock at kickoff. Tuten's game is at 1 PM Sunday. Fix it."
+   ]
+  },
+  {
+   "id": "sat1205b",
+   "kicker": "Playoff Math",
+   "by": "gary",
+   "title": "Ivana rebuilt the model. Mean Machine is 64%, and I Believe in Love is favored on Sunday.",
+   "dek": "20,000 runs with Friday's injury report in: Mean Machine 64%, Hurts So Good 24%, I Believe in Love 12%.",
+   "body": [
+    "Ivana Humpalot reran the playoff simulation Saturday morning, and she changed the recipe. Each starter who hasn't played yet now counts at his real 2026 per-game average from Sleeper's season stats, not just his average in weeks he happened to start for a fantasy team in this league. Players ruled out Friday count as zero: Bhayshul Tuten and Brenton Strange. Mike Evans, Malik Nabers and RJ Harvey count at half. Then 20,000 runs of Weeks 13 and 14 on the real Sleeper schedule.",
+    "The headline: I Believe in Love now projects 111.0 to Mean Machine's 105.3, a 5.7-point line and 57% for Buccaneer51. Mean Machine has 16.70 banked from Thursday, but Strange is a zero and Evans is a coin flip. Even so, Mean Machine's playoff odds are 64%, because it plays Hurts So Good in Week 14 and has 208.96 more points for than I Believe in Love, which plays 50 Shades of Rae.",
+    "Hurts So Good is 24% and I Believe in Love is 12%. Ivana says I Believe in Love being favored Sunday and still at 12% is \"the purest expression of points-for tyranny,\" which is a phrase she had printed on a mug.",
+    "Up top, nothing moves: Lemon Squeezy and 50 Shades of Rae get byes in every run, Picken Weiners and Ceedees ships coming! 🏆 make it in every run, and Trevor Have I Ever is in 99.8%. Picken Weiners' average seed is 3.5. Ivana's new favorite stat: Tuten's projected zero costs Picken Weiners 14.6 points of spread, which she calls \"one Kittle, net of Tuten, rounded to the nearest regret.\""
+   ]
+  },
+  {
+   "id": "sat1205c",
+   "kicker": "Strategy",
+   "by": "dale",
+   "title": "Holden McGroin's Saturday Fixes, Now With Official Injury Designations He Didn't Read",
+   "dek": "Two starters are officially out and still starting. Holden has five fixes. Three are wrong, one is backwards and one is accidentally correct.",
+   "body": [
+    "The Friday injury report is out. Holden McGroin printed it, folded it into a hat and wrote this column wearing it.",
+    "1. Picken Weiners: Bhayshul Tuten is out and in the FLEX. George Kittle is on the bench. Holden says keep Tuten in \"so the Jaguars feel respected.\" Bill_Buttlicker, put in Kittle. This is the accidentally correct one, because Holden then said \"or Kittle, I guess.\"",
+    "2. Mean Machine: Brenton Strange is out and starting at tight end. Holden says start a second quarterback at tight end \"for the element of surprise.\" Sleeper won't let you. Holden called Sleeper \"a coward.\"",
+    "3. I Believe in Love: RJ Harvey is questionable and still on IR in Sleeper, in the FLEX. Holden says if Denver doesn't activate him by Sunday, Buccaneer51 should \"activate him personally.\" That isn't a button. Have a backup plan before 4:05.",
+    "4. Hurts So Good: MakeItRains already benched Deebo Samuel Sr. and Chimere Dike before they were ruled out. Holden says put them back in \"to confuse the projections.\" The projections are the only thing in this league that aren't confused.",
+    "5. Young Love Hunters: still leading Trevor Have I Ever 6.30 to 0.00. Holden says BeatULikeABoss should bench everyone else to \"protect the lead.\" A lineup of one Konata Mumpfield. Holden has done this before. It's how he finished 14th in a 12-team league."
    ]
   },
   {
@@ -118,34 +144,6 @@
     "PATRICK MAHOMES! 315 YARDS! ZERO TOUCHDOWNS! TWO INTERCEPTIONS! 13.20 POINTS! The COMMISSIONER started him OVER CAM WARD AGAIN! Ward has been on that bench putting up TWENTY-PLUS LIKE A MAN SHOVELING SNOW INTO THE OCEAN!",
     "MEAN MACHINE! THREE STARTERS IN PRIMETIME! Rashee Rice 9.20! Kyren Williams FOUR CARRIES, 2.50! The Rams D/ST, 5.00! 16.70 TOTAL! BertDirty went from a 17.4-POINT FAVORITE to a PICK'EM in ONE NIGHT! 110.6 to 110.2! I've seen closer games but NOT MANY!",
     "And DURING THE GAME! G8rDuc ADDS EVAN HULL! And THIRTY-FOUR SECONDS LATER! DROPS HIM! For HARRISON WALLACE III! THIRTY-FOUR SECONDS! THAT'S NOT A ROSTER MOVE! THAT'S A SNEEZE!"
-   ]
-  },
-  {
-   "id": "fri1204c",
-   "kicker": "Playoff Math",
-   "by": "gary",
-   "title": "One Thursday night took Mean Machine from 71% to 62%",
-   "dek": "Ivana reran 20,000 seasons with Thursday's points in. Mean Machine 62%, Hurts So Good 29%, I Believe in Love 9%.",
-   "body": [
-    "Ivana Humpalot reran the playoff simulation Friday morning: 20,000 runs of Weeks 13 and 14 on the real Sleeper schedule. Week 13 starts from Thursday night's actual points, adds each team's season average for the starters still to play, and counts Bhayshul Tuten, Brenton Strange, Mike Evans, Deebo Samuel Sr., Chimere Dike and Malik Nabers at half after missed practices. Top six by wins, then points for.",
-    "Mean Machine's Thursday starters average a combined 30.45 points a game in Ivana's numbers. They scored 16.70. With Strange and Evans also counted at half, Mean Machine projects 110.6 to I Believe in Love's 110.2. That's a 0.4-point line and a 50% win chance, down from 71% Thursday. Mean Machine's playoff odds dropped from 71% to 62%.",
-    "The gain went to Hurts So Good, which got 14.00 from Blake Corum and moved from 23% to 29%, and I Believe in Love, from 7% to 9%. Ivana says Corum's 107 yards were \"worth 6 playoff percentage points, or 17.8 rushing yards per percentage point,\" which is a sentence that means nothing.",
-    "Week 14 is still Mean Machine against Hurts So Good, a 5.9-point line, and I Believe in Love against 50 Shades of Rae, a 38.7-point line. Top five unchanged: Lemon Squeezy and 50 Shades of Rae with byes in every run, Picken Weiners and Ceedees ships coming! 🏆 in every run, Trevor Have I Ever in 99.8%. Ivana's favorite new stat: Picken Weiners' average seed slid from 3.2 to 3.4, which she calls \"a fifth of a seed of Mahomes.\""
-   ]
-  },
-  {
-   "id": "thu1203d",
-   "kicker": "Strategy",
-   "by": "dale",
-   "title": "Holden McGroin's Guide to the Denver Backfield, Which He Does Not Understand",
-   "dek": "RJ Harvey is back, J.K. Dobbins is waived, Tyler Badie was added and Jonah Coleman is starting. Holden has four takes and all of them are bad.",
-   "body": [
-    "On Wednesday the Broncos designated RJ Harvey to return from IR and waived J.K. Dobbins. Four teams in this league care. Holden McGroin cares about all of them, wrongly.",
-    "1. I Believe in Love: Buccaneer51 started Harvey over Cam Skattebo. Harvey practiced in full; Skattebo didn't practice. Holden says start both and bench Jared Goff \"to make room.\" Holden does not understand where room comes from.",
-    "2. Prepetente is the GOAT!: J.K. Dobbins is on Marco_Polo's bench and is no longer on an NFL roster. He's averaged 6.94 a game this season. Holden says hold him for the 2027 season \"because unemployment builds character.\" Marco_Polo, cut him and pick up literally anybody.",
-    "3. Young Love Hunters: BeatULikeABoss added Tyler Badie Wednesday afternoon, the day Denver waived Dobbins. Holden calls this \"a 1-11 team beating the 10-2 teams to the wire\" and he's right, and it physically hurt him to type it.",
-    "4. Lemon Squeezy: Jonah Coleman averages 19.00 a game and is a starting RB for TotesMagoat. Harvey's return means company. Holden says trade Coleman now, before Sunday, for a kicker. Lemon Squeezy is a 67.9-point favorite. TotesMagoat could start the kicker and still win.",
-    "Bonus: the Week 13 payout is Feeling Flexy, the highest combined score from the two FLEX slots. Holden has run the numbers and says play two Denver running backs in FLEX. Holden has not run the numbers."
    ]
   },
   {
@@ -367,7 +365,7 @@
    "own": "TotesMagoat",
    "rec": "10-2",
    "ap": "116-16",
-   "take": "First in points at 2019.70 with a locked bye. Malik Nabers sat Thursday again; Christian McCaffrey was a full go after a rest day. Best FLEX average in the league (39.96) in a FLEX payout week. A 51.5-point favorite over Chubb So Big I Waddle, 95%."
+   "take": "First in points at 2019.70 with a locked bye. Malik Nabers and David Njoku are questionable and starting. Best FLEX average in the league (39.96) in a FLEX payout week. A 31.1-point favorite over Chubb So Big I Waddle, 84%."
   },
   {
    "rk": 2,
@@ -376,7 +374,7 @@
    "own": "superdog91",
    "rec": "10-2",
    "ap": "92-40",
-   "take": "Six straight wins and a locked bye. Bucky Irving has the Tampa Bay backfield to himself. Christian Watson (concussion, questionable) was limited and is still in the lineup. A 17.8-point favorite over Hurts So Good after Blake Corum's 14.00 Thursday."
+   "take": "Six straight wins and a locked bye. Christian Watson (concussion) is questionable and still in the lineup. A 49.2-point favorite over Hurts So Good, 94%."
   },
   {
    "rk": 3,
@@ -385,7 +383,7 @@
    "own": "ChuckJ10",
    "rec": "7-5",
    "ap": "106-26",
-   "take": "Kenneth Walker III scored the winning touchdown Thursday and 19.00. Somehow trails Hanging with Hernandez 24.00 to 19.00. Tony Pollard's Thursday off is a routine rest day. A 52.6-point favorite, 99.99% in the sim."
+   "take": "Kenneth Walker III scored the winning touchdown Thursday and 19.00. Somehow trails Hanging with Hernandez 24.00 to 19.00. No starter has a designation. A 38.6-point favorite and in every simulation."
   },
   {
    "rk": 4,
@@ -394,7 +392,7 @@
    "own": "Bill_Buttlicker",
    "rec": "8-4",
    "ap": "75-56-1",
-   "take": "Patrick Mahomes scored 13.20 Thursday with Cam Ward on the bench again. Bhayshul Tuten is in the FLEX after missing Wednesday's and Thursday's practices and Week 12; George Kittle is on the bench. Line fell from 40.2 to 21.9 over Prepetente is the GOAT!. Still in every simulation."
+   "take": "Bhayshul Tuten was ruled out and is still in the FLEX; George Kittle is still on the bench. A 15.4-point favorite over Prepetente is the GOAT! as is, 30.0 with Kittle in. Still in every simulation."
   },
   {
    "rk": 5,
@@ -403,7 +401,7 @@
    "own": "RedDevil904",
    "rec": "7-5",
    "ap": "74-58",
-   "take": "Benched Dallas Goedert for Tucker Kraft. James Cook III (illness) sat Thursday. Trails Young Love Hunters 6.30 to 0.00 and is a 59.3-point favorite. 99.8% in the sim. No 2027 first, second or third."
+   "take": "James Cook III has no designation after sitting Thursday. Trails Young Love Hunters 6.30 to 0.00 and is a 50.0-point favorite. 99.8% in the sim. No 2027 first, second or third."
   },
   {
    "rk": 6,
@@ -412,7 +410,7 @@
    "own": "MakeItRains",
    "rec": "6-6",
    "ap": "72-60",
-   "take": "Blake Corum ran for 107 yards Thursday, 14.00. Up from 23% to 29% in the sim. Deebo Samuel Sr. and Chimere Dike missed two practices and are in the lineup. A 17.8-point underdog to 50 Shades of Rae."
+   "take": "Benched Deebo Samuel Sr. and Chimere Dike before both were ruled out. 24% in the sim. A 49.2-point underdog to 50 Shades of Rae."
   },
   {
    "rk": 7,
@@ -421,7 +419,7 @@
    "own": "BertDirty",
    "rec": "6-6",
    "ap": "70-62",
-   "take": "Three starters Thursday, 16.70 total, and a 17.4-point line became 0.4. Brenton Strange (concussion protocol) and Mike Evans (Achilles) missed two practices and are still starting. Down from 71% to 62% for the last spot."
+   "take": "16.70 banked, Brenton Strange ruled out and still starting, Mike Evans questionable. Now a 5.7-point underdog to I Believe in Love. 64% for the last spot because of Week 14 and points for."
   },
   {
    "rk": 8,
@@ -430,7 +428,7 @@
    "own": "Buccaneer51",
    "rec": "6-6",
    "ap": "58-73-1",
-   "take": "Up to 9%, and suddenly in a pick'em with Mean Machine. Emmett Johnson 6.00 in the bank. RJ Harvey practiced in full twice and is waiting on activation. Dropped Andrei Iosivas a day after adding him."
+   "take": "Favored by 5.7 over Mean Machine and still only 12% in the sim, because points for is a cruel god. RJ Harvey is questionable, still on IR in Sleeper and in the FLEX."
   },
   {
    "rk": 9,
@@ -439,7 +437,7 @@
    "own": "G8rDuc",
    "rec": "4-8",
    "ap": "45-87",
-   "take": "Eliminated and leading the second-best team in the league 24.00 to 19.00 after Josh Downs' 16.60. Gainwell's on IR now. G8rDuc rostered Evan Hull for 34 seconds Thursday night. TotesMagoat owns the 2027 first."
+   "take": "Eliminated and leading the second-best team in the league 24.00 to 19.00 after Josh Downs' 16.60. G8rDuc rostered Evan Hull for 34 seconds Thursday night. TotesMagoat owns the 2027 first."
   },
   {
    "rk": 10,
@@ -448,7 +446,7 @@
    "own": "Marco_Polo",
    "rec": "4-8",
    "ap": "31-101",
-   "take": "Eliminated. Finally benched Mark Andrews for Mike Gesicki. Xavier Worthy scored 8.50 on the bench Thursday. A 21.9-point underdog to Picken Weiners, which is the closest this game has looked all week. Owns its 2027 first."
+   "take": "Eliminated. Mark Andrews is benched. A 15.4-point underdog to Picken Weiners, and the closest this game gets is if the commissioner keeps an out player in his FLEX. Owns its 2027 first."
   },
   {
    "rk": 11,
@@ -457,7 +455,7 @@
    "own": "RobMeyers",
    "rec": "3-9",
    "ap": "47-85",
-   "take": "Seven straight losses. Tee Higgins was limited Thursday and is in the lineup. Tyler Higbee scored 5.30 on the bench last night. Owns every one of its own picks. A 51.5-point underdog to Lemon Squeezy."
+   "take": "Seven straight losses. Tee Higgins is questionable and in the lineup. Owns every one of its own picks. A 31.1-point underdog to Lemon Squeezy."
   },
   {
    "rk": 12,
@@ -486,19 +484,19 @@
     "Swift kick in the Lance (2022, champion)",
     "Taylor (&) Swift (2021, champion)"
    ],
-   "w7": "vs. Chubb So Big I Waddle · Lemon Squeezy -51.5, 95% to win · Week 13",
+   "w7": "vs. Chubb So Big I Waddle · Lemon Squeezy -31.1, 84% to win · Week 13",
    "inj": [
     "Malik Nabers (heel, questionable, in the lineup)",
     "David Njoku (shoulder, questionable, in the lineup)",
     "Drake Maye (ankle, out, benched)",
-    "Brock Bowers (ankle, out, bye in Week 13, benched)",
-    "Kimani Vidal (knee, doubtful, benched)",
+    "Brock Bowers (ankle, out, benched)",
+    "Kimani Vidal (knee - mcl, out, benched)",
     "Colston Loveland (knee, out, benched)"
    ],
    "body": [
     "TotesMagoat is 10-2 after Week 12, 1st in the standings, with 2019.70 points (1st in the league) and a 116-16 all-play record. The seven-game winning streak ended Monday night.",
-    "Week 12: 171.74 and a 7.10-point loss to Ceedees ships coming! 🏆 after Jalen Coker scored 30.20 on Monday. Jonathan Taylor 32.90, Jaxon Smith-Njigba 27.80, C.J. Stroud 24.54. Rome Odunze scored 27.70 on the bench while Malik Nabers started for 12.70. That swap wins the game. The bye is locked, there are six firsts in the next three drafts and $1000 of FAAB untouched. Week 13: Chubb So Big I Waddle, 70.6-point favorite.",
-    "Friday: a 51.5-point favorite over Chubb So Big I Waddle (95%). Malik Nabers (heel) didn't practice Wednesday or Thursday. Christian McCaffrey sat Wednesday for rest and was a full participant Thursday. Every Bronco practiced in full Thursday, Jonah Coleman included. Lemon Squeezy's FLEX slots average 39.96 a week, best in the league, in a week that pays for FLEX."
+    "Week 12: 171.74 and a 7.10-point loss to Ceedees ships coming! 🏆 after Jalen Coker scored 30.20 on Monday. Jonathan Taylor 32.90, Jaxon Smith-Njigba 27.80, C.J. Stroud 24.54. Rome Odunze scored 27.70 on the bench while Malik Nabers started for 12.70. That swap wins the game. The bye is locked, there are six firsts in the next three drafts and $1000 of FAAB untouched.",
+    "Saturday: Malik Nabers and David Njoku are questionable and in the lineup; Brock Bowers and Colston Loveland are out and benched. Projected 146.4 to 115.3 over Chubb So Big I Waddle, 84%. Lemon Squeezy's FLEX slots average 39.96 a week, best in the league, in a week that pays for FLEX."
    ]
   },
   {
@@ -516,19 +514,19 @@
     "Rebuild 3.0 (2022, 5-9)",
     "RB Graveyard (2021, 6-8)"
    ],
-   "w7": "vs. Young Love Hunters · Trevor Have I Ever -59.3, 97% to win · Week 13",
+   "w7": "vs. Young Love Hunters · Trevor Have I Ever -50.0, 95% to win · Week 13",
    "inj": [
-    "James Cook III (illness, questionable, in the lineup)",
-    "Jerry Jeudy (hip, questionable, in the lineup)",
     "Matthew Golden (ankle, questionable, in the lineup)",
     "Jadarian Price (knee, questionable, benched)",
-    "Seth McGowan (hamstring, out, bye in Week 13, benched)",
-    "Tyreek Hill (knee - acl, questionable, benched)"
+    "Seth McGowan (hamstring, out, benched)",
+    "Tyreek Hill (knee - acl, questionable, benched)",
+    "Lamar Jackson (thumb, IR)",
+    "Dallas Goedert (shoulder, out, benched)"
    ],
    "body": [
     "RedDevil904 is 7-5 after Week 12, 5th in the standings, with 1576.68 points and a 74-58 all-play record. 99.6% to make the playoffs in 20,000 simulations.",
-    "Week 12: down 73.82 to 108.66 going into Monday, then Chuba Hubbard scored 46.00 and Emeka Egbuka 20.40 for a 140.22 to 108.66 win over Picken Weiners. Hubbard came over in the March trade that sent De'Von Achane to superdog91 and has 253.80 points this season. No 2027 first, second or third, Kirk Cousins is 38, and Dallas Goedert (out) is still in the Week 13 lineup. Win now, because later is already spent.",
-    "Friday: Dallas Goedert is out of the lineup and Tucker Kraft is in the FLEX. James Cook III (illness) didn't practice Thursday. Young Love Hunters leads 6.30 to 0.00 after Thursday; Trevor Have I Ever is a 59.3-point favorite (97%) and 99.8% to make the playoffs."
+    "Week 12: down 73.82 to 108.66 going into Monday, then Chuba Hubbard scored 46.00 and Emeka Egbuka 20.40 for a 140.22 to 108.66 win over Picken Weiners. Hubbard came over in the March trade that sent De'Von Achane to superdog91 and has 253.80 points this season. No 2027 first, second or third, Kirk Cousins is 38. Win now, because later is already spent.",
+    "Saturday: James Cook III has no game designation after sitting Thursday. Matthew Golden is questionable and starting. Young Love Hunters leads 6.30 to 0.00; Trevor Have I Ever is a 50.0-point favorite (95%) and 99.8% to make the playoffs."
    ]
   },
   {
@@ -549,18 +547,19 @@
     "Pattys Pub (2020)",
     "The worst biggest wiener (2019, as ThrockMorton515)"
    ],
-   "w7": "vs. Prepetente is the GOAT! · Picken Weiners -21.9, 76% to win · Week 13",
+   "w7": "vs. Prepetente is the GOAT! · Picken Weiners -15.4, 69% to win · Week 13",
    "inj": [
-    "Saquon Barkley (neck, questionable, in the lineup)",
-    "Bhayshul Tuten (ankle/foot, questionable, did not practice Wednesday or Thursday, in the lineup)",
+    "Bhayshul Tuten (ankle, out, in the lineup)",
     "Harold Fannin Jr. (concussion, questionable, benched)",
-    "KC Concepcion Jr. (hamstring, questionable, on taxi)",
-    "Adam Randall (coach's decision, out, bye in Week 13, benched)"
+    "Adam Randall (coach's decision, out, benched)",
+    "Cooper Kupp (hip, questionable, benched)",
+    "Christian Kirk (knee - meniscus, IR)",
+    "Alec Pierce (heel, IR)"
    ],
    "body": [
     "Bill_Buttlicker is 8-4 after Week 12, 3rd in the standings, with 1586.70 points and a 75-56-1 all-play record. In the playoffs in all 20,000 simulations, average seed 3.3. The bye is gone.",
-    "Week 12: 108.66, the team's third-lowest score of the season, and a 140.22 to 108.66 loss to Trevor Have I Ever after leading by 34.84 going into Monday. Patrick Mahomes 7.16 with Cam Ward's 25.42 on the bench; 117.16 on the bench overall. The best possible lineup scored 148.42. The commissioner owns both quarterbacks, two 2027 firsts (his own and ChuckJ10's) and the best taxi stash in the league in KC Concepcion Jr. Week 13: Prepetente is the GOAT!, 30.6-point favorite.",
-    "Friday: Patrick Mahomes scored 13.20 Thursday (315 yards, no touchdowns, two interceptions) with Cam Ward on the bench. Bhayshul Tuten (ankle/foot) is in the FLEX after missing Wednesday's and Thursday's practices and Week 12; George Kittle (13.47 a game) is on the bench. A 21.9-point favorite over Prepetente is the GOAT!, 76%, down from 40.2 Thursday morning."
+    "Week 12: 108.66, the team's third-lowest score of the season, and a 140.22 to 108.66 loss to Trevor Have I Ever after leading by 34.84 going into Monday. Patrick Mahomes 7.16 with Cam Ward's 25.42 on the bench; 117.16 on the bench overall. The best possible lineup scored 148.42. The commissioner owns both quarterbacks, two 2027 firsts (his own and ChuckJ10's) and the best taxi stash in the league in KC Concepcion Jr.",
+    "Saturday: Bhayshul Tuten was ruled out Friday and is still in the FLEX; George Kittle (14.51 a game, no designation) is on the bench. As is, a 15.4-point favorite over Prepetente is the GOAT! (69%). With Kittle in for Tuten, 30.0 (83%). Patrick Mahomes' 13.20 is banked."
    ]
   },
   {
@@ -580,19 +579,19 @@
     "Rae Day (2020, champion)",
     "50 Shades of RAE (2019, champion)"
    ],
-   "w7": "vs. Hurts So Good · 50 Shades of Rae -17.8, 72% to win · Week 13",
+   "w7": "vs. Hurts So Good · 50 Shades of Rae -49.2, 94% to win · Week 13",
    "inj": [
     "Christian Watson (concussion, questionable, in the lineup)",
     "Tyquan Thornton (ankle, IR)",
+    "Tank Dell (shoulder, questionable, benched)",
+    "Camden Brown (illness, questionable, benched)",
     "Zachariah Branch (hamstring, questionable, on taxi)",
-    "De'Von Achane (knee - acl, IR)",
-    "Puka Nacua (knee - mcl, IR)",
-    "Keaton Mitchell (knee, questionable, benched)"
+    "Michael Penix Jr. (back, questionable, benched)"
    ],
    "body": [
     "superdog91 is 10-2 after Week 12, 2nd in the standings, with 1855.46 points (3rd in the league) and a 92-40 all-play record. Six straight wins. The bye is locked in practice.",
-    "Week 12: 146.54 to 124.54 over Mean Machine, with Javonte Williams 33.30 and Bucky Irving 30.70 on Monday night. Another 130.90 on the bench, the most in the league again, including Joe Milton's 32.74 while Josh Allen scored 3.54. Four firsts in the next three drafts, including G8rDuc's 2029. Week 13: Hurts So Good, 27.2-point favorite.",
-    "Friday: Christian Watson (concussion) was limited and is still in the lineup. Hurts So Good got 14.00 from Blake Corum on Thursday. A 17.8-point favorite, 72% to win. The bye is locked."
+    "Week 12: 146.54 to 124.54 over Mean Machine, with Javonte Williams 33.30 and Bucky Irving 30.70 on Monday night. Another 130.90 on the bench, the most in the league again, including Joe Milton's 32.74 while Josh Allen scored 3.54. Four firsts in the next three drafts, including G8rDuc's 2029.",
+    "Saturday: Christian Watson (concussion) is questionable and still in the lineup. A 49.2-point favorite over Hurts So Good (94%). The bye is locked."
    ]
   },
   {
@@ -610,19 +609,19 @@
     "Times Up! (2022, third place)",
     "LetsGetPhyZekiel!!! (2019, third place)"
    ],
-   "w7": "vs. Hanging with Hernandez · Ceedees ships coming! 🏆 -52.6, 96% to win · Week 13",
+   "w7": "vs. Hanging with Hernandez · Ceedees ships coming! 🏆 -38.6, 89% to win · Week 13",
    "inj": [
     "Tank Bigsby (abdomen, IR)",
-    "Omar Cooper Jr. (ankle, out, bye in Week 13, benched)",
+    "Omar Cooper Jr. (ankle, out, benched)",
     "Tyrone Tracy Jr. (hamstring, IR)",
     "A.J. Brown (hamstring, IR, benched)",
-    "Will Shipley (foot, questionable, benched)",
-    "Davante Adams (hamstring, IR)"
+    "Davante Adams (hamstring, IR)",
+    "Jake Ferguson (knee, questionable, benched)"
    ],
    "body": [
     "ChuckJ10 is 7-5 after Week 12, 4th in the standings, with 1893.48 points (2nd in the league) and a 106-26 all-play record. In the playoffs in all 20,000 simulations.",
-    "Week 12: 178.84, the high score of the week, to beat Lemon Squeezy by 7.10. Jalen Coker scored 30.20 on Monday night, Dak Prescott 25.54, the Washington Commanders D/ST, picked up last Wednesday, 21.00. Trey McBride is half of the Week 12 tight-end tie. One first in the next three drafts and the oldest top ten in the league. Week 14 brings byes for Dallas and Arizona. Week 13: Hanging with Hernandez, 54.5-point favorite.",
-    "Friday: Kenneth Walker III scored the winning touchdown Thursday and 19.00, and Ceedees ships coming! 🏆 still trails Hanging with Hernandez 24.00 to 19.00. Tony Pollard took his usual Thursday rest day. A 52.6-point favorite (96%)."
+    "Week 12: 178.84, the high score of the week, to beat Lemon Squeezy by 7.10. Jalen Coker scored 30.20 on Monday night, Dak Prescott 25.54, the Washington Commanders D/ST, picked up last Wednesday, 21.00. Trey McBride is half of the Week 12 tight-end tie. One first in the next three drafts and the oldest top ten in the league. Week 14 brings byes for Dallas and Arizona.",
+    "Saturday: trails Hanging with Hernandez 24.00 to 19.00 after Kenneth Walker III's 19.00 Thursday, and projects 151.8 to 113.2, a 38.6-point favorite (89%). No starter carries an injury designation."
    ]
   },
   {
@@ -640,19 +639,19 @@
     "Show us Your Pitts (2021)",
     "Vick in a Box (2020, third place)"
    ],
-   "w7": "vs. 50 Shades of Rae · 50 Shades of Rae -17.8, Hurts So Good 28% to win · Week 13",
+   "w7": "vs. 50 Shades of Rae · 50 Shades of Rae -49.2, Hurts So Good 6% to win · Week 13",
    "inj": [
-    "DK Metcalf (groin, questionable, in the lineup)",
-    "Jakobi Meyers (ankle, questionable, in the lineup)",
-    "Deebo Samuel Sr. (shoulder, questionable, in the lineup)",
-    "Chimere Dike (shoulder, questionable, in the lineup)",
     "Michael Pittman Jr. (foot, questionable, in the lineup)",
-    "Darren Waller (knee, questionable, benched)"
+    "Romeo Doubs (shoulder, IR)",
+    "Chimere Dike (shoulder, out, benched)",
+    "De'Zhaun Stribling (ankle, IR)",
+    "James Conner (foot, IR)",
+    "Tyler Shough (shoulder - ac joint, out, benched)"
    ],
    "body": [
     "MakeItRains is 6-6 after Week 12, 7th in the standings, with 1529.54 points and a 72-60 all-play record. 23% to make the playoffs.",
     "Week 12: 167.32, its best score of the season, over I Believe in Love. Jahmyr Gibbs 49.20, the top starter of the week, and Blake Corum 28.50. Tyler Warren is half of the tight-end tie. Week 13 is 50 Shades of Rae with Warren and Jeanty on bye, then Mean Machine in Week 14. Owns all three of its firsts, with Gibbs (24) and Jeanty (22) to build around if the year ends early.",
-    "Friday: Blake Corum ran for 107 yards Thursday, 14.00. Deebo Samuel Sr. (shoulder) and Chimere Dike (shoulder) didn't practice Wednesday or Thursday and are in the lineup; Max Klare scored 8.60 on the bench. A 17.8-point underdog to 50 Shades of Rae, 29% to make the playoffs."
+    "Saturday: Deebo Samuel Sr. and Chimere Dike were ruled out and are on the bench; Greg Dulcich and Darren Waller are in the FLEX. Michael Pittman Jr. is questionable and starting. A 49.2-point underdog to 50 Shades of Rae and 24% to make the playoffs."
    ]
   },
   {
@@ -669,19 +668,19 @@
     "RobMeyers (2020)",
     "MayfieldfFor6 (2019)"
    ],
-   "w7": "vs. Lemon Squeezy · Lemon Squeezy -51.5, Chubb So Big I Waddle 5% to win · Week 13",
+   "w7": "vs. Lemon Squeezy · Lemon Squeezy -31.1, Chubb So Big I Waddle 16% to win · Week 13",
    "inj": [
     "Tee Higgins (hamstring, questionable, in the lineup)",
-    "David Montgomery (foot, questionable, in the lineup)",
     "Tre' Harris (arm, questionable, benched)",
     "TreVeyon Henderson (illness, IR)",
     "Jaylin Lane (ankle, IR, on taxi)",
-    "Carson Beck (back, doubtful, on taxi)"
+    "Carson Beck (back, out, on taxi)",
+    "Denzel Boston (quadriceps, questionable, benched)"
    ],
    "body": [
     "RobMeyers is 3-9 after Week 12, 11th in the standings, with 1316.54 points and a 47-85 all-play record. Seven straight losses. Eliminated.",
     "Week 12: 97.50 in a loss to Hanging with Hernandez. Caleb Williams 27.30. Tee Higgins didn't play and scored 0.00 in the lineup, and the Pittsburgh Steelers D/ST scored 28.00 on the bench while the Cleveland Browns D/ST started for 7.00. Owns every one of its own picks for three drafts. Week 13: Lemon Squeezy.",
-    "Friday: Tee Higgins was limited Thursday and is in the lineup. Tyler Higbee scored 5.30 on the bench Thursday. A 51.5-point underdog to Lemon Squeezy."
+    "Saturday: Tee Higgins is questionable and in the lineup. A 31.1-point underdog to Lemon Squeezy, 16% to win."
    ]
   },
   {
@@ -696,19 +695,19 @@
    "past": [
     "Name Under Construction (2025, 5-9, as bucaneer50)"
    ],
-   "w7": "vs. Mean Machine · Mean Machine -0.4, I Believe in Love 50% to win · Week 13",
+   "w7": "vs. Mean Machine · I Believe in Love -5.7, 57% to win · Week 13",
    "inj": [
-    "RJ Harvey (knee, designated to return from IR, full practice Wednesday and Thursday, in the lineup)",
-    "Cam Skattebo (calf, questionable, benched)",
+    "RJ Harvey (knee, IR, in the lineup)",
+    "Cam Skattebo (calf, out, benched)",
     "Ty Simpson (coach's decision, out, on taxi)",
     "Jeremiyah Love (ankle, IR, benched)",
-    "Mack Hollins (ankle, questionable, benched)",
-    "Matthew Stafford (shoulder, questionable, benched)"
+    "Matthew Stafford (shoulder, questionable, benched)",
+    "Kendrick Bourne (lower leg, IR)"
    ],
    "body": [
     "Buccaneer51 (bucaneer50 in 2025) is 6-6 after Week 12, 8th in the standings, with 1391.04 points and a 58-73-1 all-play record. 7% to make the playoffs.",
     "Week 12: 150.32, its second-best score of the season, and a 17.00-point loss to Hurts So Good. Chris Rodriguez Jr. 21.80, Chris Olave 20.90, the Minnesota Vikings D/ST 19.00. Six quarterbacks on the roster, counting the taxi squad. Week 13 is Mean Machine, a playoff game in all but name, then 50 Shades of Rae. Owns all three of its firsts.",
-    "Friday: Emmett Johnson scored 6.00 Thursday and Mean Machine's three Thursday starters scored 16.70, so a 17.4-point line is now 0.4. RJ Harvey practiced in full Wednesday and Thursday and is waiting on Denver's activation. Matthew Stafford scored 10.24 on the bench. Dropped Andrei Iosivas Thursday. 9% in the sim."
+    "Saturday: now a 5.7-point favorite over Mean Machine (57%) despite trailing 16.70 to 6.00, because Brenton Strange is out and still starting for Mean Machine. RJ Harvey is questionable and still on IR in Sleeper; he's in the FLEX. Cam Skattebo is out and benched. 12% in the sim."
    ]
   },
   {
@@ -726,19 +725,18 @@
     "Someone's gotta do it (2023, 1-13)",
     "Why do I torture myself (2020, 1-12)"
    ],
-   "w7": "vs. Ceedees ships coming! 🏆 · Ceedees ships coming! 🏆 -52.6, Hanging with Hernandez 4% to win · Week 13",
+   "w7": "vs. Ceedees ships coming! 🏆 · Ceedees ships coming! 🏆 -38.6, Hanging with Hernandez 11% to win · Week 13",
    "inj": [
     "DeVonta Smith (back, questionable, in the lineup)",
     "Malik Washington (knee - acl, IR)",
     "Garrett Nussmeier (coach's decision, out, on taxi)",
-    "Harrison Wallace III (quadriceps, questionable, benched)",
     "Kenny Gainwell (shoulder, IR)",
     "Malik Davis (hip, IR)"
    ],
    "body": [
     "G8rDuc is 4-8 after Week 12, 9th in the standings, with 1250.54 points and a 45-87 all-play record. Two straight wins. Eliminated.",
     "Week 12: 120.32 to 97.50 over Chubb So Big I Waddle. DeVonta Smith 45.00, J.J. McCarthy 15.62. Kyle Monangai scored 15.90 on the bench. TotesMagoat owns the 2027 first and G8rDuc has no 2027 picks at all, so every win this month helps Lemon Squeezy. 24-84 all time.",
-    "Friday: Josh Downs 16.60 and Travis Kelce 7.40 Thursday, a 24.00 to 19.00 lead on Ceedees ships coming! 🏆. Kenny Gainwell is on IR and Kyle Monangai is in. G8rDuc added Evan Hull during Thursday's game and dropped him 34 seconds later for Harrison Wallace III."
+    "Saturday: leads Ceedees ships coming! 🏆 24.00 to 19.00 and is a 38.6-point underdog. DeVonta Smith is questionable and starting. No moves since the 34-second Evan Hull add Thursday night."
    ]
   },
   {
@@ -759,19 +757,19 @@
     "Marky Mark's Funky Bunch (2020, as Besch42)",
     "Saved By Le Bell (2019, runner-up, as Besch42)"
    ],
-   "w7": "vs. Picken Weiners · Picken Weiners -21.9, Prepetente is the GOAT! 24% to win · Week 13",
+   "w7": "vs. Picken Weiners · Picken Weiners -15.4, Prepetente is the GOAT! 31% to win · Week 13",
    "inj": [
-    "Treylon Burks (hip, questionable, in the lineup)",
     "Carnell Tate (shoulder, questionable, in the lineup)",
     "Jayden Higgins (knee - acl, IR)",
     "Terry McLaurin (knee, IR, benched)",
-    "Jordan Watkins (groin, questionable, on taxi)",
-    "Brock Purdy (ankle, questionable, benched)"
+    "Jaxson Dart (knee - meniscus, IR)",
+    "Jeremy McNichols (foot, IR, benched)",
+    "Dontayvion Wicks (ankle, IR, benched)"
    ],
    "body": [
     "Marco_Polo (Besch42 from 2019 to 2022) is 4-8 after Week 12, 10th in the standings, with 1186.34 points and a 31-101 all-play record. Eliminated.",
     "Week 12: 116.30 to 75.82 over Young Love Hunters, the biggest margin of the week. Rhamondre Stevenson 42.00, Carnell Tate 23.10. Owns its 2027 first plus BeatULikeABoss's 2027 third. Week 13: Picken Weiners, with Mark Andrews on bye.",
-    "Friday: Mark Andrews (bye) is finally out of the lineup; Mike Gesicki starts at tight end and Dalton Schultz in the FLEX. Xavier Worthy scored 8.50 on the bench Thursday. A 21.9-point underdog to Picken Weiners after Patrick Mahomes' 13.20."
+    "Saturday: Carnell Tate is questionable and starting. A 15.4-point underdog to Picken Weiners (31%), but only because Bhayshul Tuten is out and in the Picken Weiners FLEX. If Bill_Buttlicker puts in George Kittle, it's 30.0."
    ]
   },
   {
@@ -790,19 +788,19 @@
     "RB's We have THE MEATS! (2022)",
     "Dirty Fuckin' Dangles! (2019)"
    ],
-   "w7": "vs. I Believe in Love · Mean Machine -0.4, 50% to win · Week 13",
+   "w7": "vs. I Believe in Love · I Believe in Love -5.7, Mean Machine 43% to win · Week 13",
    "inj": [
-    "Brenton Strange (concussion, questionable, did not practice Wednesday or Thursday, in the lineup)",
+    "Mike Evans (achilles, questionable, in the lineup)",
     "Josh Jacobs (finger, questionable, in the lineup)",
-    "Mike Evans (Achilles, questionable, did not practice Wednesday or Thursday, in the lineup)",
+    "Joe Burrow (ankle, questionable, in the lineup)",
+    "Brenton Strange (concussion, out, in the lineup)",
     "Xavier Legette (knee, IR)",
-    "Marvin Harrison Jr. (hamstring, questionable, benched)",
-    "Ricky Pearsall (knee - pcl, IR)"
+    "Marvin Harrison Jr. (hamstring, questionable, benched)"
    ],
    "body": [
     "BertDirty is 6-6 after Week 12, 6th in the standings, with 1600.00 points and a 70-62 all-play record. 71% to make the playoffs.",
     "Week 12: 124.54 in a 22.00-point loss to 50 Shades of Rae, ending a five-game streak. Zay Flowers 23.00, Joe Burrow 20.14. Marvin Harrison Jr. scored 16.30 on the bench while Rashee Rice started for 3.90. Leads the 6-6 teams in points for by 70.46. TotesMagoat owns the 2027 first; BertDirty owns RedDevil904's instead. Week 13: I Believe in Love.",
-    "Friday: Rashee Rice 9.20, Kyren Williams 2.50 and the Rams D/ST 5.00 on Thursday. Brenton Strange (concussion protocol) and Mike Evans (Achilles) didn't practice Wednesday or Thursday and are still in the lineup. The line against I Believe in Love went from 17.4 to 0.4, and the playoff odds from 71% to 62%."
+    "Saturday: Brenton Strange was ruled out and is still the starting tight end. Mike Evans, Joe Burrow and Josh Jacobs are questionable and starting. 16.70 banked from Thursday, but I Believe in Love is now a 5.7-point favorite. 64% to make the playoffs."
    ]
   },
   {
@@ -817,7 +815,7 @@
    "past": [
     "Mayfield Loves Mayhem (2025, 3-11)"
    ],
-   "w7": "vs. Trevor Have I Ever · Trevor Have I Ever -59.3, Young Love Hunters 3% to win · Week 13",
+   "w7": "vs. Trevor Have I Ever · Trevor Have I Ever -50.0, Young Love Hunters 5% to win · Week 13",
    "inj": [
     "Jalen Royals (ankle, IR, benched)",
     "Malik Willis (groin, IR)",
@@ -829,18 +827,18 @@
    "body": [
     "BeatULikeABoss is 1-11 after Week 12, 12th in the standings, with 846.22 points and a 5-127 all-play record. Eliminated.",
     "Week 12: 75.82 in a 40.48-point loss to Prepetente is the GOAT!, the 11th weekly low in 12 weeks. Adonai Mitchell 16.50. Eight 2027 picks in the first three rounds and the youngest top ten in the league. Week 13: Trevor Have I Ever, with Mitchell on bye.",
-    "Friday: Konata Mumpfield scored 6.30 Thursday and Young Love Hunters leads Trevor Have I Ever 6.30 to 0.00. Tyler Badie is in the lineup. A 59.3-point underdog."
+    "Saturday: still leads Trevor Have I Ever 6.30 to 0.00 on Konata Mumpfield. Tyler Badie starts at running back. A 50.0-point underdog, 5%."
    ]
   }
  ],
  "rumors": [
   {
    "src": "Breaking",
-   "t": "Marco_Polo has reportedly informed Mark Andrews that he's been benched \"for rest.\" Andrews, on a bye week, said he was already resting. Marco_Polo called it \"a coordinated rest strategy.\""
+   "t": "Bill_Buttlicker has reportedly asked Jacksonville whether Bhayshul Tuten could \"stand on the sideline in uniform\" for fantasy purposes. The Jaguars said that's called being out. The commissioner asked if there's a commissioner override for the NFL. There is not."
   },
   {
    "src": "Developing",
-   "t": "Bill_Buttlicker has reportedly asked the league office if Cam Ward's bench points can be \"rolled over\" like unused cell data. Sleeper said no. The commissioner then asked if commissioner tools have a rollover button. They do not. He is checking the settings menu again."
+   "t": "BeatULikeABoss has reportedly had the 6.30 to 0.00 lead over Trevor Have I Ever framed, notarized and submitted to the league office as \"the season's defining moment.\" Sleeper has declined to end the game Thursday night."
   },
   {
    "src": "Sources",
@@ -871,64 +869,52 @@
   "trying": [
    [
     "Picken Weiners",
-    "Bhayshul Tuten missed Week 12, didn't practice Wednesday, didn't practice Thursday, and is in the FLEX. George Kittle is healthy and on the bench. The commissioner spent all week watching other people fix their lineups. Bill_Buttlicker, fix yours."
+    "Bhayshul Tuten is officially out and officially in the FLEX. George Kittle is officially on the bench. Kittle in makes it a 30.0-point line instead of 15.4. Bill_Buttlicker, you're the commissioner. Commission a lineup change."
    ],
    [
     "Mean Machine",
-    "A 17.4-point favorite became a pick'em in one night, and Brenton Strange and Mike Evans are in the lineup after two missed practices each. BertDirty, the Friday report decides your season. Read it."
+    "Brenton Strange was ruled out and is still the starting tight end, in a game that decides the last playoff spot. BertDirty, the report came out Friday. It's Saturday."
    ],
    [
-    "Hanging with Hernandez",
-    "Added Evan Hull during Thursday night's game and dropped him 34 seconds later. G8rDuc, that's not a waiver move, that's a pocket dial."
+    "I Believe in Love",
+    "RJ Harvey is in the FLEX and still on IR in Sleeper. If Denver doesn't flip the switch, Buccaneer51 is starting a zero in the biggest game of his season. Have a plan B before 4:05 Sunday."
    ]
   ],
   "gfy": [
    [
     "Hurts So Good",
-    "Blake Corum ran for 107 yards and 14.00 on Thursday, and Hurts So Good went from 23% to 29%. MakeItRains paid $184 for a quarterback and got bailed out by a running back. Go to hell."
+    "Got Deebo Samuel Sr. and Chimere Dike out of the lineup before Friday's report even ruled them out. MakeItRains spent $184 on Tommy DeVito, so we were counting on more chaos than this. Go to hell."
    ],
    [
     "Prepetente is the GOAT!",
-    "Benched Mark Andrews. It took until Friday, but Marco_Polo did it, and the line against Picken Weiners is the closest it's been all week. Annoying."
+    "Mark Andrews benched, nobody injured in the lineup, nothing to roast. Marco_Polo is eliminated and still managing better than the commissioner this week. Annoying."
    ],
    [
     "Trevor Have I Ever",
-    "Dallas Goedert out, Tucker Kraft in. RedDevil904 handled it before Sunday at 4:04 like a grown-up. We had a whole bit ready."
+    "Dallas Goedert out, Tucker Kraft in, and James Cook III came off the report clean. RedDevil904 left us nothing. We had a whole bit ready."
    ]
   ]
  },
  "sources": [
   [
-   "Kansas City Chiefs at Los Angeles Rams, Week 13 box score and recap (ESPN, Dec 3, 2026)",
-   "https://www.espn.com/nfl/game/_/gameId/401873096"
-  ],
-  [
-   "One change made to Jaguars vs. Bears Week 13 injury report (Jaguars Wire / Yahoo Sports, Dec 3, 2026)",
-   "https://sports.yahoo.com/nfl/articles/one-change-made-jaguars-vs-014035316.html"
-  ],
-  [
-   "Mike Evans's Week 13 status in question after another missed practice (Niners Wire / Yahoo Sports, Dec 3, 2026)",
-   "https://sports.yahoo.com/nfl/articles/mike-evanss-week-13-status-232049201.html"
-  ],
-  [
-   "Injury Report: All Broncos on active roster practice as full participants (Denver Broncos, Dec 3, 2026)",
-   "https://www.denverbroncos.com/news/injuryreport/injury-report-all-broncos-on-active-roster-practice-as-full-participants-ahead-of-week-13-game-vs-dolphins"
-  ],
-  [
-   "Tony Pollard receives day off Thursday (Yahoo Sports, Dec 3, 2026)",
-   "https://sports.yahoo.com/nfl/articles/tony-pollard-receives-day-off-214354768.html"
-  ],
-  [
-   "Official NFL injury report, Week 13 of the 2026 season (NFL.com)",
+   "Official NFL injury report, Week 13 of the 2026 season, game statuses (NFL.com)",
    "https://www.nfl.com/injuries/league/2026/reg13"
   ],
   [
-   "Broncos designate RB RJ Harvey for return from IR, waive RB J.K. Dobbins (Denver Broncos, Dec 2, 2026)",
-   "https://www.denverbroncos.com/news/broncos-designate-rb-rj-harvey-for-return-from-ir-waive-rb-j-k-dobbins"
+   "Kansas City Chiefs at Los Angeles Rams, Week 13 box score (ESPN, Dec 3, 2026)",
+   "https://www.espn.com/nfl/game/_/gameId/401873096"
   ],
   [
    "Sleeper league matchups and transactions, Weeks 1-13 (Sleeper API)",
    "https://api.sleeper.app/v1/league/1313296545755435008/matchups/13"
+  ],
+  [
+   "Sleeper 2026 season player stats (Sleeper API)",
+   "https://api.sleeper.com/stats/nfl/2026?season_type=regular&position[]=TE&order_by=pts_ppr"
+  ],
+  [
+   "Sleeper Week 12 TE stats (Sleeper API)",
+   "https://api.sleeper.com/stats/nfl/2026/12?season_type=regular&position[]=TE&order_by=pts_ppr"
   ]
  ],
  "columnists": [
@@ -963,30 +949,30 @@
  ],
  "columns": [
   {
-   "id": "dd-mouth30",
+   "id": "dd-mouth31",
    "by": "mouth",
    "kicker": "Opinion",
-   "title": "ONE HUNDRED EIGHTY-FOUR DOLLARS! FOR TOMMY DeVITO!",
-   "dek": "Nobody else bid. NOBODY. And TotesMagoat finally spent money and LOST BY A DOLLAR.",
+   "title": "OUT MEANS OUT! IT'S IN THE NAME!",
+   "dek": "Two players were ruled out Friday. Both are still starting Saturday. One of them belongs to the COMMISSIONER.",
    "body": [
-    "$184! MakeItRains spent ONE HUNDRED AND EIGHTY-FOUR FAAB DOLLARS on TOMMY DeVITO! And you know how many other people bid on Tommy DeVito? ZERO! HE WAS BIDDING AGAINST HIMSELF! HE WON THE AUCTION AND THE AUCTION WAS HIM!",
-    "Now look, I get it! Tyler Shough's done for the year, Jalen Hurts is on IR, Geno's on bye! He needed a guy! DeVito scored 15.72 last week! But the man is STILL STARTING SHOUGH IN SLEEPER as of this morning! You bought the car and LEFT IT AT THE DEALERSHIP!",
-    "And then! TotesMagoat! Hasn't spent a DIME of FAAB since the regular season started! $1000 sitting there like a museum exhibit! Finally puts in a bid! $99 on Sam Roush! And G8rDuc bid $100! AN ELIMINATED TEAM OUTBID TOTESMAGOAT BY ONE DOLLAR! I WILL TALK ABOUT THIS AT MY FUNERAL!",
-    "G8rDuc spent $201 last night! Hanging with Hernandez is 4-8 and OUT! No 2027 picks! And it's the HOTTEST TEAM ON THE WIRE! Buccaneer51 bid $100 on Roush too and lost THE TIE! $672 spent on the season and he can't win a tie with a guy who's already ELIMINATED! I need to lie down! In the waiver order! WHERE I BELONG!"
+    "THE JAGUARS PUT OUT AN INJURY REPORT! IT SAYS OUT! O! U! T! BHAYSHUL TUTEN: OUT! BRENTON STRANGE: OUT! And as of SATURDAY MORNING both of them are in STARTING LINEUPS like it's a PARTICIPATION TROPHY CEREMONY!",
+    "Bill_Buttlicker! THE COMMISSIONER! Tuten is in his FLEX! GEORGE KITTLE is on his bench! 14.51 A GAME! HEALTHY! I've seen people leave a twenty on the ground because it was windy, but this man is leaving a WHOLE TIGHT END on the ground and it's NOT EVEN WINDY!",
+    "BertDirty! Strange at tight end! OUT! In a game for the LAST PLAYOFF SPOT! Mean Machine has 16.70 IN THE BANK and is now an UNDERDOG to I Believe in Love! You had a LEAD and you're trying to LOSE IT WITH A GHOST!",
+    "And then there's MakeItRains! Deebo Samuel Sr.! Chimere Dike! BOTH OUT! BOTH BENCHED! BEFORE IT WAS EVEN OFFICIAL! The man who paid $184 for Tommy DeVito is the MOST RESPONSIBLE MANAGER IN THIS LEAGUE THIS WEEK! WHAT IS HAPPENING TO THIS COUNTRY!",
+    "Lineups lock at kickoff! Jaguars at Bears, ONE O'CLOCK SUNDAY! Fix it! FIX IT! I'M NOT YELLING! I'M ALWAYS LIKE THIS!"
    ]
   },
   {
-   "id": "dd-tre30",
+   "id": "dd-tre31",
    "by": "tre",
    "kicker": "Column",
-   "title": "Picken Weiners is a playoff team. Start acting like one.",
-   "dek": "The commissioner is 8‑4 and 90% to win this week. Over the last four games Patrick Mahomes has averaged 24.00. Cam Ward, on the bench, has averaged 24.01.",
+   "title": "A commissioner who won't make a free lineup move",
+   "dek": "Picken Weiners is 8‑4 and in the playoffs in every simulation. That's not an excuse to start a player the Jaguars already ruled out.",
    "body": [
-    "I'll give Bill_Buttlicker this: he's in. Picken Weiners made the playoffs in every one of 20,000 simulations but one. Average seed 3.2. Prepetente is the GOAT! this week as a 40.2-point favorite and Young Love Hunters in Week 14. He'll be 10-4.",
-    "Here's the problem. The playoffs start in Week 15 and they're one game at a time, no all-play, no points-for cushion. Picken Weiners left 117.16 on the bench last week, more than it scored. And look at the quarterbacks over the last four games both of them played. Patrick Mahomes: 26.44, 37.42, 24.96, 7.16. Cam Ward, every one on the bench: 27.26, 20.14, 23.22, 25.42. That's 24.00 a game to 24.01.",
-    "I'm not saying bench Mahomes. He averages 19.87 for the season to Ward's 15.57, he was a full participant all week, and he won two of those four. I'm saying it's a coin flip now, and the commissioner has two cheap weeks left to figure out which quarterback he trusts in a game that ends his season.",
-    "The dynasty side is fine. Four firsts in three drafts, including ChuckJ10's 2027. KC Concepcion Jr. on taxi. Ja'Marr Chase and George Pickens up top. This roster is built to be here for years. That's exactly why losing a playoff game with 25 points on the bench would be the most commissioner thing possible.",
-    "Tonight, Mahomes plays the Rams. If he scores 7 again, I don't want to hear about process."
+    "I've written this column three days in a row now, and the facts got worse each time. Wednesday, Bhayshul Tuten missed practice. Thursday, he missed practice. Friday, Jacksonville ruled him out. Saturday, he's still in the Picken Weiners FLEX.",
+    "There is no trade-off here. George Kittle is on the bench at 14.51 a game with no injury designation. Swapping him in costs nothing and moves the line against Prepetente is the GOAT! from 15.4 to 30.0. That's 69% to 83% to win a game that could decide the 3 seed.",
+    "To be fair to Bill_Buttlicker: Picken Weiners is in the playoffs in every one of 20,000 simulations. The bye was gone after Week 12. So the only thing riding on this is seeding, and pride, and whether the man who runs the league can run a lineup.",
+    "I said it Friday and I'll say it once more: start acting like a playoff team. Playoff teams don't start players who've been ruled out. Kittle in, Tuten out, done. It takes ten seconds."
    ]
   },
   {
@@ -1005,16 +991,16 @@
    ]
   },
   {
-   "id": "dd-gary20",
+   "id": "dd-gary21",
    "by": "gary",
    "kicker": "Analytics",
-   "title": "Ivana's Feeling Flexy Tracker: Buccaneer51 leads with 6.00, which is not a lead",
-   "dek": "The Week 13 payout is the best combined FLEX score. After Thursday, Emmett Johnson is the only FLEX player in the league with points.",
+   "title": "Ivana's Feeling Flexy Tracker, Saturday Edition: One FLEX in the League Is Already Dead",
+   "dek": "Emmett Johnson's 6.00 still leads. Bhayshul Tuten, ruled out, is in a FLEX. Ivana has charted what that means.",
    "body": [
-    "The Week 13 side pot pays the highest combined score from the two FLEX slots. After Thursday's game, I Believe in Love leads with 6.00, all from Emmett Johnson. Every other FLEX in the league is at 0.00 because nobody else started a Chief or a Ram there.",
-    "Ivana's projection is still Lemon Squeezy, which averages 39.96 from FLEX and starts Jaxon Smith-Njigba (24.58 a game) and Zach Charbonnet. Seattle plays Dallas. Ivana says Lemon Squeezy is \"666% more likely to win the FLEX pot than the 6.00 suggests,\" a number she got by dividing 39.96 by 6.00 and multiplying by 100. It's 666% because 39.96 divided by 6.00 is 6.66. She is proud of the coincidence.",
-    "The live threats: Mean Machine's Josh Jacobs and Mike Evans (26.18 FLEX average, but Evans missed two practices), Picken Weiners' Bhayshul Tuten and D'Andre Swift (25.05 average, but Tuten missed two practices), and Ceedees ships coming! 🏆 with Jacory Croskey-Merritt and Jalen Coker, who scored 30.20 in Week 12.",
-    "Ivana's one firm call: Hanging with Hernandez starts Kyle Monangai and AJ Barner in FLEX and averages 13.40 there. Her model gives G8rDuc \"a nonzero chance,\" and when asked how nonzero, she said \"technically.\""
+    "The Week 13 side pot pays the highest combined score from the two FLEX slots. After Thursday, I Believe in Love leads with 6.00, all from Emmett Johnson. Every other team is at 0.00.",
+    "Season FLEX averages, per Ivana: Lemon Squeezy 39.96, Mean Machine 26.17, Picken Weiners 25.05, I Believe in Love 24.21, 50 Shades of Rae 23.67. Lemon Squeezy starts Jaxon Smith-Njigba (26.36 a game this season in Sleeper's stats) and Jonah Coleman in its FLEX slots, which is why Ivana has it as the favorite again.",
+    "Two FLEX slots in the league are at risk. Picken Weiners has Bhayshul Tuten, ruled out, next to D'Andre Swift. RJ Harvey is in the I Believe in Love FLEX next to Emmett Johnson, questionable and still on IR in Sleeper. Mean Machine has Mike Evans, questionable, next to Josh Jacobs.",
+    "Ivana's analysis: a FLEX slot holding an out player has \"a 0% chance of contributing, which is 100% more predictable than D'Andre Swift.\" That isn't how percentages work. Ivana says percentages are \"a social construct.\" They aren't."
    ]
   }
  ],
@@ -1522,14 +1508,14 @@
     "w": 12,
     "c": "Not So Tight End: TE with the most receptions",
     "win": "",
-    "detail": "Tie at 6 catches: Tyler Warren (MakeItRains, 6 for 63) and Trey McBride (ChuckJ10, 6 for 67). Final, and Sleeper's stats still show the tie on Friday. Next: Hunter Henry (RobMeyers), T.J. Hockenson (Buccaneer51) and Brenton Strange (BertDirty) at 5. The rules don't cover a tie, so the commish has to rule: split it, or break it on yards (McBride) or fantasy points (McBride, 18.70 to 12.30).",
+    "detail": "Tie at 6 catches among starting TEs: Tyler Warren (MakeItRains, 6 for 63) and Trey McBride (ChuckJ10, 6 for 67). Final, and Sleeper's stats still show the tie on Saturday. The most catches by any TE was Greg Dulcich's 7, on the Hurts So Good bench. Next starters: Hunter Henry (RobMeyers), T.J. Hockenson (Buccaneer51) and Brenton Strange (BertDirty) at 5. The rules don't cover a tie, so the commish has to rule: split it, or break it on yards (McBride) or fantasy points (McBride, 18.70 to 12.30).",
     "st": "ruling"
    },
    {
     "w": 13,
     "c": "Feeling Flexy: Highest-scoring FLEX (combined)",
     "win": "",
-    "detail": "Combined points from the two FLEX slots. After Thursday: I Believe in Love 6.00 (Emmett Johnson; Chris Rodriguez Jr. plays Sunday). Every other team 0.00. Season FLEX averages: Lemon Squeezy 39.96, Mean Machine 26.18, Picken Weiners 25.05.",
+    "detail": "Combined points from the two FLEX slots. After Thursday: I Believe in Love 6.00 (Emmett Johnson; RJ Harvey, questionable and still on IR in Sleeper, plays Sunday). Every other team 0.00. Picken Weiners has Bhayshul Tuten, ruled out, in one FLEX slot. Season FLEX averages: Lemon Squeezy 39.96, Mean Machine 26.17, Picken Weiners 25.05.",
     "st": "live"
    },
    {
@@ -8473,19 +8459,19 @@
   ]
  },
  "picks": {
-  "sub": "This week's three shows · Week 13 · updated Friday",
+  "sub": "This week's three shows · Week 13 · updated Saturday",
   "items": [
    {
     "type": "Matchup of the Week",
     "tag": "Tonight's Headliners",
-    "a": "Mean Machine",
-    "b": "I Believe in Love",
-    "fav": "Mean Machine",
-    "line": "-0.4",
-    "proj": "110.6–110.2",
-    "prob": 50,
-    "note": "It was a 17.4-point line Thursday morning. Then Rashee Rice, Kyren Williams and the Rams D/ST scored 16.70 combined, and Brenton Strange and Mike Evans each missed two practices. Now it's a coin flip for the last playoff spot, and Buccaneer51 has Emmett Johnson's 6.00 in the bank.",
-    "live": "16.70 to 6.00 after Thursday",
+    "a": "I Believe in Love",
+    "b": "Mean Machine",
+    "fav": "I Believe in Love",
+    "line": "-5.7",
+    "proj": "111.0–105.3",
+    "prob": 57,
+    "note": "Flipped. Brenton Strange was ruled out and is still Mean Machine's tight end, Mike Evans is questionable, and now I Believe in Love is a 5.7-point favorite even down 16.70 to 6.00. RJ Harvey still has to get activated, or Buccaneer51 has a zero in the FLEX too.",
+    "live": "6.00 to 16.70 after Thursday",
     "when": "Week 13 · Sunday, Dec 6 · Doors at 1 PM",
     "last": {
      "w": 12,
@@ -8502,10 +8488,10 @@
     "a": "Trevor Have I Ever",
     "b": "Young Love Hunters",
     "fav": "Trevor Have I Ever",
-    "line": "-59.3",
-    "proj": "131.4–72.1",
-    "prob": 97,
-    "note": "Young Love Hunters leads! 6.30 to 0.00, thanks to Konata Mumpfield. BeatULikeABoss should screenshot it before 1 PM Sunday. Trevor Have I Ever fixed the Dallas Goedert problem; James Cook III (illness) sat Thursday.",
+    "line": "-50.0",
+    "proj": "117.1–67.1",
+    "prob": 95,
+    "note": "Young Love Hunters still leads 6.30 to 0.00, and it'll lead until 1 PM Sunday. James Cook III has no designation and Trevor Have I Ever has 117.1 projected to 67.1. Enjoy the next 28 hours, BeatULikeABoss.",
     "live": "0.00 to 6.30 after Thursday",
     "when": "Week 13 · Sunday, Dec 6 · Doors at 1 PM",
     "last": {
@@ -8523,10 +8509,10 @@
     "a": "Lemon Squeezy",
     "b": "Chubb So Big I Waddle",
     "fav": "Lemon Squeezy",
-    "line": "-51.5",
-    "proj": "161.2–109.7",
-    "prob": 95,
-    "note": "Nobody on either roster has played yet. Malik Nabers sat Thursday again, so the spread shrank from 67.9 to 51.5, which is still a massacre. Chubb So Big I Waddle has lost seven straight and needs Tee Higgins, limited Thursday, to show up.",
+    "line": "-31.1",
+    "proj": "146.4–115.3",
+    "prob": 84,
+    "note": "Using real 2026 per-game averages, this is a 31.1-point line. Smaller, still a massacre. Malik Nabers and David Njoku are questionable and starting, Brock Bowers is out, and Chubb So Big I Waddle has lost seven straight.",
     "live": "",
     "when": "Week 13 · Sunday, Dec 6 · Doors at 1 PM",
     "last": {
@@ -8541,23 +8527,23 @@
   ]
  },
  "proj": {
-  "sub": "20,000 simulations of Weeks 13–14 · updated Friday",
+  "sub": "20,000 simulations of Weeks 13–14 · updated Saturday",
   "rows": [
    {
     "team": "Lemon Squeezy",
     "own": "TotesMagoat",
-    "wins": 11.9,
+    "wins": 11.8,
     "odds": 100,
     "bye": 100,
-    "seed": 1.0
+    "seed": 1.1
    },
    {
     "team": "50 Shades of Rae",
     "own": "superdog91",
-    "wins": 11.4,
+    "wins": 11.6,
     "odds": 100,
     "bye": 100,
-    "seed": 2.0
+    "seed": 1.9
    },
    {
     "team": "Picken Weiners",
@@ -8565,15 +8551,15 @@
     "wins": 9.7,
     "odds": 100,
     "bye": 0,
-    "seed": 3.4
+    "seed": 3.5
    },
    {
     "team": "Ceedees ships coming! 🏆",
     "own": "ChuckJ10",
-    "wins": 8.9,
+    "wins": 8.8,
     "odds": 100,
     "bye": 0,
-    "seed": 3.8
+    "seed": 3.9
    },
    {
     "team": "Trevor Have I Ever",
@@ -8581,36 +8567,36 @@
     "wins": 8.8,
     "odds": 100,
     "bye": 0,
-    "seed": 4.8
+    "seed": 4.7
    },
    {
     "team": "Mean Machine",
     "own": "BertDirty",
-    "wins": 7.1,
-    "odds": 62,
+    "wins": 7.0,
+    "odds": 64,
     "bye": 0,
     "seed": 5.9
    },
    {
     "team": "Hurts So Good",
     "own": "MakeItRains",
-    "wins": 6.8,
-    "odds": 29,
+    "wins": 6.6,
+    "odds": 24,
     "bye": 0,
-    "seed": 5.9
+    "seed": 6.0
    },
    {
     "team": "I Believe in Love",
     "own": "Buccaneer51",
-    "wins": 6.7,
-    "odds": 9,
+    "wins": 6.8,
+    "odds": 12,
     "bye": 0,
     "seed": 6.0
    },
    {
     "team": "Prepetente is the GOAT!",
     "own": "Marco_Polo",
-    "wins": 4.4,
+    "wins": 4.5,
     "odds": 0,
     "bye": 0,
     "seed": "—"
@@ -8618,7 +8604,7 @@
    {
     "team": "Hanging with Hernandez",
     "own": "G8rDuc",
-    "wins": 4.1,
+    "wins": 4.2,
     "odds": 0,
     "bye": 0,
     "seed": "—"
@@ -8626,7 +8612,7 @@
    {
     "team": "Chubb So Big I Waddle",
     "own": "RobMeyers",
-    "wins": 3.1,
+    "wins": 3.2,
     "odds": 0,
     "bye": 0,
     "seed": "—"
@@ -8640,7 +8626,7 @@
     "seed": "—"
    }
   ],
-  "out": "Prepetente is the GOAT!, Hanging with Hernandez, Chubb So Big I Waddle and Young Love Hunters: 0%, all eliminated. Week 13 starts from Thursday night's real points plus each team's season averages for starters still to play, with Bhayshul Tuten, Brenton Strange, Mike Evans, Deebo Samuel Sr., Chimere Dike and Malik Nabers counted at half after missed practices and Tommy DeVito at his Week 12 score of 15.72; Week 14 draws each team's score from its own 2026 average and standard deviation on the real Sleeper schedule. Top six by wins, then points for. Trevor Have I Ever is 99.8%, Ceedees ships coming! 🏆 99.99%."
+  "out": "Prepetente is the GOAT!, Hanging with Hernandez, Chubb So Big I Waddle and Young Love Hunters: 0%, all eliminated. Week 13 starts from Thursday night's real points plus each remaining starter's 2026 per-game average from Sleeper's season stats (D/STs use their league scoring), with Bhayshul Tuten and Brenton Strange at zero after being ruled out and Mike Evans, Malik Nabers and RJ Harvey at half; Week 14 draws each team's score from its own 2026 average and standard deviation on the real Sleeper schedule. Top six by wins, then points for. Trevor Have I Ever is 99.8%."
  },
  "rip": {
   "title": "R.I.P.",
