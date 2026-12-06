@@ -449,6 +449,25 @@ tr.file>td{background:var(--deep)!important;padding:0}
 /* desk */
 .mill{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 @media (max-width:900px){.posters,.bulletins{grid-template-columns:1fr}.wall{grid-template-columns:repeat(2,minmax(0,1fr))}.twocol,.fi{grid-template-columns:1fr}}
+@media (max-width:640px){
+.rkt,.rkt tbody{display:block;width:100%}
+.rkt thead{display:none}
+.rkt tr.rk-row{display:grid;grid-template-columns:34px auto auto minmax(0,1fr) auto;grid-template-areas:"rk tm tm tm ch" "mv rc ap ap ap" "tk tk tk tk tk";column-gap:10px;row-gap:2px;padding:10px 4px;border-bottom:1px solid var(--line)}
+.rkt tr.rk-row td{padding:0;border:0;min-width:0}
+.rkt tr.rk-row td:nth-child(1){grid-area:rk;font-size:24px;width:auto}
+.rkt tr.rk-row td:nth-child(2){grid-area:mv;font-size:12px}
+.rkt tr.rk-row td:nth-child(3){grid-area:tm;white-space:normal}
+.rkt tr.rk-row td:nth-child(4){grid-area:rc;font-size:13px}
+.rkt tr.rk-row td:nth-child(5){grid-area:ap;font-size:13px;color:var(--dim)}
+.rkt tr.rk-row td:nth-child(5)::before{content:"All-play "}
+.rkt tr.rk-row td:nth-child(6){grid-area:tk;min-width:0;margin-top:6px}
+.rkt tr.rk-row td:nth-child(7){grid-area:ch;font-size:12px;align-self:start}
+.rkt tr.file{display:block}
+.rkt tr.file[hidden]{display:none}
+.rkt tr.file>td{display:block;width:100%}
+.rkt .fi{padding:14px 12px 16px;gap:14px}
+.rkt .fi .prose p{font-size:15px}
+}
 @media (max-width:560px){.wall,.mill{grid-template-columns:1fr}.sec-head h2{font-size:26px}}
 </style>
 
@@ -568,7 +587,7 @@ tr.file>td{background:var(--deep)!important;padding:0}
   }
   function rankings(){
     var AT={};((D.history&&D.history.alltime)||[]).forEach(function(a){AT[a[0]]=a;});
-    return '<div class="sec">'+head("Power Rankings & Teams","Week "+D.week+" · tap any team for its history and write-up")+'<div class="board"><div class="scroll"><table class="t"><thead><tr><th>#</th><th>Move</th><th>Team</th><th>Record</th><th>All-play</th><th>The take</th><th></th></tr></thead><tbody>'+D.rankings.map(function(r,i){var d=r.prev-r.rk;var mv=d>0?'<span class="mv up">▲'+d+'</span>':d<0?'<span class="mv dn">▼'+(-d)+'</span>':'<span class="mv eq">–</span>';
+    return '<div class="sec">'+head("Power Rankings & Teams","Week "+D.week+" · tap any team for its history and write-up")+'<div class="board"><div class="scroll"><table class="t rkt"><thead><tr><th>#</th><th>Move</th><th>Team</th><th>Record</th><th>All-play</th><th>The take</th><th></th></tr></thead><tbody>'+D.rankings.map(function(r,i){var d=r.prev-r.rk;var mv=d>0?'<span class="mv up">▲'+d+'</span>':d<0?'<span class="mv dn">▼'+(-d)+'</span>':'<span class="mv eq">–</span>';
       var t=D.teams.filter(function(x){return x.name===r.team;})[0]; if(t){var a=AT[t.own];t.at=a?a[1]:"";t.trips=a?a[3]:"";}
       return '<tr class="rk-row" tabindex="0" aria-expanded="false" data-row="'+i+'"><td class="rk">'+r.rk+'</td><td>'+mv+'</td><td class="tm"><span class="tmn">'+esc(r.team)+'</span><span class="own">'+esc(r.own)+'</span></td><td class="num">'+esc(r.rec)+'</td><td class="num">'+esc(r.ap)+'</td><td class="take">'+esc(r.take)+'</td><td class="chev">File ▾</td></tr>'+
         '<tr class="file" data-file="'+i+'" hidden><td colspan="7">'+teamFile(t)+'</td></tr>';}).join("")+'</tbody></table></div></div></div>';
