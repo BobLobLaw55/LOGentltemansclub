@@ -1,5 +1,5 @@
 {
- "updated": "Thursday, Dec 10, 2026 · 7:30 AM ET",
+ "updated": "Friday, Dec 11, 2026 · 7:30 AM ET",
  "week": 14,
  "ticker": [
   [
@@ -41,67 +41,86 @@
  ],
  "wire": [
   {
-   "h": "Rattler in, Dak out",
-   "t": "ChuckJ10 picked up Spencer Rattler on Wednesday, dropped the Washington Commanders D/ST and put Rattler at quarterback in place of Dak Prescott, whose Cowboys are on bye. Rattler scored 14.06 in his Week 13 start for New Orleans. CeeDee Lamb is out of the Ceedees ships coming! 🏆 lineup too. Trey McBride is still in it.",
-   "src": "League transactions",
-   "url": "https://sleeper.com/leagues/1313296545755435008"
-  },
-  {
-   "h": "Three bye starters left",
-   "t": "As of Thursday morning, three Week 14 starters are on Dallas or Arizona, down from six on Wednesday: George Pickens (Picken Weiners), Trey McBride (Ceedees ships coming! 🏆) and the Arizona Cardinals D/ST (Trevor Have I Ever). RobMeyers took Tyler Allgeier out of the Chubb So Big I Waddle lineup.",
-   "src": "Sleeper schedule",
-   "url": "https://api.sleeper.com/schedule/nfl/regular/2026"
-  },
-  {
-   "h": "Gibbs misses walkthrough",
-   "t": "Jahmyr Gibbs didn't take part in Detroit's Wednesday walkthrough with his ankle. Dan Campbell says he's feeling better, but it isn't clear whether he'll practice this week. Isiah Pacheco was a full participant. Gibbs is starting for Hurts So Good in the play-in game.",
-   "src": "NFL.com",
-   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-9"
-  },
-  {
-   "h": "Judkins, Evans sit Wednesday",
-   "t": "Quinshon Judkins is in the concussion protocol and didn't practice. Mike Evans didn't practice either, and Joe Burrow (ankle, ribs) and Josh Jacobs were limited. All four are starting for Mean Machine, which now has five starters with injury tags.",
-   "src": "NFL.com",
-   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-9"
-  },
-  {
-   "h": "Daniels expected to play",
-   "t": "Jayden Daniels was limited Wednesday. Dan Quinn expects him to practice fully Thursday and Friday and play Sunday against Houston, barring a setback. He's starting for Prepetente is the GOAT!.",
-   "src": "NFL.com",
-   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-9"
-  },
-  {
-   "h": "Buccaneer51 benches two",
-   "t": "Cam Skattebo and Ollie Gordon II both missed Wednesday practice, and both are out of the I Believe in Love lineup. Ameer Abdullah and Chris Rodriguez Jr. are starting. Buccaneer51 also dropped Kendrick Bourne, who was on IR, Wednesday night.",
+   "h": "Pickens out, Addison in",
+   "t": "Bill_Buttlicker took George Pickens out of the Picken Weiners lineup after Thursday's edition and started Jordan Addison, who caught four passes for 60 yards Thursday night in New England for 10.00 points. Dallas is on bye. Picken Weiners leads Young Love Hunters 10.00 to 1.10.",
    "src": "League matchups",
    "url": "https://sleeper.com/leagues/1313296545755435008"
   },
   {
-   "h": "superdog91 adds Kedon Slovis",
-   "t": "superdog91 added quarterback Kedon Slovis Wednesday night and dropped Will Howard. Michael Penix Jr. is on the 50 Shades of Rae roster, and Atlanta put him on injured reserve this week.",
-   "src": "League transactions",
+   "h": "Two bye starters left",
+   "t": "Two Week 14 starters are still on Arizona or Dallas: Trey McBride (Ceedees ships coming! 🏆) and the Arizona Cardinals D/ST (Trevor Have I Ever). ChuckJ10's two bench tight ends, Jake Ferguson and Brevyn Spann-Ford, both play for Dallas. RedDevil904's Jacksonville Jaguars D/ST is on the bench and plays Pittsburgh Monday night.",
+   "src": "League matchups",
    "url": "https://sleeper.com/leagues/1313296545755435008"
   },
   {
-   "h": "Vikings at Patriots tonight",
-   "t": "Week 14 starts tonight in New England. Starting: Justin Jefferson (Lemon Squeezy), Aaron Jones Sr. and Hunter Henry (Chubb So Big I Waddle), T.J. Hockenson and the Minnesota Vikings D/ST (I Believe in Love), Rhamondre Stevenson (Prepetente is the GOAT!), Jordan Mason (Hanging with Hernandez), and Corey Kiner, Tai Felton and Eli Raridon (Young Love Hunters). Jordan Addison practiced fully with no designation; he's on the Picken Weiners bench.",
+   "h": "I Believe in Love banks 20.80",
+   "t": "T.J. Hockenson (five catches, 48 yards, 9.80) and the Minnesota Vikings D/ST (11.00) gave I Believe in Love a 20.80 to 0.00 lead over 50 Shades of Rae after Thursday night. Buccaneer51 needs this one to get in without help.",
+   "src": "Sleeper stats",
+   "url": "https://api.sleeper.com/stats/nfl/2026/14?season_type=regular"
+  },
+  {
+   "h": "Gibbs sits again",
+   "t": "Jahmyr Gibbs (ankle) didn't practice Thursday, his second straight missed day. Quinshon Judkins (concussion) and Mike Evans (Achilles) also sat again. Joe Burrow was upgraded to full. Gibbs is starting for Hurts So Good; Judkins, Evans and Burrow are starting for Mean Machine.",
    "src": "NFL.com",
-   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-9"
+   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-10"
+  },
+  {
+   "h": "Skattebo back in the lineup",
+   "t": "Cam Skattebo returned to practice as a limited participant Thursday after sitting Wednesday, and Buccaneer51 put him back in the I Believe in Love lineup with Ameer Abdullah on the bench. Ollie Gordon II missed practice again and is still on the bench.",
+   "src": "DraftKings Network",
+   "url": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+  },
+  {
+   "h": "Waller to the bench",
+   "t": "MakeItRains benched Darren Waller, who was upgraded to limited Thursday, and is starting Chig Okonkwo at tight end for Hurts So Good. Brenton Strange practiced fully and is starting for Mean Machine.",
+   "src": "DraftKings Network",
+   "url": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+  },
+  {
+   "h": "Buccaneer51 adds Joe Mixon",
+   "t": "Buccaneer51 picked up Joe Mixon Thursday morning and dropped Mack Hollins. Mixon signed to Seattle's practice squad Tuesday and hasn't played since 2024. Hollins caught two passes for 14 yards for New England Thursday night.",
+   "src": "CBS Sports",
+   "url": "https://cbssports.com/nfl/news/seahawks-sign-joe-mixon-practice-squad-report"
+  },
+  {
+   "h": "Patriots D/ST scores 12 on the bench",
+   "t": "The New England Patriots D/ST scored 12.00 on the Prepetente is the GOAT! bench Thursday night. Marco_Polo is starting the Chicago Bears D/ST, which won the Week 11 defense payout. Rhamondre Stevenson scored 7.50 in the lineup.",
+   "src": "League matchups",
+   "url": "https://sleeper.com/leagues/1313296545755435008"
+  },
+  {
+   "h": "Daniels full on Thursday",
+   "t": "Jayden Daniels was a full participant Thursday after a limited Wednesday. He's starting for Prepetente is the GOAT! against Trevor Have I Ever.",
+   "src": "NFL.com",
+   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-10"
   }
  ],
  "stories": [
   {
-   "id": "thu1210",
+   "id": "fri1211",
    "kicker": "Lineup Watch",
    "by": "tre",
-   "title": "Kickoff is tonight. ChuckJ10 found a quarterback, and George Pickens is still starting for Picken Weiners.",
-   "dek": "Three bye-week players are left in Week 14 lineups, down from six. Mean Machine's play-in line fell from 11.9 to 6.1 after two of its starters missed Wednesday's practice.",
+   "title": "Bill_Buttlicker finally benched George Pickens. Jordan Addison gave Picken Weiners 10.00 on Thursday night.",
+   "dek": "Two bye-week players are left in Week 14 lineups. I Believe in Love banked 20.80 on Thursday and is still the long shot in the play-in race.",
    "body": [
-    "Wednesday morning there were six bye-week players in four Week 14 lineups. Thursday morning there are three. ChuckJ10 did most of the cleanup. He picked up Spencer Rattler on Wednesday, dropped the Washington Commanders D/ST to do it and put Rattler at quarterback in place of Dak Prescott. Rattler scored 14.06 in his Week 13 start for New Orleans. That isn't Prescott's 21.55 average, but it beats a zero. CeeDee Lamb is out of the lineup too. Trey McBride is still in it, and Arizona still isn't playing.",
-    "RobMeyers took Tyler Allgeier out of the Chubb So Big I Waddle lineup. That leaves McBride, the Arizona Cardinals D/ST for Trevor Have I Ever, with the Jacksonville Jaguars D/ST sitting on RedDevil904's bench, and George Pickens for Picken Weiners.",
-    "That last one is the commissioner. Third straight morning. Pickens averages 15.80 and Dallas doesn't play this week. Jordan Addison practiced in full Wednesday, has no injury designation and plays tonight, and he's on the Picken Weiners bench. So are Cooper Kupp and DeMario Douglas. Picken Weiners is a 52.4-point favorite over Young Love Hunters and probably wins anyway. But a win is the 3 seed, a loss lets Ceedees ships coming! 🏆 pass him on points, and Bill_Buttlicker is supposed to be the guy in this league who knows where the lineup button is.",
-    "The play-in game got closer. Quinshon Judkins is in the concussion protocol and Mike Evans didn't practice Wednesday, and both are starting for Mean Machine. Jahmyr Gibbs missed the Lions' walkthrough, and he's starting for Hurts So Good; Dan Campbell says the ankle is feeling better. Nobody did anything wrong here. It's just the week. Mean Machine is now a 6.1-point favorite, down from 11.9, and 58% to win. New simulations: Mean Machine 42.3%, Hurts So Good 34.2%, I Believe in Love 23.5%.",
-    "And credit where it's due. Cam Skattebo and Ollie Gordon II both missed practice, and Buccaneer51 already has them on the bench, with Ameer Abdullah and Chris Rodriguez Jr. starting. Three days before kickoff. That's how you manage a lineup, Bill_Buttlicker. Minnesota plays New England tonight. Set your lineups."
+    "Three straight mornings, George Pickens was in the lineup. Then, sometime between Thursday's edition and kickoff, Bill_Buttlicker took George Pickens out of the Picken Weiners lineup and put Jordan Addison in. Addison caught four passes for 60 yards in New England, 10.00 points, a point over his 9.00 average and 10.00 more than Pickens gets this week with Dallas on bye. DeMario Douglas scored 8.10 on the bench. Nobody gets a medal for fixing a lineup on the fourth day, but Picken Weiners leads Young Love Hunters 10.00 to 1.10.",
+    "That 1.10 is the other half of the story. Young Love Hunters had three Thursday starters, Corey Kiner, Tai Felton and Eli Raridon, who average 16.46 points between them. They scored 1.10, all of it Kiner's 11 rushing yards. The line went from 52.4 to 72.5, the biggest of the week, and Picken Weiners is the 3 seed in 99.0% of 20,000 simulations. BeatULikeABoss is still playing for the No. 1 pick, and he's playing hard.",
+    "Two bye-week starters are left. Trey McBride is still the tight end for Ceedees ships coming! 🏆, and in fairness to ChuckJ10, both tight ends on his bench, Jake Ferguson and Brevyn Spann-Ford, play for Dallas. That's a waiver claim, not a mystery. The Arizona Cardinals D/ST is still starting for Trevor Have I Ever, with the Jacksonville Jaguars D/ST on the bench and playing Monday night. Both teams are in. They're 4 and 5 in almost every simulation, and 4 plays 5 in the first round, so this is about who gets the higher seed, not whether either one gets in.",
+    "The play-in. I Believe in Love leads 50 Shades of Rae 20.80 to 0.00 after T.J. Hockenson's 9.80 and the Minnesota Vikings D/ST's 11.00. It's still a 35.4-point underdog, and its odds actually dipped, 23.5% to 22.2%, because those two average 23.67 and came in under it. Buccaneer51 put Cam Skattebo back in the lineup after he practiced Thursday. Mean Machine is now a 3.1-point favorite over Hurts So Good, down from 6.1, and 54% to win. Jahmyr Gibbs missed practice again Thursday. So did Quinshon Judkins and Mike Evans. Joe Burrow went full. MakeItRains benched Darren Waller for Chig Okonkwo.",
+    "Simulations: Mean Machine 41.7%, Hurts So Good 36.0%, I Believe in Love 22.2%. Friday's injury reports decide a lot of this. BertDirty and MakeItRains, inactives come out 90 minutes before kickoff on Sunday. Be awake."
+   ]
+  },
+  {
+   "id": "fri1211b",
+   "kicker": "Thursday Night",
+   "by": "mouth",
+   "title": "TWELVE POINTS ON THE BENCH! THE PATRIOTS D/ST OUTSCORED THE ENTIRE PREPETENTE IS THE GOAT! LINEUP ON THURSDAY NIGHT!",
+   "dek": "Thursday night's bench report: 12.00 from a defense Marco_Polo didn't start, 9.40 from Romeo Doubs for MakeItRains and 4.54 from Kirk Cousins for RedDevil904.",
+   "body": [
+    "I STAYED UP! I WATCHED THE WHOLE THING! Vikings at Patriots! And the best fantasy performance on Thursday night for Prepetente is the GOAT! was on THE BENCH! The NEW ENGLAND PATRIOTS D/ST! TWELVE POINTS! Marco_Polo's lineup scored SEVEN POINT FIVE! Rhamondre Stevenson, 7.50! THE BENCH DEFENSE BEAT THE WHOLE LINEUP!",
+    "OK! OK! FAIR IS FAIR! He's starting the CHICAGO BEARS D/ST, which WON THE WEEK 11 DEFENSE PAYOUT with 17.00 and averages 9.33! The Patriots average 6.91! It was the RIGHT CALL ON PAPER! IT'S JUST THAT PAPER DOESN'T SCORE POINTS ON THURSDAY NIGHT!",
+    "Hurts So Good! ROMEO DOUBS! 9.40 on the bench! And TOMMY DeVITO, 2.82 on the bench, and I'm GLAD that one's on the bench! MakeItRains is in a PLAY-IN GAME and none of his starters played Thursday, so he's at ZERO! Mean Machine's at ZERO! IT'S ZERO TO ZERO! THE MOST IMPORTANT GAME OF THE WEEK HASN'T STARTED!",
+    "And JORDAN MASON! A TOUCHDOWN! 11.00 POINTS for Hanging with Hernandez! G8rDuc is ELIMINATED and he's LEADING Lemon Squeezy... NO HE'S NOT! JUSTIN JEFFERSON, 15.30! Lemon Squeezy leads 15.30 to 11.00! TotesMagoat WINS THURSDAY TOO! HE WINS EVERYTHING! I NEED A DUNKIN'!"
    ]
   },
   {
@@ -115,19 +134,6 @@
     "Hurts So Good has two tagged starters, Jahmyr Gibbs and Darren Waller, worth 39.11 points a week, a Quotient of 30.7%. I Believe in Love has zero. Buccaneer51 benched Cam Skattebo and Ollie Gordon II after both missed Wednesday practice. A Quotient of 0.0% is the best score in the league. I Believe in Love is also in third place in the play-in race. My model has decided these facts are unrelated.",
     "The line: Mean Machine 127.5, Hurts So Good 121.4, a 6.1-point spread and 58% for BertDirty. On Wednesday it was 11.9 and 65%. That's 5.8 points of spread lost in 24 hours without a single game being played. I'm calling it Overnight Shrinkage, and I'm told I have to stop using that term on air.",
     "Updated play-in odds over 20,000 simulations: Mean Machine 42.3%, Hurts So Good 34.2%, I Believe in Love 23.5%. I gave Gibbs, Judkins, Evans, Waller and Tre' Harris each a 50% chance to play, because Wednesday DNPs are coin flips with a press conference. Everybody else plays. Bye-week starters score zero, which is the only number in this column I'd bet my own money on."
-   ]
-  },
-  {
-   "id": "wed1209b",
-   "kicker": "Waiver Wire",
-   "by": "mouth",
-   "title": "THREE HUNDRED DOLLARS! G8rDuc BLOWS $300 ON XAVIER RESTREPO FOR A TEAM THAT'S ELIMINATED!",
-   "dek": "Hanging with Hernandez is 4‑9 and done. G8rDuc spent $300 on a receiver with 11.90 points in his best week and has $84 left.",
-   "body": [
-    "I WOKE UP! I CHECKED THE WIRE! THREE HUNDRED DOLLARS! G8rDuc put $300 OF FAAB on XAVIER RESTREPO! Seven catches, 49 yards, 11.90 POINTS in Week 13! The week before that? 1.70! THE WEEK BEFORE THAT? 1.50! HANGING WITH HERNANDEZ IS ELIMINATED! WHO WERE YOU BIDDING AGAINST?!",
-    "And he DROPPED JAUAN JENNINGS to do it! Jennings DOESN'T HAVE AN NFL TEAM! The Vikings waived him! Ten catches in EIGHT GAMES! So at least that part makes sense! THE ONE PART!",
-    "Hanging with Hernandez has $84 left! $84! G8rDuc spent 916 of his $1,000 this season, the MOST IN THE LEAGUE, and he's 4-9! superdog91 spent $51 and he's 11-2! TotesMagoat spent ZERO DOLLARS and he's 11-2! THE MONEY ISN'T THE PROBLEM, G8rDuc! THE MONEY WAS NEVER THE PROBLEM!",
-    "OK, fine. FINE. It's a dynasty league. Restrepo is 24. G8rDuc has NO 2027 PICKS because TotesMagoat owns his first. If you've got no picks, the waiver wire IS your draft. I hate that this makes sense. I'm still YELLING about it. THREE HUNDRED DOLLARS!"
    ]
   },
   {
@@ -353,7 +359,7 @@
    "own": "TotesMagoat",
    "rec": "11-2",
    "ap": "127-16",
-   "take": "11-2. Beat Chubb So Big I Waddle by 50.76, the biggest margin of Week 13, and won the FLEX payout. Most points in the league. Brock Bowers is back in the lineup, and Lemon Squeezy is a 63.0-point favorite over Hanging with Hernandez, the biggest line of Week 14."
+   "take": "11-2, most points in the league, the 1 seed in 97.4% of simulations. Justin Jefferson scored 15.30 Thursday night and Lemon Squeezy leads Hanging with Hernandez 15.30 to 11.00. A 56.7-point favorite, second-biggest line of the week now."
   },
   {
    "rk": 2,
@@ -362,7 +368,7 @@
    "own": "superdog91",
    "rec": "11-2",
    "ap": "102-41",
-   "take": "Seven straight wins, 11-2, bye locked. A 34.7-point favorite over I Believe in Love, whose season depends on this game. superdog91 added Kedon Slovis Wednesday night."
+   "take": "Seven straight wins, 11-2, bye locked. Down 20.80 to 0.00 to I Believe in Love after Thursday and still a 35.4-point favorite. superdog91 added Kedon Slovis Wednesday night."
   },
   {
    "rk": 3,
@@ -371,7 +377,7 @@
    "own": "Bill_Buttlicker",
    "rec": "9-4",
    "ap": "83-59-1",
-   "take": "9-4 and in. Beat Young Love Hunters and it's the 3 seed; it's a 52.4-point favorite. Third straight morning with George Pickens in the lineup and Dallas on bye, and Jordan Addison, who plays Thursday, on the bench. Cam Ward's five straight 20-point games are all on the bench too."
+   "take": "9-4 and in. Bill_Buttlicker finally benched George Pickens and Jordan Addison scored 10.00 Thursday. Leads Young Love Hunters 10.00 to 1.10 and is a 72.5-point favorite, the biggest of the week. The 3 seed in 99.0% of simulations. Cam Ward is still on the bench."
   },
   {
    "rk": 4,
@@ -380,7 +386,7 @@
    "own": "ChuckJ10",
    "rec": "8-5",
    "ap": "115-28",
-   "take": "Three straight wins, 8-5, second in points. ChuckJ10 picked up Spencer Rattler and benched Dak Prescott and CeeDee Lamb. Two out of three: Trey McBride is still starting on a bye. A 30.5-point favorite over Chubb So Big I Waddle anyway."
+   "take": "Three straight wins, 8-5, second in points. Spencer Rattler at quarterback, CeeDee Lamb and Dak Prescott on the bench. Trey McBride is still starting on a bye, and both bench tight ends play for Dallas. A 22.6-point favorite over Chubb So Big I Waddle."
   },
   {
    "rk": 5,
@@ -389,7 +395,7 @@
    "own": "RedDevil904",
    "rec": "8-5",
    "ap": "78-65",
-   "take": "8-5 and in. Beat Young Love Hunters by 6.50 as a 48.6-point favorite. As of Thursday the Arizona Cardinals D/ST is on bye and still starting, with the Jacksonville Jaguars D/ST on the bench."
+   "take": "8-5 and in. The Arizona Cardinals D/ST is on bye and still starting, with the Jacksonville Jaguars D/ST on the bench. A 24.7-point favorite over Prepetente is the GOAT!, down 7.50 to 0.00."
   },
   {
    "rk": 6,
@@ -398,7 +404,7 @@
    "own": "Buccaneer51",
    "rec": "7-6",
    "ap": "59-83-1",
-   "take": "7-6. Beat 50 Shades of Rae on Sunday and it's in; it's a 34.7-point underdog and 23.5% in the simulations. Buccaneer51 benched Cam Skattebo and Ollie Gordon II after both missed practice. The only playoff contender with no tagged starters."
+   "take": "7-6. Leads 50 Shades of Rae 20.80 to 0.00 after T.J. Hockenson and the Minnesota Vikings D/ST. Win and it's in. Still a 35.4-point underdog and 22.2% in the simulations. Cam Skattebo is back in the lineup."
   },
   {
    "rk": 7,
@@ -407,7 +413,7 @@
    "own": "BertDirty",
    "rec": "6-7",
    "ap": "70-73",
-   "take": "6-7 after scoring 77.84, the lowest score of Week 13. Still the sixth-seed favorite at 42.3%, but the play-in line fell from 11.9 to 6.1. Five starters have injury tags, including Quinshon Judkins and Mike Evans, who didn't practice Wednesday."
+   "take": "6-7, still the sixth-seed favorite at 41.7%. Now a 3.1-point favorite over Hurts So Good, down from 6.1. Quinshon Judkins and Mike Evans missed practice again Thursday and are still starting; Joe Burrow went full."
   },
   {
    "rk": 8,
@@ -416,7 +422,7 @@
    "own": "MakeItRains",
    "rec": "6-7",
    "ap": "79-64",
-   "take": "6-7, lost 157.18 to 126.20 to 50 Shades of Rae, the highest losing score of Week 13. Up to 34.2% to get in and a 6.1-point underdog to Mean Machine. Jahmyr Gibbs missed Wednesday's walkthrough and is still in the lineup."
+   "take": "6-7, 36.0% to get in, a 3.1-point underdog to Mean Machine. Jahmyr Gibbs missed practice again Thursday and is still in the lineup. Darren Waller is out of it, Chig Okonkwo in. Romeo Doubs scored 9.40 on the bench Thursday."
   },
   {
    "rk": 9,
@@ -425,7 +431,7 @@
    "own": "G8rDuc",
    "rec": "4-9",
    "ap": "48-95",
-   "take": "4-9, eliminated. Lost 129.92 to 96.68 with Bryce Young's 21.20 on the bench. Spent $300 on Xavier Restrepo and gets Lemon Squeezy as a 63.0-point underdog."
+   "take": "4-9, eliminated. Jordan Mason scored a touchdown Thursday, 11.00 points, and Hanging with Hernandez trails Lemon Squeezy 15.30 to 11.00. A 56.7-point underdog. $84 of FAAB left."
   },
   {
    "rk": 10,
@@ -434,7 +440,7 @@
    "own": "Marco_Polo",
    "rec": "4-9",
    "ap": "37-106",
-   "take": "4-9, eliminated. Lost 129.50 to 113.00 to Picken Weiners. Jayden Daniels was limited Wednesday and is expected to play; he's starting against Trevor Have I Ever as a 20.0-point underdog."
+   "take": "4-9, eliminated. Leads Trevor Have I Ever 7.50 to 0.00, with 12.00 from the New England Patriots D/ST on the bench. Jayden Daniels practiced fully Thursday and is starting."
   },
   {
    "rk": 11,
@@ -443,7 +449,7 @@
    "own": "RobMeyers",
    "rec": "3-10",
    "ap": "52-91",
-   "take": "3-10, eighth straight loss, and lost the FLEX payout by 2.00 on Monday night. RobMeyers moved Tyler Allgeier out of the lineup. A 30.5-point underdog to Ceedees ships coming! 🏆. Eliminated."
+   "take": "3-10, eighth straight loss, eliminated. Aaron Jones Sr. and Hunter Henry put up 17.00 Thursday night, and that's a 17.00 to 0.00 lead on Ceedees ships coming! 🏆. Still a 22.6-point underdog."
   },
   {
    "rk": 12,
@@ -452,7 +458,7 @@
    "own": "BeatULikeABoss",
    "rec": "1-12",
    "ap": "7-136",
-   "take": "1-12. Scored 92.06 and lost by 6.50, its second-best score of the season. Gets Picken Weiners as a 52.4-point underdog. Plays for the No. 1 pick."
+   "take": "1-12. Three Thursday starters, 1.10 points. A 72.5-point underdog to Picken Weiners. Plays for the No. 1 pick and is very good at it."
   }
  ],
  "teams": [
@@ -472,7 +478,7 @@
     "Swift kick in the Lance (2022, champion)",
     "Taylor (&) Swift (2021, champion)"
    ],
-   "w7": "vs. Hanging with Hernandez · favored by 63.0 (173.7–110.7) · 98% to win · Week 14",
+   "w7": "vs. Hanging with Hernandez · favored by 56.7 (170.6–113.9) · 97% to win · Week 14 · 15.30 to 11.00 after Thursday",
    "inj": [
     "Brock Bowers (ankle, questionable, starting)",
     "Colston Loveland (knee, out, benched)",
@@ -482,9 +488,9 @@
     "Malik Nabers (heel, questionable, benched)"
    ],
    "body": [
-    "TotesMagoat is 11-2 after Week 13, 1st in the standings, with 2182.82 points (1st in the league) and a 127-16 all-play record. In the playoffs in all 20,000 simulations, average seed 1.1.",
+    "TotesMagoat is 11-2 after Week 13, 1st in the standings, with 2182.82 points (1st in the league) and a 127-16 all-play record. In the playoffs in all 20,000 simulations, average seed 1.0.",
     "Week 13: 163.12 and a 50.76-point win over Chubb So Big I Waddle, the biggest margin of the week. Justin Jefferson 41.90, Zach Charbonnet 26.50, Christian McCaffrey 24.80. Charbonnet's Monday night won TotesMagoat the FLEX payout, 31.70 to 29.70. Rome Odunze scored 31.90 on the bench while Malik Nabers started for 4.70.",
-    "Week 14: Hanging with Hernandez, favored by 63.0, the biggest spread of the week. Brock Bowers is questionable and back in the lineup; Drake Maye is out and on the bench. Justin Jefferson plays Thursday night. The 1 seed is TotesMagoat's unless Lemon Squeezy loses and 50 Shades of Rae wins. Six firsts in the next three drafts and a 25.4 core age. This is the problem everybody else has for the next five years."
+    "Week 14: Hanging with Hernandez, favored by 56.7, up 15.30 to 11.00 after Justin Jefferson's Thursday night. Brock Bowers was limited Thursday and is starting; Drake Maye is out and on the bench. The 1 seed in 97.4% of simulations; it only slips if Lemon Squeezy loses and 50 Shades of Rae wins. Six firsts in the next three drafts and a 25.4 core age. This is the problem everybody else has for the next five years."
    ]
   },
   {
@@ -502,10 +508,10 @@
     "Rebuild 3.0 (2022, 5-9)",
     "RB Graveyard (2021, 6-8)"
    ],
-   "w7": "vs. Prepetente is the GOAT! · favored by 20.0 (123.3–103.3) · 74% to win · Week 14",
+   "w7": "vs. Prepetente is the GOAT! · favored by 24.7 (121.2–96.6) · 79% to win · Week 14 · 0.00 to 7.50 after Thursday",
    "inj": [
-    "Jerry Jeudy (hip, questionable, starting)",
     "Matthew Golden (ankle, questionable, starting)",
+    "Jerry Jeudy (hip, questionable, starting)",
     "Dallas Goedert (shoulder, questionable, benched)",
     "Jadarian Price (knee - acl, IR, benched)",
     "Joshua Palmer (hamstring, IR, benched)",
@@ -514,7 +520,7 @@
    "body": [
     "RedDevil904 is 8-5 after Week 13, 5th in the standings, with 1675.24 points (6th in the league) and a 78-65 all-play record. In the playoffs in all 20,000 simulations, average seed 4.8.",
     "Week 13: 98.56 to 92.06 over Young Love Hunters as a 48.6-point favorite. Matthew Golden 26.60, James Cook III 14.30. The two FLEX starters scored 5.00, and Kirk Cousins scored 22.68 on the bench behind Trevor Lawrence's 10.56.",
-    "Week 14: Prepetente is the GOAT!, favored by 20.0. As of Thursday the Arizona Cardinals D/ST is on bye and still in the lineup, with the Jacksonville Jaguars D/ST on the bench. Jerry Jeudy and Matthew Golden are questionable and starting. No 2027 first, second or third, and Lamar Jackson is on IR. This year is the year."
+    "Week 14: Prepetente is the GOAT!, favored by 24.7 and down 7.50 to 0.00. The Arizona Cardinals D/ST is on bye and still in the lineup, with the Jacksonville Jaguars D/ST on the bench for Monday night. Jerry Jeudy and Matthew Golden were limited Thursday and are starting. The 5 seed in 83.6% of simulations. No 2027 first, second or third, and Lamar Jackson is on IR. This year is the year."
    ]
   },
   {
@@ -535,7 +541,7 @@
     "Pattys Pub (2020)",
     "The worst biggest wiener (2019, as ThrockMorton515)"
    ],
-   "w7": "vs. Young Love Hunters · favored by 52.4 (127.1–74.7) · 95% to win · Week 14",
+   "w7": "vs. Young Love Hunters · favored by 72.5 (132.6–60.2) · 99% to win · Week 14 · 10.00 to 1.10 after Thursday",
    "inj": [
     "D'Andre Swift (knee, questionable, starting)",
     "Alec Pierce (heel, IR)",
@@ -545,9 +551,9 @@
     "Joe Royer (personal, PUP, on taxi)"
    ],
    "body": [
-    "Bill_Buttlicker is 9-4 after Week 13, 3rd in the standings, with 1716.20 points (4th in the league) and a 83-59-1 all-play record. In the playoffs in all 20,000 simulations, average seed 3.1.",
+    "Bill_Buttlicker is 9-4 after Week 13, 3rd in the standings, with 1716.20 points (4th in the league) and a 83-59-1 all-play record. In the playoffs in all 20,000 simulations, average seed 3.0.",
     "Week 13: 129.50 to 113.00 over Prepetente is the GOAT!. Down 1.80 going into Monday, the Seattle Seahawks D/ST scored 13.00 and George Pickens 5.30. Ja'Marr Chase 29.20, Saquon Barkley 24.80, George Kittle 15.80 in the FLEX in place of Bhayshul Tuten. Cam Ward scored 28.10 on the bench behind Patrick Mahomes' 13.20; the bench scored 107.60.",
-    "Week 14: Young Love Hunters, favored by 52.4. Win and it's the 3 seed. As of Thursday morning George Pickens is still in the lineup with Dallas on bye. Jordan Addison (full practice, no designation, plays Thursday), Cooper Kupp and DeMario Douglas are on the bench. Cam Ward has 28.10, 25.42, 23.22, 20.14 and 27.26 in his last five games, all on the bench. Two 2027 firsts and KC Concepcion Jr. (128.80 points) on taxi."
+    "Week 14: Young Love Hunters, favored by 72.5, the biggest line of the week. Bill_Buttlicker benched George Pickens after Thursday's edition, and Jordan Addison scored 10.00 Thursday night; it's 10.00 to 1.10. The 3 seed in 99.0% of simulations. D'Andre Swift was limited Wednesday and Thursday and is starting. Cam Ward is still on the bench, behind Patrick Mahomes. Two 2027 firsts and KC Concepcion Jr. on the roster; the window is open both ways."
    ]
   },
   {
@@ -567,7 +573,7 @@
     "Rae Day (2020, champion)",
     "50 Shades of RAE (2019, champion)"
    ],
-   "w7": "vs. I Believe in Love · favored by 34.7 (152.9–118.2) · 87% to win · Week 14",
+   "w7": "vs. I Believe in Love · favored by 35.4 (152.9–117.4) · 87% to win · Week 14 · 0.00 to 20.80 after Thursday",
    "inj": [
     "Christian Watson (ribs, questionable, starting)",
     "De'Von Achane (knee - acl, IR)",
@@ -577,9 +583,9 @@
     "Tank Dell (shoulder, questionable, benched)"
    ],
    "body": [
-    "superdog91 is 11-2 after Week 13, 2nd in the standings, with 2012.64 points (3rd in the league) and a 102-41 all-play record. In the playoffs in all 20,000 simulations, average seed 1.9.",
+    "superdog91 is 11-2 after Week 13, 2nd in the standings, with 2012.64 points (3rd in the league) and a 102-41 all-play record. In the playoffs in all 20,000 simulations, average seed 2.0.",
     "Week 13: 157.18 over Hurts So Good for the seventh straight win. Tetairoa McMillan 24.40, Josh Allen 22.68, Christian Watson 21.30. Pat Bryant scored 31.50 and Reggie Virgil 26.40 on the bench; the bench totaled 111.90, the most in the league.",
-    "Week 14: I Believe in Love, favored by 34.7. Pat Bryant is in the FLEX, Christian Watson is questionable and starting. superdog91 added Kedon Slovis and dropped Will Howard Wednesday night, and Michael Penix Jr. is now on IR. The bye is locked, and the 1 seed needs a Lemon Squeezy loss. Puka Nacua is still on IR."
+    "Week 14: I Believe in Love, favored by 35.4 and down 20.80 to 0.00 after Thursday. Christian Watson was limited Thursday and is starting. superdog91 added Kedon Slovis Wednesday night; Michael Penix Jr. is on IR and says he expects to be back by Week 18. The bye is locked, and the 1 seed needs a Lemon Squeezy loss. Puka Nacua is still on IR."
    ]
   },
   {
@@ -597,9 +603,9 @@
     "Times Up! (2022, third place)",
     "LetsGetPhyZekiel!!! (2019, third place)"
    ],
-   "w7": "vs. Chubb So Big I Waddle · favored by 30.5 (142.1–111.6) · 84% to win · Week 14",
+   "w7": "vs. Chubb So Big I Waddle · favored by 22.6 (132.6–110.0) · 77% to win · Week 14 · 0.00 to 17.00 after Thursday",
    "inj": [
-    "A.J. Brown (hamstring, IR, benched)",
+    "A.J. Brown (hamstring, IR)",
     "CeeDee Lamb (ankle, questionable, benched)",
     "Chris Godwin Jr. (shoulder, questionable, benched)",
     "Davante Adams (hamstring, IR)",
@@ -607,9 +613,9 @@
     "Michael Wilson (neck, IR)"
    ],
    "body": [
-    "ChuckJ10 is 8-5 after Week 13, 4th in the standings, with 2023.40 points (2nd in the league) and a 115-28 all-play record. In the playoffs in all 20,000 simulations, average seed 4.1.",
+    "ChuckJ10 is 8-5 after Week 13, 4th in the standings, with 2023.40 points (2nd in the league) and a 115-28 all-play record. In the playoffs in all 20,000 simulations, average seed 4.2.",
     "Week 13: 129.92 to 96.68 over Hanging with Hernandez, third straight win. Drake London 22.80, CeeDee Lamb 21.90, Kenneth Walker III 19.00. Dak Prescott scored 8.82 on Monday night.",
-    "Week 14: Chubb So Big I Waddle, favored by 30.5. ChuckJ10 picked up Spencer Rattler on Wednesday and started him over Dak Prescott, and CeeDee Lamb is on the bench. Trey McBride is still in the lineup with Arizona on bye. Win and it's the 3 seed if Picken Weiners loses. One first in the next three drafts, so this is the window."
+    "Week 14: Chubb So Big I Waddle, favored by 22.6, down 17.00 to 0.00 after Thursday. Spencer Rattler is at quarterback and CeeDee Lamb is on the bench. Trey McBride is still in the lineup with Arizona on bye, and the two bench tight ends, Jake Ferguson and Brevyn Spann-Ford, are on Dallas. The 4 seed in 83.3% of simulations, which means Trevor Have I Ever in round one. One first in the next three drafts, so this is the window."
    ]
   },
   {
@@ -627,19 +633,19 @@
     "Show us Your Pitts (2021)",
     "Vick in a Box (2020, third place)"
    ],
-   "w7": "vs. Mean Machine · 6.1-point underdog (121.4–127.5) · 42% to win · Week 14",
+   "w7": "vs. Mean Machine · 3.1-point underdog (121.1–124.2) · 46% to win · Week 14 · 0.00 to 0.00 after Thursday",
    "inj": [
-    "Darren Waller (knee, questionable, starting)",
     "Jahmyr Gibbs (ankle, questionable, starting)",
+    "Jakobi Meyers (ankle, questionable, starting)",
     "Chimere Dike (shoulder, IR)",
+    "Darren Waller (knee, questionable, benched)",
     "De'Zhaun Stribling (ankle, IR)",
-    "Deebo Samuel Sr. (shoulder, questionable, benched)",
-    "Jahan Dotson (hamstring, questionable, benched)"
+    "Deebo Samuel Sr. (shoulder, questionable, benched)"
    ],
    "body": [
-    "MakeItRains is 6-7 after Week 13, 8th in the standings, with 1655.74 points (7th in the league) and a 79-64 all-play record. Makes the playoffs in 29.0% of 20,000 simulations.",
+    "MakeItRains is 6-7 after Week 13, 8th in the standings, with 1655.74 points (7th in the league) and a 79-64 all-play record. Makes the playoffs in 36.0% of 20,000 simulations.",
     "Week 13: 126.20 in a 30.98-point loss to 50 Shades of Rae, the highest losing score of the week. Jahmyr Gibbs scored 24.50 before he was carted off with an ankle injury. Tommy DeVito 23.70, Jakobi Meyers 17.30.",
-    "Week 14: Mean Machine, a 6.1-point underdog, in a play-in game. 34.2% to make it, up from 29.0%. Jahmyr Gibbs missed Wednesday's walkthrough and is in the lineup; Darren Waller didn't practice and is starting too. Every first-round pick is still MakeItRains' own, so missing isn't the end of the world."
+    "Week 14: Mean Machine, a 3.1-point underdog, in a play-in game, 0.00 to 0.00. 36.0% to make it. Jahmyr Gibbs missed practice Wednesday and Thursday and is still in the lineup; Darren Waller is on the bench and Chig Okonkwo is starting. Romeo Doubs scored 9.40 on the bench Thursday. Every first-round pick is still MakeItRains' own, so missing isn't the end of the world."
    ]
   },
   {
@@ -656,19 +662,19 @@
     "RobMeyers (2020)",
     "MayfieldfFor6 (2019)"
    ],
-   "w7": "vs. Ceedees ships coming! 🏆 · 30.5-point underdog (111.6–142.1) · 16% to win · Week 14",
+   "w7": "vs. Ceedees ships coming! 🏆 · 22.6-point underdog (110.0–132.6) · 23% to win · Week 14 · 17.00 to 0.00 after Thursday",
    "inj": [
-    "Denzel Boston (quadriceps, questionable, starting)",
-    "Tee Higgins (hamstring, questionable, starting)",
     "Tre' Harris (back, questionable, starting)",
+    "Denzel Boston (quadriceps, questionable, starting)",
     "Brenen Thompson (hamstring, IR, on taxi)",
     "Carson Beck (back, out, on taxi)",
+    "Darnell Washington (knee, questionable, benched)",
     "David Montgomery (foot, IR)"
    ],
    "body": [
     "RobMeyers is 3-10 after Week 13, 11th in the standings, with 1428.90 points (9th in the league) and a 52-91 all-play record. Eliminated.",
     "Week 13: 112.36 in a 50.76-point loss to Lemon Squeezy, the eighth straight. Caleb Williams 23.16, Tyler Allgeier 21.80. Lost the FLEX payout by 2.00 on Monday night. Shedeur Sanders scored 22.86 on the bench.",
-    "Week 14: Ceedees ships coming! 🏆, a 30.5-point underdog. Tyler Allgeier is out of the lineup now. Tee Higgins, Denzel Boston and Tre' Harris are questionable and starting. Owns every one of its picks. Rebuild."
+    "Week 14: Ceedees ships coming! 🏆, a 22.6-point underdog, up 17.00 to 0.00 after Aaron Jones Sr. (9.70) and Hunter Henry (7.30) on Thursday night. Denzel Boston and Tre' Harris were limited Thursday and are starting. Owns every one of its picks. Rebuild."
    ]
   },
   {
@@ -683,9 +689,9 @@
    "past": [
     "Name Under Construction (2025, 5-9, as bucaneer50)"
    ],
-   "w7": "vs. 50 Shades of Rae · 34.7-point underdog (118.2–152.9) · 13% to win · Week 14",
+   "w7": "vs. 50 Shades of Rae · 35.4-point underdog (117.4–152.9) · 13% to win · Week 14 · 20.80 to 0.00 after Thursday",
    "inj": [
-    "Cam Skattebo (calf, questionable, benched)",
+    "Cam Skattebo (calf, questionable, starting)",
     "Jeremiyah Love (ankle, IR, benched)",
     "Mac Jones (ankle, questionable, benched)",
     "Ollie Gordon II (ankle, questionable, benched)",
@@ -693,9 +699,9 @@
     "Wan'Dale Robinson (ankle, IR)"
    ],
    "body": [
-    "Buccaneer51 is 7-6 after Week 13, 6th in the standings, with 1481.16 points (8th in the league) and a 59-83-1 all-play record. Makes the playoffs in 26.1% of 20,000 simulations.",
+    "Buccaneer51 is 7-6 after Week 13, 6th in the standings, with 1481.16 points (8th in the league) and a 59-83-1 all-play record. Makes the playoffs in 22.2% of 20,000 simulations.",
     "Week 13: 90.12 to 77.84 over Mean Machine. RJ Harvey 17.60, Ladd McConkey 17.20, Jared Goff 16.32. Bo Nix scored 22.42 on the bench. Buccaneer51 traded a 2029 4th for Keenan Allen on Sunday.",
-    "Week 14: 50 Shades of Rae, a 34.7-point underdog. Win and it's in. Lose and the winner of Mean Machine vs. Hurts So Good takes the sixth seed on points. 23.5% in the simulations. Cam Skattebo and Ollie Gordon II missed practice and are on the bench, with Ameer Abdullah and Chris Rodriguez Jr. starting. Zero starters with an injury tag. Kendrick Bourne was dropped Wednesday."
+    "Week 14: 50 Shades of Rae, a 35.4-point underdog, up 20.80 to 0.00 after T.J. Hockenson (9.80) and the Minnesota Vikings D/ST (11.00). Win and it's in. Lose and the winner of Mean Machine vs. Hurts So Good takes the sixth seed on points. 22.2% in the simulations. Cam Skattebo practiced Thursday and is back in the lineup; Ollie Gordon II is still on the bench. Buccaneer51 added Joe Mixon Thursday morning."
    ]
   },
   {
@@ -713,17 +719,18 @@
     "Someone's gotta do it (2023, 1-13)",
     "Why do I torture myself (2020, 1-12)"
    ],
-   "w7": "vs. Lemon Squeezy · 63.0-point underdog (110.7–173.7) · 2% to win · Week 14",
+   "w7": "vs. Lemon Squeezy · 56.7-point underdog (113.9–170.6) · 3% to win · Week 14 · 11.00 to 15.30 after Thursday",
    "inj": [
     "DeVonta Smith (lower back, questionable, starting)",
     "Kenny Gainwell (shoulder, IR)",
+    "Kyle Williams (coach's decision, out, benched)",
     "Malik Davis (hip, IR)",
     "Malik Washington (knee - acl, IR)"
    ],
    "body": [
     "G8rDuc is 4-9 after Week 13, 9th in the standings, with 1347.22 points (10th in the league) and a 48-95 all-play record. Eliminated.",
     "Week 13: 96.68 in a 33.24-point loss to Ceedees ships coming! 🏆. Josh Downs 16.60, DeVonta Smith 16.00. Sam Darnold scored 6.28 while Bryce Young scored 21.20 on the bench, and Harrison Wallace III scored 21.40 on the bench.",
-    "Week 14: Lemon Squeezy, a 63.0-point underdog. Xavier Restrepo, the $300 waiver add, is starting; $84 of FAAB left. No 2027 picks, and every loss helps TotesMagoat, who owns G8rDuc's 2027 first. In the losers bracket either way."
+    "Week 14: Lemon Squeezy, a 56.7-point underdog, down 15.30 to 11.00 after Jordan Mason's Thursday touchdown. Xavier Restrepo, the $300 waiver add, is starting; $84 of FAAB left. No 2027 picks, and every loss helps TotesMagoat, who owns G8rDuc's 2027 first. In the losers bracket either way."
    ]
   },
   {
@@ -744,19 +751,19 @@
     "Marky Mark's Funky Bunch (2020, as Besch42)",
     "Saved By Le Bell (2019, runner-up, as Besch42)"
    ],
-   "w7": "vs. Trevor Have I Ever · 20.0-point underdog (103.3–123.3) · 26% to win · Week 14",
+   "w7": "vs. Trevor Have I Ever · 24.7-point underdog (96.6–121.2) · 21% to win · Week 14 · 7.50 to 0.00 after Thursday",
    "inj": [
-    "Jayden Daniels (ankle, questionable, starting)",
     "Brian Robinson Jr. (hamstring, IR)",
     "Dontayvion Wicks (ankle, IR, benched)",
     "Jaxson Dart (knee - meniscus, IR)",
     "Jayden Higgins (knee - acl, IR)",
-    "Jayden Reed (neck, IR)"
+    "Jayden Reed (neck, IR)",
+    "Jeremy McNichols (foot, IR, benched)"
    ],
    "body": [
     "Marco_Polo is 4-9 after Week 13, 10th in the standings, with 1299.34 points (11th in the league) and a 37-106 all-play record. Eliminated.",
     "Week 13: 113.00 in a 16.50-point loss to Picken Weiners, which led until Monday night. Carnell Tate 32.70, Khalil Shakir 21.00. Brock Purdy scored 30.32 on the bench; Jayden Daniels scored 0.40.",
-    "Week 14: Trevor Have I Ever, a 20.0-point underdog. Jayden Daniels was limited Wednesday and Dan Quinn expects him to play; he's questionable and starting, with Brock Purdy on the bench. Rhamondre Stevenson plays Thursday night. Eliminated. Every 2028 and 2029 pick is Marco_Polo's own."
+    "Week 14: Trevor Have I Ever, a 24.7-point underdog, up 7.50 to 0.00 after Rhamondre Stevenson. The New England Patriots D/ST scored 12.00 on the bench while the Chicago Bears D/ST waits for Sunday. Jayden Daniels practiced fully Thursday and is starting, with Brock Purdy on the bench. Eliminated. Every 2028 and 2029 pick is Marco_Polo's own."
    ]
   },
   {
@@ -775,19 +782,19 @@
     "RB's We have THE MEATS! (2022)",
     "Dirty Fuckin' Dangles! (2019)"
    ],
-   "w7": "vs. Hurts So Good · favored by 6.1 (127.5–121.4) · 58% to win · Week 14",
+   "w7": "vs. Hurts So Good · favored by 3.1 (124.2–121.1) · 54% to win · Week 14 · 0.00 to 0.00 after Thursday",
    "inj": [
-    "Brenton Strange (concussion, questionable, starting)",
-    "Joe Burrow (ankle, questionable, starting)",
-    "Josh Jacobs (finger, questionable, starting)",
-    "Mike Evans (achilles, questionable, starting)",
     "Quinshon Judkins (concussion, questionable, starting)",
-    "Emanuel Wilson (shoulder, questionable, benched)"
+    "Mike Evans (achilles, questionable, starting)",
+    "Josh Jacobs (finger, questionable, starting)",
+    "Emanuel Wilson (shoulder, questionable, benched)",
+    "Isiah Pacheco (back, IR)",
+    "Jaylin Noel (toe, IR)"
    ],
    "body": [
-    "BertDirty is 6-7 after Week 13, 7th in the standings, with 1677.84 points (5th in the league) and a 70-73 all-play record. Makes the playoffs in 44.9% of 20,000 simulations.",
+    "BertDirty is 6-7 after Week 13, 7th in the standings, with 1677.84 points (5th in the league) and a 70-73 all-play record. Makes the playoffs in 41.7% of 20,000 simulations.",
     "Week 13: 77.84, the lowest score of the week, in a 12.28-point loss to I Believe in Love. Baker Mayfield scored 19.36 on the bench while Joe Burrow started for 10.24. Pat Freiermuth 12.80 on the bench.",
-    "Week 14: Hurts So Good, favored by 6.1, down from 11.9, in a play-in game. If I Believe in Love loses, the winner is in. 42.3% in the simulations, still the best of the three. Five starters have injury tags: Joe Burrow, Quinshon Judkins, Josh Jacobs, Brenton Strange and Mike Evans. TotesMagoat owns the 2027 first."
+    "Week 14: Hurts So Good, favored by 3.1, down from 11.9 on Wednesday, in a play-in game. If I Believe in Love loses, the winner is in. 41.7% in the simulations, still the best of the three. Quinshon Judkins and Mike Evans missed practice Wednesday and Thursday and are starting; Joe Burrow and Brenton Strange practiced fully. Kyren Williams is on the bench. TotesMagoat owns the 2027 first."
    ]
   },
   {
@@ -802,7 +809,7 @@
    "past": [
     "Mayfield Loves Mayhem (2025, 3-11)"
    ],
-   "w7": "vs. Picken Weiners · 52.4-point underdog (74.7–127.1) · 5% to win · Week 14",
+   "w7": "vs. Picken Weiners · 72.5-point underdog (60.2–132.6) · 1% to win · Week 14 · 1.10 to 10.00 after Thursday",
    "inj": [
     "Antonio Williams (knee - meniscus, out, benched)",
     "Chris Brazzell II (knee, IR, on taxi)",
@@ -814,7 +821,7 @@
    "body": [
     "BeatULikeABoss is 1-12 after Week 13, 12th in the standings, with 938.28 points (12th in the league) and a 7-136 all-play record. Eliminated.",
     "Week 13: 92.06 in a 6.50-point loss to Trevor Have I Ever, a 48.6-point favorite. Jordan Love 25.76, Eli Raridon 15.10. The bench scored 34.58, the least in the league.",
-    "Week 14: Picken Weiners, a 52.4-point underdog. Corey Kiner, Tai Felton and Eli Raridon play Thursday night. Eight 2027 picks in the first three rounds and the youngest core in the league. 1-12 is how you get the top pick."
+    "Week 14: Picken Weiners, a 72.5-point underdog, down 10.00 to 1.10. Corey Kiner, Tai Felton and Eli Raridon started Thursday night and scored 1.10 combined. Eight 2027 picks in the first three rounds and the youngest core in the league. 1-12 is how you get the top pick."
    ]
   }
  ],
@@ -825,7 +832,7 @@
   },
   {
    "src": "Breaking",
-   "t": "The Seattle Seahawks D/ST has reportedly sent Bill_Buttlicker an invoice for \"13.00 points, rush delivery.\" The commissioner has disputed the charge and offered payment in Cam Ward bench points, of which he has plenty."
+   "t": "Jordan Addison has reportedly asked Bill_Buttlicker for a written apology for the three days he spent on the bench waiting to be told he was starting. The commissioner says the apology is \"in the same folder as the Week 12 tight end ruling.\""
   },
   {
    "src": "Developing",
@@ -833,7 +840,7 @@
   },
   {
    "src": "Sources",
-   "t": "ChuckJ10 has reportedly signed Spencer Rattler to a one-week deal with an option for zero more weeks. Trey McBride's fantasy agent has asked why his client is still listed as starting for a team that isn't playing. ChuckJ10 has not returned calls."
+   "t": "Marco_Polo has reportedly started keeping a second, unofficial scoreboard in which the New England Patriots D/ST counts. In that league Prepetente is the GOAT! is up 19.50 to 0.00 and Marco_Polo is the commissioner."
   },
   {
    "src": "Rumor mill",
@@ -844,8 +851,8 @@
    "t": "Holden McGroin has reportedly submitted a lineup for Ceedees ships coming! 🏆 \"as a favor.\" It has three bye-week players, Holden at kicker and no kicker slot. ChuckJ10 has declined."
   },
   {
-   "src": "Sources",
-   "t": "BeatULikeABoss has reportedly started a fundraiser for 52.4 points. Picken Weiners has offered to donate George Pickens' Week 14 total, which as of Thursday is still zero."
+   "src": "Developing",
+   "t": "BeatULikeABoss has reportedly asked the league office to convert Corey Kiner's 11 rushing yards to metric \"so it looks like more.\" The request was approved. It's 10.06 meters, which looks like less."
   },
   {
    "src": "Rumor mill",
@@ -855,49 +862,53 @@
  "hotseat": {
   "trying": [
    [
-    "Picken Weiners",
-    "George Pickens is on bye and in the lineup for the third straight morning. Jordan Addison plays Thursday night and is on the bench. The commissioner is a 52.4-point favorite, so he'll probably get away with it, which is somehow worse."
-   ],
-   [
     "Ceedees ships coming! 🏆",
-    "ChuckJ10 picked up Spencer Rattler and benched Dak Prescott and CeeDee Lamb. Then he stopped. Trey McBride is still starting with Arizona on bye. Two out of three."
+    "Trey McBride is on bye and still in the lineup, and both bench tight ends, Jake Ferguson and Brevyn Spann-Ford, are on Dallas. ChuckJ10 found a quarterback on the wire Wednesday. The tight end aisle is right next to it."
    ],
    [
     "Trevor Have I Ever",
-    "The Arizona Cardinals D/ST is on bye and starting. The Jacksonville Jaguars D/ST is on the bench and plays Monday night. RedDevil904 is in the playoffs and managing like it's August."
+    "Another morning with the Arizona Cardinals D/ST starting on a bye. The Jacksonville Jaguars D/ST is on the bench and plays Monday night. RedDevil904 is in the playoffs and managing like he got there by accident."
+   ],
+   [
+    "Young Love Hunters",
+    "Corey Kiner, Tai Felton and Eli Raridon started Thursday night and scored 1.10 combined. The line went from 52.4 to 72.5 overnight. BeatULikeABoss is tanking with a level of commitment the rest of the league should study."
    ]
   ],
   "gfy": [
    [
     "Lemon Squeezy",
-    "Eleven wins, a bye, the FLEX money and now the biggest line of Week 14 at 63.0. TotesMagoat owns G8rDuc's 2027 first and Mean Machine's 2027 first too. Go to hell."
+    "Justin Jefferson put up 15.30 Thursday and TotesMagoat is ahead before most of the league has played. Eleven wins, the 1 seed in 97.4% of simulations, and G8rDuc's 2027 first. Go to hell."
    ],
    [
     "I Believe in Love",
-    "Cam Skattebo and Ollie Gordon II missed Wednesday practice, and by Thursday morning both were on the bench. Zero tagged starters. Buccaneer51 is managing like a guy who wants the 6 seed."
+    "20.80 to 0.00 after Thursday, Cam Skattebo back in the lineup the day he got back to practice, and a Joe Mixon flier on the bench. Buccaneer51 is the only manager in the play-in race who's been ahead of the injury report all week."
    ],
    [
-    "50 Shades of Rae",
-    "Seven straight wins and the bye locked, and superdog91 still fixed his bye-week FLEX on Tuesday. He doesn't even need to. That's the annoying part."
+    "Picken Weiners",
+    "Three mornings to bench a player on bye, and it still gets the biggest line of the week, 72.5. The commissioner fails upward. Somebody check the Week 12 tight end ruling while he's in a good mood."
    ]
   ]
  },
  "sources": [
   [
-   "NFL news roundup: Lions RB Jahmyr Gibbs (ankle) DNP (NFL.com, Dec 9, 2026)",
-   "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-9"
+   "NFL news roundup: latest league updates from Thursday, Dec. 10 (NFL.com, Dec 10, 2026)",
+   "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-10"
   ],
   [
-   "NFL Week 14 Injury Report: Gibbs, Burrow and Skattebo Updates (Kicks & Grips, Dec 9, 2026)",
-   "https://kicksandgrips.com/news/nfl-week-14-injury-report-gibbs-burrow-and-skattebo-updates"
+   "NFL Injury Report Week 14 (DraftKings Network, updated Dec 10, 2026)",
+   "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
   ],
   [
-   "Positive Jahmyr Gibbs injury update still shifts Lions odds vs. Titans (SI, Dec 7, 2026)",
-   "https://www.si.com/betting/positive-jahmyr-gibbs-injury-update-still-shifts-lions-odds-vs-titans-in-nfl-week-14"
+   "Seahawks sign Joe Mixon to practice squad (CBS Sports, Dec 8, 2026)",
+   "https://cbssports.com/nfl/news/seahawks-sign-joe-mixon-practice-squad-report"
   ],
   [
-   "Sleeper player stats, Spencer Rattler 2026 (Sleeper API)",
-   "https://api.sleeper.com/stats/nfl/player/11562?season_type=regular&season=2026&grouping=week"
+   "Sleeper Week 14 player stats (Sleeper API)",
+   "https://api.sleeper.com/stats/nfl/2026/14?season_type=regular"
+  ],
+  [
+   "Sleeper league matchups, Week 14 (Sleeper API)",
+   "https://api.sleeper.app/v1/league/1313296545755435008/matchups/14"
   ],
   [
    "Sleeper league transactions, Week 14 (Sleeper API)",
@@ -906,14 +917,6 @@
   [
    "Sleeper 2026 NFL regular-season schedule, Week 14 (Sleeper API)",
    "https://api.sleeper.com/schedule/nfl/regular/2026"
-  ],
-  [
-   "Sleeper league matchups, Weeks 1-14 (Sleeper API)",
-   "https://api.sleeper.app/v1/league/1313296545755435008/matchups/14"
-  ],
-  [
-   "Sleeper Week 10-13 WR stats (Sleeper API)",
-   "https://api.sleeper.com/stats/nfl/2026/13?season_type=regular"
   ],
   [
    "Sleeper player injury designations (Sleeper API)",
@@ -956,19 +959,6 @@
  ],
  "columns": [
   {
-   "id": "dd-tre35",
-   "by": "tre",
-   "kicker": "Opinion",
-   "title": "The play-in game has a third party, and he's 11‑2. TotesMagoat owns the Mean Machine 2027 first.",
-   "dek": "BertDirty is playing for the sixth seed on Sunday. TotesMagoat is rooting for him to lose it, and in a dynasty league that's the bigger story.",
-   "body": [
-    "Everybody's talking about the play-in game as a three-team race: Mean Machine 42.3%, Hurts So Good 34.2%, I Believe in Love 23.5%. Fine. But I played linebacker long enough to know you watch the guy who isn't in the play. That's TotesMagoat.",
-    "Mean Machine doesn't own its 2027 first. TotesMagoat does. Mean Machine has RedDevil904's instead. So when BertDirty misses the playoffs, the pick he traded away gets better, and it gets better for the 11-2 team with the most points in the league, which already has six firsts in the next three drafts. TotesMagoat also owns G8rDuc's 2027 first. He doesn't need luck. He's collecting it.",
-    "Hurts So Good is the opposite case. MakeItRains owns every one of his firsts. If he misses, he gets a better pick for himself. If he gets in, he gets a playoff run. That's the healthiest spot of the three. Buccaneer51 owns BertDirty's 2027 second, so he's quietly rooting against Mean Machine too, right after he tries to beat 50 Shades of Rae as a 34.7-point underdog.",
-    "So here's where it stands on Thursday. Mean Machine is a 6.1-point favorite with five tagged starters. BertDirty can't control that, and nobody on this staff is going to rip him for it. What he can control is Sunday at 12:59. Check the inactives, start the healthy guys and win the game. Because if he doesn't, he's handing TotesMagoat a better pick, and that man does not need any more help."
-   ]
-  },
-  {
    "id": "dd-mouth35",
    "by": "mouth",
    "kicker": "Opinion",
@@ -982,32 +972,44 @@
    ]
   },
   {
-   "id": "dd-gary35",
-   "by": "gary",
-   "kicker": "Analytics",
-   "title": "Ivana's Gibbs Index: one day-to-day ankle is worth 2.1 points of spread",
-   "dek": "Hurts So Good was a 9.8-point underdog Tuesday. Add a day-to-day tag on Jahmyr Gibbs and it's 11.9. The model has feelings about this.",
+   "id": "dd-tre35",
+   "by": "tre",
+   "kicker": "Opinion",
+   "title": "The play-in game has a third party, and he's 11‑2. TotesMagoat owns the Mean Machine 2027 first.",
+   "dek": "BertDirty is playing for the sixth seed on Sunday. TotesMagoat is rooting for him to lose it, and in a dynasty league that's the bigger story.",
    "body": [
-    "Jahmyr Gibbs averages 29.66 points a game for Hurts So Good, across 12 games with points. That's 23.3% of the team's 127.36 average. In my model, if a player scores a quarter of your points, he is a quarter of your personality. MakeItRains is 23.3% Gibbs. The rest is Tommy DeVito.",
-    "Wednesday's line: Mean Machine 132.2, Hurts So Good 120.3, an 11.9-point spread. I gave Gibbs a 50% chance to play, because 'day-to-day' is a coin flip that went to medical school. Without him, Hurts So Good loses about 21.66 points, assuming Ashton Jeanty or Darren Waller covers the other 8.00. I'm not sure either of them signed off on that.",
-    "Updated play-in odds over 20,000 simulations: Mean Machine 44.9%, Hurts So Good 29.0%, I Believe in Love 26.1%. Mean Machine moved up 1.1 points without doing anything. I call that the BertDirty Dividend. It's paid in other people's injuries, which my editors have told me I can't joke about, so I'm reporting it as a decimal.",
-    "One more number. Keenan Allen moved into the I Believe in Love lineup on Tuesday, and I Believe in Love's odds went from 26.0% to 26.1%. Buccaneer51 traded a 2029 4th for Allen, so that's 0.1 percentage points per fourth-round pick. Analysts would call that a bad exchange rate. I call it 'liquidity.'"
+    "Everybody's talking about the play-in game as a three-team race: Mean Machine 42.3%, Hurts So Good 34.2%, I Believe in Love 23.5%. Fine. But I played linebacker long enough to know you watch the guy who isn't in the play. That's TotesMagoat.",
+    "Mean Machine doesn't own its 2027 first. TotesMagoat does. Mean Machine has RedDevil904's instead. So when BertDirty misses the playoffs, the pick he traded away gets better, and it gets better for the 11-2 team with the most points in the league, which already has six firsts in the next three drafts. TotesMagoat also owns G8rDuc's 2027 first. He doesn't need luck. He's collecting it.",
+    "Hurts So Good is the opposite case. MakeItRains owns every one of his firsts. If he misses, he gets a better pick for himself. If he gets in, he gets a playoff run. That's the healthiest spot of the three. Buccaneer51 owns BertDirty's 2027 second, so he's quietly rooting against Mean Machine too, right after he tries to beat 50 Shades of Rae as a 34.7-point underdog.",
+    "So here's where it stands on Thursday. Mean Machine is a 6.1-point favorite with five tagged starters. BertDirty can't control that, and nobody on this staff is going to rip him for it. What he can control is Sunday at 12:59. Check the inactives, start the healthy guys and win the game. Because if he doesn't, he's handing TotesMagoat a better pick, and that man does not need any more help."
    ]
   },
   {
-   "id": "dd-dale35",
+   "id": "dd-dale36",
    "by": "dale",
    "kicker": "Advice",
-   "title": "Holden McGroin's Waiver Wednesday: Seven Moves for Week 14, Ranked by How Bad They Are",
-   "dek": "G8rDuc already spent $300. Holden has more ideas, and none of them are good.",
+   "title": "Holden McGroin's Friday Fixes: Six Lineup Moves Before Sunday, Ranked by How Confident He Is",
+   "dek": "Two teams still have bye-week starters and three play-in teams have injury questions. Holden has answers. Do not use them.",
    "body": [
-    "1. G8rDuc, you've got $84 left. Spend it all on a kicker. This league doesn't have a kicker slot. That's what makes it a value play.",
-    "2. Bill_Buttlicker, George Pickens is on bye. Here's my plan: leave him in, lose to a 1-12 team and call it 'load management.' Dynasty managers respect load management. (Move him. Cooper Kupp is on the bench. So is Jordan Addison.)",
-    "3. ChuckJ10, you have three Dallas and Arizona players in your lineup. Picking up three free agents is a lot of work. Instead, rename your team 'Bye Weeks Coming! 🏆' so it looks like it was the plan. (Don't. The naming rule here is strict and my editor is stricter.)",
-    "4. MakeItRains, Jahmyr Gibbs is day-to-day. Check Friday's practice report, then check it again Sunday morning, then start him anyway, because you only live once. (Check the 1 PM inactives. Seriously.)",
-    "5. RedDevil904, your defense is on bye. Every defense playing Sunday scores more than zero most weeks, and that's the only stat I've ever been sure of.",
-    "6. Buccaneer51, you started Keenan Allen. Good. Now start believing in love. It's the team name. That's the whole strategy.",
-    "7. BeatULikeABoss, you're 1-12. Don't pick anybody up. Don't set a lineup. The No. 1 pick won't draft itself, and if it does, I want 10%."
+    "1. ChuckJ10, Trey McBride is on bye. Leave him in. Arizona might schedule a game out of spite. (Arizona does not play this week. Both of your bench tight ends, Jake Ferguson and Brevyn Spann-Ford, play for Dallas, which also doesn't play. You need a tight end off waivers.)",
+    "2. RedDevil904, you have two defenses, one on bye and one playing Monday night. Start both. Two defenses is twice the defense. (Sleeper gives you one D/ST slot. Put the Jacksonville Jaguars D/ST in it. They host Pittsburgh Monday night.)",
+    "3. Bill_Buttlicker, you finally benched George Pickens and Jordan Addison scored 10.00. Don't touch anything else. Cam Ward's five straight 20-point games on your bench are a streak, and you don't mess with a streak. (Patrick Mahomes has scored 13.20 and 7.16 in his last two starts. Ward scored 28.10 and 25.42 on the bench in those same weeks.)",
+    "4. MakeItRains, Tommy DeVito already played Thursday and scored 2.82. Start him at quarterback. Locked-in points are locked-in points. (Geno Smith averages 14.95 and plays Sunday. DeVito is on the bench, and he should stay there.)",
+    "5. BertDirty, Quinshon Judkins and Mike Evans missed practice Wednesday and Thursday. Trust the process. (Kyren Williams averages 15.28 on your bench. Check the inactives 90 minutes before kickoff Sunday and have a backup plan for both.)",
+    "6. G8rDuc, you have $84 in FAAB and you're eliminated. Spend it all on Joe Mixon before Buccaneer51 does. (Buccaneer51 already did, Thursday morning. You're too late. Holden was also too late. Holden is always too late.)"
+   ]
+  },
+  {
+   "id": "dd-gary36",
+   "by": "gary",
+   "kicker": "Analytics",
+   "title": "Ivana's Thursday Deposit Index: I Believe in Love banked 20.80 points and its odds went down",
+   "dek": "Every Thursday point cost Buccaneer51 0.0625 percentage points of playoff odds. The model calls this 'interest.'",
+   "body": [
+    "I Believe in Love started two Vikings on Thursday night: T.J. Hockenson, who averages 11.49, and the Minnesota Vikings D/ST, which averages 12.18. That's 23.67 points expected. They delivered 9.80 and 11.00, 20.80 total, a 2.87-point shortfall. I call that the Deposit Deficit.",
+    "Playoff odds Thursday morning: 23.5%. Friday morning, after a 20.80 to 0.00 lead: 22.2%. That's 1.3 points of odds lost on 20.80 points scored, or 0.0625 percentage points per fantasy point. In my model, I Believe in Love is the only team in the league that gets poorer every time it scores. Buccaneer51 should consider stopping.",
+    "Now the Thursday Yield, which is points scored divided by points expected. Lemon Squeezy: Justin Jefferson, 15.30 on a 16.69 average, 91.7%. Chubb So Big I Waddle: Aaron Jones Sr. and Hunter Henry, 17.00 on 20.16, 84.3%. Picken Weiners: Jordan Addison, 10.00 on 9.00, 111.1%, the best in the league. Young Love Hunters: Corey Kiner, Tai Felton and Eli Raridon, 1.10 on 16.46, 6.7%. The worst. I've rounded nothing, because nothing could help.",
+    "The play-in: Mean Machine 41.7%, Hurts So Good 36.0%, I Believe in Love 22.2%, over 20,000 simulations. Mean Machine is a 3.1-point favorite, down from 11.9 on Wednesday. That's 8.8 points in two days, or 4.4 points of Shrinkage per day. At this rate Hurts So Good is favored by Saturday afternoon. That's not how this works. I'm told it's never how this works."
    ]
   }
  ],
@@ -1515,7 +1517,7 @@
     "w": 12,
     "c": "Not So Tight End: TE with the most receptions",
     "win": "",
-    "detail": "Tie at 6 catches among starting TEs: Tyler Warren (MakeItRains, 6 for 63) and Trey McBride (ChuckJ10, 6 for 67). Final, and Sleeper's stats still show the tie. The most catches by any TE was Greg Dulcich's 7, on the Hurts So Good bench. The rules don't cover a tie, so the commish has to rule: split it, or break it on yards (McBride) or fantasy points (McBride, 18.70 to 12.30). Still waiting on Bill_Buttlicker, nine days and counting.",
+    "detail": "Tie at 6 catches among starting TEs: Tyler Warren (MakeItRains, 6 for 63) and Trey McBride (ChuckJ10, 6 for 67). Final, and Sleeper's stats still show the tie. The most catches by any TE was Greg Dulcich's 7, on the Hurts So Good bench. The rules don't cover a tie, so the commish has to rule: split it, or break it on yards (McBride) or fantasy points (McBride, 18.70 to 12.30). Still waiting on Bill_Buttlicker, ten days and counting.",
     "st": "ruling"
    },
    {
@@ -8483,7 +8485,7 @@
   ]
  },
  "picks": {
-  "sub": "This week's three shows · Week 14 · updated Thursday",
+  "sub": "This week's three shows · Week 14 · updated Friday",
   "items": [
    {
     "type": "Matchup of the Week",
@@ -8491,11 +8493,11 @@
     "a": "Mean Machine",
     "b": "Hurts So Good",
     "fav": "Mean Machine",
-    "line": "-6.1",
-    "proj": "127.5–121.4",
-    "prob": 58,
-    "note": "The line was 11.9 on Wednesday. Now it's 6.1, because Quinshon Judkins and Mike Evans missed practice for Mean Machine and Jahmyr Gibbs missed the walkthrough for Hurts So Good. If I Believe in Love loses, the winner is in. Check the inactives on Sunday, gentlemen.",
-    "live": "",
+    "line": "-3.1",
+    "proj": "124.2–121.1",
+    "prob": 54,
+    "note": "The line was 11.9 Wednesday, 6.1 Thursday and 3.1 now. Jahmyr Gibbs, Quinshon Judkins and Mike Evans all missed practice again, Joe Burrow went full, and MakeItRains benched Darren Waller. It's 0.00 to 0.00 and it's a coin flip with a 54% coin.",
+    "live": "0.00 to 0.00 after Thursday",
     "when": "Week 14 · Sunday, Dec 13 · Doors at 1 PM",
     "last": {
      "w": 13,
@@ -8512,11 +8514,11 @@
     "a": "Trevor Have I Ever",
     "b": "Prepetente is the GOAT!",
     "fav": "Trevor Have I Ever",
-    "line": "-20.0",
-    "proj": "123.3–103.3",
-    "prob": 74,
-    "note": "Jayden Daniels was limited Wednesday and is expected to play, so Prepetente is the GOAT! has a quarterback. Trevor Have I Ever still has the Arizona Cardinals D/ST starting on a bye, with the Jacksonville Jaguars D/ST on the bench. Nothing's at stake but seeding, and RedDevil904 is managing like he knows it.",
-    "live": "",
+    "line": "-24.7",
+    "proj": "121.2–96.6",
+    "prob": 79,
+    "note": "Prepetente is the GOAT! scored 7.50 in its lineup Thursday and 12.00 on its bench. Trevor Have I Ever still has the Arizona Cardinals D/ST starting on a bye. Two teams managing like it's preseason.",
+    "live": "0.00 to 7.50 after Thursday",
     "when": "Week 14 · Sunday, Dec 13 · Doors at 1 PM",
     "last": {
      "w": 13,
@@ -8530,14 +8532,14 @@
    {
     "type": "Blowout of the Week",
     "tag": "One Night Only: A Massacre",
-    "a": "Lemon Squeezy",
-    "b": "Hanging with Hernandez",
-    "fav": "Lemon Squeezy",
-    "line": "-63.0",
-    "proj": "173.7–110.7",
-    "prob": 98,
-    "note": "Brock Bowers is back in the Lemon Squeezy lineup, and that makes this the biggest spread of the week, ahead of Picken Weiners at 52.4. Justin Jefferson starts tonight. G8rDuc's $300 Xavier Restrepo is in the lineup, and TotesMagoat owns G8rDuc's 2027 first, so he wins either way.",
-    "live": "",
+    "a": "Picken Weiners",
+    "b": "Young Love Hunters",
+    "fav": "Picken Weiners",
+    "line": "-72.5",
+    "proj": "132.6–60.2",
+    "prob": 99,
+    "note": "The biggest line of the week now, ahead of Lemon Squeezy at 56.7. Bill_Buttlicker finally swapped George Pickens for Jordan Addison, and Young Love Hunters' three Thursday starters scored 1.10 combined. Somebody call it.",
+    "live": "10.00 to 1.10 after Thursday",
     "when": "Week 14 · Sunday, Dec 13 · Doors at 1 PM",
     "last": {
      "w": 13,
@@ -8551,7 +8553,7 @@
   ]
  },
  "proj": {
-  "sub": "20,000 simulations of Week 14 · updated Thursday",
+  "sub": "20,000 simulations of Week 14 · updated Friday",
   "rows": [
    {
     "team": "Lemon Squeezy",
@@ -8572,40 +8574,40 @@
    {
     "team": "Picken Weiners",
     "own": "Bill_Buttlicker",
-    "wins": 9.9,
+    "wins": 10.0,
     "odds": 100.0,
     "bye": 0.0,
-    "seed": 3.1
-   },
-   {
-    "team": "Ceedees ships coming! 🏆",
-    "own": "ChuckJ10",
-    "wins": 8.9,
-    "odds": 100.0,
-    "bye": 0.0,
-    "seed": 4.1
+    "seed": 3.0
    },
    {
     "team": "Trevor Have I Ever",
     "own": "RedDevil904",
-    "wins": 8.7,
+    "wins": 8.8,
     "odds": 100.0,
     "bye": 0.0,
-    "seed": 4.9
+    "seed": 4.8
+   },
+   {
+    "team": "Ceedees ships coming! 🏆",
+    "own": "ChuckJ10",
+    "wins": 8.8,
+    "odds": 100.0,
+    "bye": 0.0,
+    "seed": 4.2
    },
    {
     "team": "Mean Machine",
     "own": "BertDirty",
-    "wins": 6.6,
-    "odds": 42.3,
+    "wins": 6.5,
+    "odds": 41.7,
     "bye": 0.0,
     "seed": 6.0
    },
    {
     "team": "Hurts So Good",
     "own": "MakeItRains",
-    "wins": 6.4,
-    "odds": 34.2,
+    "wins": 6.5,
+    "odds": 36.0,
     "bye": 0.0,
     "seed": 6.0
    },
@@ -8613,14 +8615,14 @@
     "team": "I Believe in Love",
     "own": "Buccaneer51",
     "wins": 7.2,
-    "odds": 23.5,
+    "odds": 22.2,
     "bye": 0.0,
     "seed": 6.0
    },
    {
     "team": "Prepetente is the GOAT!",
     "own": "Marco_Polo",
-    "wins": 4.3,
+    "wins": 4.2,
     "odds": 0.0,
     "bye": 0.0,
     "seed": "—"
@@ -8636,7 +8638,7 @@
    {
     "team": "Chubb So Big I Waddle",
     "own": "RobMeyers",
-    "wins": 3.1,
+    "wins": 3.2,
     "odds": 0.0,
     "bye": 0.0,
     "seed": "—"
@@ -8644,13 +8646,13 @@
    {
     "team": "Young Love Hunters",
     "own": "BeatULikeABoss",
-    "wins": 1.1,
+    "wins": 1.0,
     "odds": 0.0,
     "bye": 0.0,
     "seed": "—"
    }
   ],
-  "out": "Prepetente is the GOAT!, Hanging with Hernandez, Chubb So Big I Waddle and Young Love Hunters: 0%, all eliminated. Lemon Squeezy and 50 Shades of Rae have the byes. Picken Weiners, Ceedees ships coming! 🏆 and Trevor Have I Ever are in. Each Week 14 score is drawn around the average of the team's 2026 scoring and its current starters' 2026 averages, with the team's own standard deviation. Starters on bye count as zero; Jahmyr Gibbs, Quinshon Judkins, Mike Evans, Darren Waller and Tre' Harris each play in half the runs. Real Sleeper schedule; top six by wins, then points for."
+  "out": "Prepetente is the GOAT!, Hanging with Hernandez, Chubb So Big I Waddle and Young Love Hunters: 0%, all eliminated. Lemon Squeezy and 50 Shades of Rae have the byes. Picken Weiners, Ceedees ships coming! 🏆 and Trevor Have I Ever are in. Thursday night's points are locked in; each team's remaining Week 14 score is drawn around the average of its 2026 scoring and its remaining starters' 2026 averages, with the team's own standard deviation scaled to what's left. Starters on bye count as zero; Jahmyr Gibbs plays in 40% of runs, Quinshon Judkins 30%, Mike Evans 35%, Tre' Harris 75%, Brock Bowers 80% and Josh Jacobs 85%. Real Sleeper schedule; top six by wins, then points for."
  },
  "rip": {
   "title": "R.I.P.",
