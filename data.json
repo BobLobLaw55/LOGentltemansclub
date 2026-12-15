@@ -1,147 +1,148 @@
 {
- "updated": "Monday, Dec 14, 2026 · 7:00 AM ET",
- "week": 14,
+ "updated": "Tuesday, Dec 15, 2026 · 7:30 AM ET",
+ "week": 15,
  "ticker": [
   [
    "Lemon Squeezy",
-   "163.12",
-   "Chubb So Big I Waddle",
-   "112.36"
-  ],
-  [
-   "50 Shades of Rae",
-   "157.18",
-   "Hurts So Good",
-   "126.20"
+   "175.26",
+   "Hanging with Hernandez",
+   "110.98"
   ],
   [
    "Ceedees ships coming! 🏆",
-   "129.92",
-   "Hanging with Hernandez",
-   "96.68"
+   "162.78",
+   "Chubb So Big I Waddle",
+   "101.58"
   ],
   [
-   "Picken Weiners",
-   "129.50",
-   "Prepetente is the GOAT!",
-   "113.00"
+   "50 Shades of Rae",
+   "146.54",
+   "I Believe in Love",
+   "140.84"
   ],
   [
    "Trevor Have I Ever",
-   "98.56",
-   "Young Love Hunters",
-   "92.06"
+   "138.20",
+   "Prepetente is the GOAT!",
+   "116.08"
   ],
   [
-   "I Believe in Love",
-   "90.12",
+   "Hurts So Good",
+   "122.44",
    "Mean Machine",
-   "77.84"
+   "101.78"
+  ],
+  [
+   "Picken Weiners",
+   "120.02",
+   "Young Love Hunters",
+   "90.48"
   ]
  ],
  "wire": [
   {
-   "h": "Play-in comes down to Monday",
-   "t": "Mean Machine leads Hurts So Good 101.78 to 85.54 for the sixth seed. BertDirty has Brenton Strange (8.81 a game) left; MakeItRains has DK Metcalf (10.00) and Jakobi Meyers (10.32). Hurts So Good needs those two to outscore Strange by 16.25. Mean Machine gets in in 70.7% of 20,000 simulations.",
+   "h": "Meyers and Metcalf flip the play-in",
+   "t": "Jakobi Meyers caught nine passes for 88 yards and a touchdown and DK Metcalf caught three for 91 in Jacksonville's 27-9 win over Pittsburgh. That was 23.80 and 13.10 for Hurts So Good, 36.90 on Monday night. Brenton Strange played and scored 0.00 for Mean Machine.",
+   "src": "NBC Sports",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-beat-up-steelers-27-9"
+  },
+  {
+   "h": "Hurts So Good takes the 6 seed",
+   "t": "Hurts So Good beat Mean Machine 122.44 to 101.78 and finished 7-7, ahead of I Believe in Love (7-7) on points, 1778.18 to 1622.00. Mean Machine finished 6-8 with 1779.62 points, 1.44 more than the team that took its spot.",
    "src": "League matchups",
    "url": "https://sleeper.com/leagues/1313296545755435008"
   },
   {
-   "h": "Gibbs inactive, Pacheco debuts",
-   "t": "Jahmyr Gibbs (ankle) was inactive Sunday against Tennessee, his first missed game of the season. MakeItRains moved him out of the Hurts So Good lineup and started Blake Corum, who scored 13.10. Isiah Pacheco made his Lions debut and scored 8.70 on the Mean Machine bench.",
-   "src": "CBS Sports",
-   "url": "https://www.cbssports.com/fantasy/football/news/lions-jahmyr-gibbs-inactive-in-week-14/"
-  },
-  {
-   "h": "Metcalf, Meyers, Strange all clear",
-   "t": "The final Week 14 report gave no game designation to Jakobi Meyers (ankle, full practice Saturday) or Brenton Strange (concussion, full practice Thursday, then off the report). DK Metcalf wasn't on it. All three play Monday night in Pittsburgh-Jacksonville.",
-   "src": "Steelers.com",
-   "url": "https://www.steelers.com/news/week-14-injury-report-jaguars"
-  },
-  {
-   "h": "Two defenses, one game, wrong pick",
-   "t": "Hurts So Good started the Las Vegas Raiders D/ST, which scored 1.00 against the Chargers. The Los Angeles Chargers D/ST scored 15.00 on the Hurts So Good bench in the same game, and the Tampa Bay Buccaneers D/ST added 14.00 more.",
+   "h": "Round one is set",
+   "t": "Week 15: Picken Weiners (3) vs. Hurts So Good (6) and Ceedees ships coming! 🏆 (4) vs. Trevor Have I Ever (5). Lemon Squeezy (1) and 50 Shades of Rae (2) are on bye and get the winners in Week 16.",
    "src": "League matchups",
    "url": "https://sleeper.com/leagues/1313296545755435008"
   },
   {
-   "h": "I Believe in Love loses by 5.70",
-   "t": "50 Shades of Rae beat I Believe in Love 146.54 to 140.84 behind Josh Allen's 35.14, its eighth straight win. Chris Olave scored 27.60 and Jared Goff 26.84 in the loss. Buccaneer51 finishes 7-7 and is out unless Monday's play-in ends in an exact tie.",
+   "h": "Lawrence enters concussion protocol",
+   "t": "Trevor Lawrence went 17-of-28 for 175 yards, a touchdown and an interception Monday and entered the concussion protocol after the game. He's the Trevor Have I Ever starter at quarterback; Kirk Cousins is on the bench.",
+   "src": "NBC Sports",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-beat-up-steelers-27-9"
+  },
+  {
+   "h": "Mahomes plays Monday night",
+   "t": "Patrick Mahomes tweaked his left hamstring in Week 14 and vowed he'll be ready for the Patriots on Monday, Dec. 21. He's the Picken Weiners starter, and Kansas City plays last. Cam Ward (Tennessee) and Jacoby Brissett (Baltimore) both play Sunday, so they can't be swapped in after Mahomes' game status is known Monday.",
+   "src": "The Fantasy Footballers",
+   "url": "https://www.thefantasyfootballers.com/news/653046/patrick-mahomes-dealing-with-hamstring-issue/"
+  },
+  {
+   "h": "Gibbs still day-to-day",
+   "t": "Jahmyr Gibbs missed Week 14 with a low-ankle sprain and is still listed day-to-day with no return date. Detroit plays at Minnesota on Sunday. Hurts So Good's season may come down to Wednesday's practice report.",
+   "src": "Covers",
+   "url": "https://www.covers.com/nfl/when-will-jahmyr-gibbs-return-2026"
+  },
+  {
+   "h": "Tuten and Dobbins score in Jacksonville",
+   "t": "Bhayshul Tuten ran 20 times for 79 yards and a touchdown (13.90 on the Picken Weiners bench). J.K. Dobbins scored in his Jaguars debut, nine carries for 47 yards (10.70 for Prepetente is the GOAT!).",
+   "src": "NBC Sports",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-beat-up-steelers-27-9"
+  },
+  {
+   "h": "Six teams collect $25",
+   "t": "Week 14's Sorry You Suck payout is final: I Believe in Love, Mean Machine, Hanging with Hernandez, Prepetente is the GOAT!, Chubb So Big I Waddle and Young Love Hunters get $25 each. The Week 12 tight end ruling is still open.",
    "src": "League matchups",
-   "url": "https://sleeper.com/leagues/1313296545755435008"
-  },
-  {
-   "h": "Seeds 1 through 5 are set",
-   "t": "Lemon Squeezy is the 1 seed and 50 Shades of Rae the 2, both with byes. Picken Weiners is the 3 seed and gets the play-in winner. Ceedees ships coming! 🏆 is the 4 seed and plays Trevor Have I Ever whatever happens tonight.",
-   "src": "League matchups",
-   "url": "https://sleeper.com/leagues/1313296545755435008"
-  },
-  {
-   "h": "Mahomes tweaks hamstring",
-   "t": "Patrick Mahomes grabbed his left hamstring late in Kansas City's 30-20 loss at Cincinnati, finished the drive and said he'll be ready to go next week. Sleeper lists him as questionable. He's the Picken Weiners starter; Cam Ward (22.54) and Jacoby Brissett (23.52) both outscored his 13.92 from the bench.",
-   "src": "AtoZ Sports",
-   "url": "https://atozsports.com/nfl/kansas-city-chiefs-news/chiefs-patrick-mahomes-latest-update-apparent-hamstring-injury-week-14-loss-bengals/"
-  },
-  {
-   "h": "ChuckJ10 cuts Spann-Ford",
-   "t": "ChuckJ10 dropped tight end Brevyn Spann-Ford Sunday morning and added nobody. Trey McBride stayed in the Ceedees ships coming! 🏆 lineup on Arizona's bye and scored 0.00. Ceedees ships coming! 🏆 leads Chubb So Big I Waddle by 71.10 anyway.",
-   "src": "League transactions",
    "url": "https://sleeper.com/leagues/1313296545755435008"
   }
  ],
  "stories": [
   {
-   "id": "mon1214",
-   "kicker": "Play-In Monday",
+   "id": "tue1215",
+   "kicker": "Weekly Recap",
    "by": "tre",
-   "title": "Sixteen points, two receivers, one Monday: Hurts So Good needs DK Metcalf and Jakobi Meyers to bail out MakeItRains' defense",
-   "dek": "Mean Machine leads the play-in 101.78 to 85.54 with Brenton Strange left. Hurts So Good started the Las Vegas Raiders D/ST for 1.00 while the Los Angeles Chargers D/ST scored 15.00 on its bench. Mean Machine is 71% to get in.",
+   "title": "Meyers and Metcalf flip the play-in: Hurts So Good steals the 6 seed, Mean Machine goes home with more points, and the commissioner gets MakeItRains in round one",
+   "dek": "Hurts So Good scored 36.90 on Monday night and won 122.44 to 101.78. Mean Machine finishes 6‑8 with 1.44 more points than the team that took its spot. Lemon Squeezy is 12‑2 and the title favorite at 50.4%.",
    "body": [
-    "Here's the sixth seed on Monday morning. Mean Machine 101.78, Hurts So Good 85.54. BertDirty has one player left, Brenton Strange, who averages 8.81. MakeItRains has two, DK Metcalf at 10.00 a game and Jakobi Meyers at 10.32, and all three play in Pittsburgh-Jacksonville tonight. Hurts So Good needs Metcalf and Meyers to outscore Strange by 16.25. In 20,000 simulations of Monday night, that happens 29.3% of the time.",
-    "Jahmyr Gibbs was inactive with the ankle, and MakeItRains handled that part right. Gibbs came out, Blake Corum went in and scored 13.10. Nobody on this staff rips a man for his best player's ankle. The defense is a different story. MakeItRains rosters three. He started the Las Vegas Raiders D/ST, which scored 1.00 against the Chargers. The Los Angeles Chargers D/ST scored 15.00 on his bench in that same game. He had both sides of one football game and picked the side that lost it. The Tampa Bay Buccaneers D/ST put up 14.00 on the bench too. That's a 14-point mistake in a game he trails by 16.24. Hurts So Good's 85.54 is its lowest score of the season.",
-    "BertDirty isn't clean either. Baker Mayfield scored 28.24 on the Mean Machine bench while Joe Burrow started for 14.68. That's three straight weeks: Mayfield 14.92, 19.36 and 28.24 on the bench, Burrow 20.14, 10.24 and 14.68 in the lineup. Isiah Pacheco made his Detroit debut and scored 8.70 on the bench, 0.20 more than Woody Marks in the lineup. Mean Machine leads anyway because Zay Flowers (19.80), Josh Jacobs (18.10), Nico Collins (15.30) and Luther Burden III (15.10) showed up.",
-    "Buccaneer51 is done unless tonight ends in an exact tie. I Believe in Love put up 140.84, its fourth-best score of the year, and lost to 50 Shades of Rae by 5.70 when Josh Allen threw for 35.14. Chris Olave 27.60, Jared Goff 26.84, DJ Moore 20.00. Wrong week to draw the team that hasn't lost since Week 6.",
-    "The rest of the bracket is set. Lemon Squeezy is the 1 seed, 50 Shades of Rae the 2, both on bye. Ceedees ships coming! 🏆 is the 4 seed and plays Trevor Have I Ever, the 5, no matter what happens tonight. Picken Weiners is the 3 seed and gets tonight's winner. Bill_Buttlicker won by 29.54 as a 70.8-point favorite and didn't cover, with Jacoby Brissett (23.52) and Cam Ward (22.54) on the bench behind Patrick Mahomes' 13.92. Mahomes tweaked a hamstring late and says he'll be ready. Fine. The commissioner still has two bench quarterbacks who outscored his starter. Round one is Sunday. Pick one and stop flipping coins."
+    "Sunday night this staff had Mean Machine at 71%. Monday night Jacksonville beat Pittsburgh 27-9, and both of MakeItRains' guys showed up. Jakobi Meyers caught nine balls for 88 yards and a touchdown, 23.80. DK Metcalf caught three for 91, 13.10. That's 36.90. Brenton Strange played the whole game for BertDirty and scored 0.00. Hurts So Good won 122.44 to 101.78, finished 7-7, and took the 6 seed over I Believe in Love on points, 1778.18 to 1622.00.",
+    "Here's the part BertDirty gets to chew on all winter. Mean Machine scored 1779.62 points this season. Hurts So Good scored 1778.18. BertDirty outscored the team that eliminated him and finished a game behind it. He also benched Baker Mayfield three straight weeks while Mayfield scored 14.92, 19.36 and 28.24, and started Joe Burrow for 20.14, 10.24 and 14.68. Add those three weeks up and that's 17.46 points of quarterback he left on the bench. The play-in was decided by 20.66. That's not all of it, but it's a lot of it.",
+    "MakeItRains isn't clean either. He started the Las Vegas Raiders D/ST for 1.00 while the Los Angeles Chargers D/ST scored 15.00 on his bench in the same game. Didn't matter. Wins don't come with footnotes.",
+    "Up top, Lemon Squeezy put up 175.26, the high of the week, and beat Hanging with Hernandez by 64.28, the biggest margin of Week 14. Jaxon Smith-Njigba scored 43.10, the best starter in the league. TotesMagoat finishes 12-2 with 2358.08 points, 171.90 more than anyone else, and gets the 1 seed and a bye. 50 Shades of Rae won its eighth straight, 146.54 to 140.84 over I Believe in Love behind Josh Allen's 35.14, and is the 2 seed. Ceedees ships coming! 🏆 beat Chubb So Big I Waddle 162.78 to 101.58 with Spencer Rattler (30.88) and Jameson Williams (32.50). RobMeyers has lost nine straight. Trevor Have I Ever beat Prepetente is the GOAT! 138.20 to 116.08 behind Chuba Hubbard's 39.50.",
+    "Round one. Picken Weiners is the 3 seed and gets Hurts So Good, which has averaged 133.46 over the last four weeks to Picken Weiners' 123.46. Bill_Buttlicker is an 8.1-point favorite and 60% to win. He beat MakeItRains 121.68 to 94.24 in Week 5. But Patrick Mahomes has a tweaked hamstring and plays Monday night against New England, and both of the commissioner's backup quarterbacks, Cam Ward and Jacoby Brissett, play Sunday. If he waits on Mahomes, he's waiting without a net. Ceedees ships coming! 🏆 is a 29.6-point favorite over Trevor Have I Ever, whose quarterback, Trevor Lawrence, entered the concussion protocol after Monday's game.",
+    "We ran the bracket 50,000 times. Lemon Squeezy wins it 50.4%, 50 Shades of Rae 28.4%, Ceedees ships coming! 🏆 15.9%, Picken Weiners 3.2%, Hurts So Good 1.3%, Trevor Have I Ever 0.8%. TotesMagoat and superdog91 have won all seven titles since 2019. The model says it's 78.8% they make it eight for eight. Somebody prove it wrong."
    ]
   },
   {
-   "id": "mon1214b",
-   "kicker": "Sunday Recap",
+   "id": "tue1215b",
+   "kicker": "Monday Night",
    "by": "mouth",
-   "title": "FORTY-THREE POINT ONE! JAXON SMITH-NJIGBA GOES OFF AND Lemon Squeezy LEAVES 61 POINTS OF QUARTERBACK ON THE BENCH!",
-   "dek": "Lemon Squeezy scores 175.26, the high of the week. Chuba Hubbard drops 39.50. Spencer Rattler, a Wednesday pickup, scores 30.88 for a team starting a tight end on bye.",
+   "title": "THIRTY-SIX POINT NINE! JAKOBI MEYERS! DK METCALF! Hurts So Good IS IN THE PLAYOFFS AND Mean Machine IS IN THE TOILET!",
+   "dek": "Down 16.24 with two receivers left, MakeItRains got 36.90. Brenton Strange got zero. Mean Machine finishes 6‑8 with more points than the team that knocked it out.",
    "body": [
-    "JAXON SMITH-NJIGBA! FORTY-THREE POINT ONE! The best starter in the league this week! Amon-Ra St. Brown 25.20! Jonathan Taylor 23.50! Lemon Squeezy scores 175.26, THE HIGH SCORE OF THE WEEK, and TotesMagoat had JUSTIN HERBERT, 33.58, and ANTHONY RICHARDSON SR., 27.50, ON THE BENCH! C.J. Stroud started for 13.26! THAT'S 61.08 POINTS OF BENCH QUARTERBACK AND HE'S STILL UP 73.68! I CAN'T TAKE IT! HE'S GOING TO BE 12-2!",
-    "CHUBA HUBBARD! THIRTY-NINE POINT FIVE! Trevor Have I Ever leads Prepetente is the GOAT! 112.70 to 105.38, and RedDevil904 FINALLY took the Arizona Cardinals D/ST out of the lineup! The Jacksonville Jaguars D/ST starts TONIGHT! IT ONLY TOOK A WEEK!",
-    "And Ceedees ships coming! 🏆! JAMESON WILLIAMS, 32.50! SPENCER RATTLER, 30.88! ChuckJ10 picked Rattler up on WEDNESDAY and he threw for THIRTY! Drake London 26.60! Tony Pollard 24.80! 162.78 POINTS! And TREY McBRIDE STARTED ON A BYE FOR THE WHOLE WEEK AND SCORED ZERO AND THEY'RE WINNING BY 71.10 ANYWAY! Chubb So Big I Waddle is about to lose its NINTH STRAIGHT! Josh Cameron plays tonight! HE NEEDS 71.11!",
-    "Picken Weiners beat Young Love Hunters by 29.54 as a SEVENTY-POINT FAVORITE! DIDN'T COVER! Jordan Love scored 29.28! Ted Hurst III scored 25.50! And the commissioner had Jacoby Brissett and Cam Ward on the bench for 46.06 COMBINED! I'M CALLING THE LEAGUE OFFICE! THE LEAGUE OFFICE IS Bill_Buttlicker! HE'S NOT ANSWERING!"
+    "JAKOBI MEYERS! NINE CATCHES! A TOUCHDOWN! TWENTY-THREE POINT EIGHT! DK METCALF! NINETY-ONE YARDS ON THREE CATCHES! THIRTEEN POINT ONE! Hurts So Good WAS DOWN 16.24 AND WON BY 20.66! THAT'S A 36.90-POINT MONDAY NIGHT! I HAVEN'T SAT DOWN SINCE!",
+    "AND BRENTON STRANGE! PLAYED THE WHOLE GAME! ZERO POINT ZERO ZERO! BertDirty NEEDED ONE CATCH! ONE! HE GOT A DONUT! AND BAKER MAYFIELD SCORED 28.24 ON THE BENCH ON SUNDAY! THE THIRD STRAIGHT WEEK! I'M BEGGING SOMEBODY TO EXPLAIN THIS TO ME!",
+    "Mean Machine SCORED 1779.62 POINTS THIS YEAR! Hurts So Good SCORED 1778.18! THE TEAM WITH MORE POINTS IS GOING HOME! I Believe in Love WENT 7-7 TOO AND IS GOING HOME WITH IT! Buccaneer51 GOT KNOCKED OUT BY A RECEIVER IN JACKSONVILLE HE'S NEVER MET!",
+    "AND NOW Hurts So Good GETS THE COMMISSIONER! Picken Weiners! A MAHOMES HAMSTRING! A MONDAY NIGHT KICKOFF! CAM WARD ON THE BENCH! I'M CALLING THE LEAGUE OFFICE! THE LEAGUE OFFICE IS Bill_Buttlicker! HE STILL HASN'T RULED ON THE WEEK 12 TIGHT ENDS! FOURTEEN DAYS!"
    ]
   },
   {
-   "id": "mon1214c",
+   "id": "tue1215c",
    "kicker": "Analytics",
    "by": "gary",
-   "title": "Ivana's Monday Night Math: Hurts So Good needs a 16.25-point Receiver Surplus, and the model finds one 29.3% of the time",
-   "dek": "Ivana ran 20,000 Monday nights. She also built a Defense Self-Awareness Index, and MakeItRains scored 3.3%.",
+   "title": "Ivana's Bracket Math: Lemon Squeezy 50.4%, the duopoly 78.8%, and a Points Mean Nothing Index of 1.44",
+   "dek": "Ivana ran the bracket 50,000 times using each team's real 2026 average and spread. She also has a new index for Mean Machine, and BertDirty will hate it.",
    "body": [
-    "Start with the averages. DK Metcalf, 10.00 a game. Jakobi Meyers, 10.32. Brenton Strange, 8.81. Expected Receiver Surplus for Hurts So Good: 11.51 points. Required Receiver Surplus: 16.25. Shortfall: 4.74. In 20,000 simulations, each player's score drawn from his own 2026 average and spread, Mean Machine holds on in 70.7% and Hurts So Good comes back in 29.3%. An exact tie, the only thing that saves I Believe in Love, showed up so rarely it rounds to 0.0%.",
-    "Volatility check. Metcalf's last six games: 1.40, 0.00, 16.40, 1.20, 12.60, 9.90. Meyers': 4.40, 10.50, 6.40, 12.50, 12.00, 17.30. Meyers is the steady one. Metcalf is the one who can win it. I call that a Bimodal Bailout Profile, and MakeItRains needs the good mode.",
-    "Now my new metric, the Defense Self-Awareness Index: points scored by the defense you started, divided by points scored by all your defenses. Hurts So Good's three defenses scored 30.00 on Sunday. The one in the lineup scored 1.00. Index: 3.3%.",
-    "Quarterback Bench Ratio, for the record: Picken Weiners' bench quarterbacks scored 46.06, its starter 13.92, a ratio of 3.31. Lemon Squeezy's was 61.08 to 13.26, a ratio of 4.61. Both won. That's why I'm told this metric means nothing, and why I'll keep printing it."
+    "Method first. Each team's weekly score is drawn from its own 2026 average and standard deviation. I knocked 3 points off Trevor Have I Ever for Trevor Lawrence's concussion protocol and 4 off Hurts So Good for Jahmyr Gibbs' ankle in Week 15 only. Fixed Sleeper bracket: 1 seed gets the 4-5 winner, 2 seed gets the 3-6 winner.",
+    "Title odds: Lemon Squeezy 50.4%, 50 Shades of Rae 28.4%, Ceedees ships coming! 🏆 15.9%, Picken Weiners 3.2%, Hurts So Good 1.3%, Trevor Have I Ever 0.8%. Final odds: Lemon Squeezy 71.0%, 50 Shades of Rae 70.2%, Ceedees ships coming! 🏆 26.6%, Picken Weiners 18.4%, Hurts So Good 11.4%, Trevor Have I Ever 2.4%.",
+    "Why is Picken Weiners, the 3 seed, behind the 4 seed? Season average. Ceedees ships coming! 🏆 averages 156.16, Picken Weiners 131.16. Bill_Buttlicker finished 10-4 with the league's fewest points allowed, 1546.50. I call that the Schedule Gift Coefficient, and it does not travel to the playoffs.",
+    "Now the Points Mean Nothing Index: points scored by a team that missed the playoffs minus points scored by the team that took its spot. Mean Machine 1779.62, Hurts So Good 1778.18. Index: 1.44. A positive number means you were robbed. BertDirty's bench quarterback scored 62.52 over the last three weeks. That number is also positive. I'm told that one is his fault."
    ]
   },
   {
-   "id": "mon1214d",
+   "id": "tue1215d",
    "kicker": "Advice",
    "by": "dale",
-   "title": "Holden McGroin's Monday Night Plan: Five Moves for the Last Night of the Regular Season, None of Them Legal",
-   "dek": "Holden has studied the Monday night matchup, the Sleeper lock rules and a cereal box. Do not follow his advice. Read the parentheses.",
+   "title": "Holden McGroin's Round One Plan: Five Moves for Playoff Week, and Every One of Them Needs a Parenthesis",
+   "dek": "Holden has read the bracket, the Week 15 schedule and the back of a Mountain Dew. Read the parentheses. They're the only part that's right.",
    "body": [
-    "1. MakeItRains, swap the Las Vegas Raiders D/ST for the Los Angeles Chargers D/ST right now. Fifteen points! (Both played Sunday. They're locked. The 1.00 counts, the 15.00 doesn't, and Sleeper doesn't do refunds.)",
-    "2. BertDirty, bench Brenton Strange to protect the lead. You can't lose points you don't score. (You also can't win them. Strange averages 8.81, and every point he scores is one more Hurts So Good has to make up. Leave him in.)",
-    "3. Buccaneer51, root for a tie. (It's the only way in. It came up so rarely in 20,000 simulations it rounds to 0.0%. Holden says that's 'basically a coin flip.')",
-    "4. RedDevil904, put Kirk Cousins in for Trevor Lawrence tonight. (Cousins played Sunday and scored 4.54; he's locked. Lawrence averages 18.22 and plays tonight. The Jacksonville Jaguars D/ST is starting, so the Arizona Cardinals D/ST mistake is fixed. Don't make a new one.)",
-    "5. Bill_Buttlicker, cut Patrick Mahomes and start Cam Ward forever. (Mahomes said he'll be ready next week, and you don't cut a starter on a Monday because he scored 13.92. But Ward has outscored him three weeks running, 25.42 to 7.16, 28.10 to 13.20 and 22.54 to 13.92. Read Wednesday's practice report, then decide. Holden would like credit if it works.)"
+    "1. Bill_Buttlicker, start Patrick Mahomes on Monday night and figure out the backup Monday night. (You can't. Cam Ward plays Tennessee-Indianapolis on Sunday and Jacoby Brissett plays Baltimore-Pittsburgh on Sunday. By the time Kansas City kicks off against New England, both are locked. Mahomes vowed he'll be ready. Read Wednesday through Friday's practice reports and decide before 1 PM Sunday.)",
+    "2. MakeItRains, start Jahmyr Gibbs no matter what. He's your best player. (He's your best player when he plays. He missed Week 14 with a low-ankle sprain and is day-to-day. Detroit plays Sunday at Minnesota. If he's inactive, Blake Corum scored 13.10 in his place last week.)",
+    "3. RedDevil904, start Trevor Lawrence and Kirk Cousins at the same time. (One QB slot. Lawrence entered the concussion protocol after Monday's game; Cousins is on your bench and plays for Minnesota on Sunday. Check the protocol news and set one of them.)",
+    "4. ChuckJ10, keep Spencer Rattler. He scored 30.88! (Dak Prescott was on bye. Dallas plays the Rams this week. Start Dak.)",
+    "5. BertDirty, file an appeal over the 1.44 points. (There's no appeals process. There's a commissioner, and he's fourteen days into not ruling on Week 12. Get in line.)"
    ]
   }
  ],
@@ -149,119 +150,119 @@
   [
    "Lemon Squeezy",
    "TotesMagoat",
-   "11-2",
-   "2182.82",
-   "1732.78",
-   "127-16",
-   "W1"
+   "12-2",
+   "2358.08",
+   "1843.76",
+   "138-16",
+   "W2"
   ],
   [
    "50 Shades of Rae",
    "superdog91",
-   "11-2",
-   "2012.64",
-   "1539.40",
-   "102-41",
-   "W7"
+   "12-2",
+   "2159.18",
+   "1680.24",
+   "111-43",
+   "W8"
   ],
   [
    "Picken Weiners",
    "Bill_Buttlicker",
-   "9-4",
-   "1716.20",
-   "1456.02",
-   "83-59-1",
-   "W1"
+   "10-4",
+   "1836.22",
+   "1546.50",
+   "88-65-1",
+   "W2"
   ],
   [
    "Ceedees ships coming! 🏆",
    "ChuckJ10",
-   "8-5",
-   "2023.40",
-   "1868.78",
-   "115-28",
-   "W3"
+   "9-5",
+   "2186.18",
+   "1970.36",
+   "125-29",
+   "W4"
   ],
   [
    "Trevor Have I Ever",
    "RedDevil904",
-   "8-5",
-   "1675.24",
-   "1505.46",
-   "78-65",
-   "W2"
-  ],
-  [
-   "I Believe in Love",
-   "Buccaneer51",
-   "7-6",
-   "1481.16",
-   "1572.26",
-   "59-83-1",
-   "W1"
-  ],
-  [
-   "Mean Machine",
-   "BertDirty",
-   "6-7",
-   "1677.84",
-   "1646.32",
-   "70-73",
-   "L2"
+   "9-5",
+   "1813.44",
+   "1621.54",
+   "85-69",
+   "W3"
   ],
   [
    "Hurts So Good",
    "MakeItRains",
-   "6-7",
-   "1655.74",
-   "1609.40",
-   "79-64",
+   "7-7",
+   "1778.18",
+   "1711.18",
+   "85-69",
+   "W1"
+  ],
+  [
+   "I Believe in Love",
+   "Buccaneer51",
+   "7-7",
+   "1622.00",
+   "1718.80",
+   "67-86-1",
    "L1"
+  ],
+  [
+   "Mean Machine",
+   "BertDirty",
+   "6-8",
+   "1779.62",
+   "1768.76",
+   "72-82",
+   "L3"
   ],
   [
    "Hanging with Hernandez",
    "G8rDuc",
-   "4-9",
-   "1347.22",
-   "1785.28",
-   "48-95",
-   "L1"
+   "4-10",
+   "1458.20",
+   "1960.54",
+   "51-103",
+   "L2"
   ],
   [
    "Prepetente is the GOAT!",
    "Marco_Polo",
-   "4-9",
-   "1299.34",
-   "1504.40",
-   "37-106",
-   "L1"
+   "4-10",
+   "1415.42",
+   "1642.60",
+   "41-113",
+   "L2"
   ],
   [
    "Chubb So Big I Waddle",
    "RobMeyers",
-   "3-10",
-   "1428.90",
-   "1689.04",
-   "52-91",
-   "L8"
+   "3-11",
+   "1530.48",
+   "1851.82",
+   "53-101",
+   "L9"
   ],
   [
    "Young Love Hunters",
    "BeatULikeABoss",
-   "1-12",
-   "938.28",
-   "1529.64",
-   "7-136",
-   "L4"
+   "1-13",
+   "1028.76",
+   "1649.66",
+   "7-147",
+   "L5"
   ]
  ],
  "recap": {
   "feature": {
-   "title": "Week 13: Seattle's defense saves the commissioner, Charbonnet takes the FLEX money, and Mean Machine has the low score",
+   "title": "Week 14: Meyers and Metcalf steal the 6 seed, Smith-Njigba tops the league, and Young Love Hunters has the low again",
    "body": [
-    "Picken Weiners 129.50, Prepetente is the GOAT! 113.00. Down 1.80 going into Monday, Bill_Buttlicker got 13.00 from the Seattle Seahawks D/ST and 5.30 from George Pickens. Ja'Marr Chase 29.20, Saquon Barkley 24.80. Cam Ward scored 28.10 on the bench. Carnell Tate scored 32.70 for Prepetente is the GOAT!, with Brock Purdy's 30.32 on the bench.",
-    "Lemon Squeezy 163.12, Chubb So Big I Waddle 112.36: Justin Jefferson 41.90, the top starter of the week, and Zach Charbonnet 26.50 on Monday night. RobMeyers' eighth straight loss. Rome Odunze scored 31.90 on the Lemon Squeezy bench. Ceedees ships coming! 🏆 129.92, Hanging with Hernandez 96.68: Drake London 22.80, CeeDee Lamb 21.90, Kenneth Walker III 19.00.",
-    "50 Shades of Rae 157.18, Hurts So Good 126.20: Tetairoa McMillan 24.40, Josh Allen 22.68, seventh straight win for superdog91. Jahmyr Gibbs scored 24.50 before leaving with an ankle injury. Trevor Have I Ever 98.56, Young Love Hunters 92.06: Matthew Golden 26.60 and Jordan Love 25.76. I Believe in Love 90.12, Mean Machine 77.84: RJ Harvey 17.60 in the FLEX, Baker Mayfield 19.36 on the Mean Machine bench."
+    "Hurts So Good 122.44, Mean Machine 101.78. Down 16.24 going into Monday, MakeItRains got 23.80 from Jakobi Meyers and 13.10 from DK Metcalf in Jacksonville's 27-9 win over Pittsburgh. Brenton Strange scored 0.00 for Mean Machine. Baker Mayfield scored 28.24 on the Mean Machine bench, Joe Burrow 14.68 in the lineup. Hurts So Good takes the 6 seed at 7-7, ahead of I Believe in Love on points.",
+    "Lemon Squeezy 175.26, Hanging with Hernandez 110.98: Jaxon Smith-Njigba 43.10, the top starter of the week, and the biggest margin, 64.28. Justin Herbert scored 33.58 on the bench. Ceedees ships coming! 🏆 162.78, Chubb So Big I Waddle 101.58: Jameson Williams 32.50, Spencer Rattler 30.88, Drake London 26.60, RobMeyers' ninth straight loss. 50 Shades of Rae 146.54, I Believe in Love 140.84: Josh Allen 35.14, an eighth straight win, and Buccaneer51 is out.",
+    "Trevor Have I Ever 138.20, Prepetente is the GOAT! 116.08: Chuba Hubbard 39.50, James Cook III 26.70, Matthew Golden 25.40. Picken Weiners 120.02, Young Love Hunters 90.48: the Seattle Seahawks D/ST 18.00, Harold Fannin Jr. 16.50; Jacoby Brissett (23.52) and Cam Ward (22.54) outscored Patrick Mahomes (13.92) from the bench. Jordan Love scored 29.28 for Young Love Hunters."
    ]
   },
   "weeks": [
@@ -342,6 +343,12 @@
     "blowout": "Lemon Squeezy 163.12 over Chubb So Big I Waddle 112.36 (+50.76)",
     "beat": "Hurts So Good scores 126.20, fifth-best of the week, and loses by 30.98 to 50 Shades of Rae.",
     "bed": "Mean Machine, 77.84, in a loss to I Believe in Love. The first weekly low all season that didn't belong to Young Love Hunters or Hanging with Hernandez."
+   },
+   {
+    "w": 14,
+    "blowout": "Lemon Squeezy 175.26 over Hanging with Hernandez 110.98 (+64.28)",
+    "beat": "I Believe in Love scores 140.84, fourth-best of the week, loses by 5.70 to 50 Shades of Rae and is eliminated.",
+    "bed": "Young Love Hunters, 90.48, in a loss to Picken Weiners. Its third-best score of the season, and still the 12th weekly low in 14 weeks."
    }
   ]
  },
@@ -351,108 +358,108 @@
    "prev": 1,
    "team": "Lemon Squeezy",
    "own": "TotesMagoat",
-   "rec": "11-2",
-   "ap": "127-16",
-   "take": "175.26, the high score of Week 14, and a 73.68-point lead on Hanging with Hernandez with only Jaylen Warren left. Jaxon Smith-Njigba 43.10, the best starter of the week. Justin Herbert (33.58) and Anthony Richardson Sr. (27.50) on the bench. 12-2, the 1 seed and a bye."
+   "rec": "12-2",
+   "ap": "138-16",
+   "take": "175.26, the high score of Week 14, and a 64.28-point win over Hanging with Hernandez. Jaxon Smith-Njigba 43.10, the best starter of the week, with Justin Herbert's 33.58 on the bench. 2358.08 points, 171.90 more than anyone. The 1 seed, a bye, and 50.4% to win it all."
   },
   {
    "rk": 2,
    "prev": 2,
    "team": "50 Shades of Rae",
    "own": "superdog91",
-   "rec": "11-2",
-   "ap": "102-41",
-   "take": "Eighth straight win, 146.54 to 140.84 over I Believe in Love, and that knocked Buccaneer51 out. Josh Allen 35.14, Isaiah Likely 19.60. 12-2, the 2 seed and a bye."
+   "rec": "12-2",
+   "ap": "111-43",
+   "take": "Eighth straight win, 146.54 to 140.84 over I Believe in Love. Josh Allen 35.14, Isaiah Likely 19.60. The 2 seed and a bye, 28.4% for the title, and one of the two teams that beat Lemon Squeezy this year (188.52 to 157.68 in Week 4)."
   },
   {
    "rk": 3,
-   "prev": 3,
-   "team": "Picken Weiners",
-   "own": "Bill_Buttlicker",
-   "rec": "9-4",
-   "ap": "83-59-1",
-   "take": "Beat Young Love Hunters 120.02 to 90.48 and didn't cover a 70.8-point line. Harold Fannin Jr. 16.50, the Seattle Seahawks D/ST 18.00. Cam Ward and Jacoby Brissett outscored Patrick Mahomes from the bench. 10-4, the 3 seed, gets tonight's play-in winner."
-  },
-  {
-   "rk": 4,
    "prev": 4,
    "team": "Ceedees ships coming! 🏆",
    "own": "ChuckJ10",
-   "rec": "8-5",
-   "ap": "115-28",
-   "take": "162.78 with Trey McBride on bye in the lineup. Jameson Williams 32.50, Spencer Rattler 30.88 in his first start for ChuckJ10. Leads Chubb So Big I Waddle by 71.10. The 4 seed, plays Trevor Have I Ever."
+   "rec": "9-5",
+   "ap": "125-29",
+   "take": "162.78 with Dak Prescott and CeeDee Lamb on bye: Jameson Williams 32.50, Spencer Rattler 30.88, Drake London 26.60. Four straight wins, the second-most points in the league and the 4 seed. 15.9% for the title, more than the 3 seed."
+  },
+  {
+   "rk": 4,
+   "prev": 3,
+   "team": "Picken Weiners",
+   "own": "Bill_Buttlicker",
+   "rec": "10-4",
+   "ap": "88-65-1",
+   "take": "Beat Young Love Hunters by 29.54 with 46.06 of quarterback on the bench. 10-4 and the 3 seed thanks to the fewest points allowed in the league. Gets Hurts So Good in round one with Patrick Mahomes' hamstring playing Monday night. 3.2% for the title."
   },
   {
    "rk": 5,
-   "prev": 5,
-   "team": "Trevor Have I Ever",
-   "own": "RedDevil904",
-   "rec": "8-5",
-   "ap": "78-65",
-   "take": "Leads Prepetente is the GOAT! 112.70 to 105.38 with four starters left tonight, including Trevor Lawrence. Chuba Hubbard 39.50, James Cook III 26.70. The Jacksonville Jaguars D/ST finally replaced the Arizona Cardinals D/ST. The 5 seed either way."
+   "prev": 8,
+   "team": "Hurts So Good",
+   "own": "MakeItRains",
+   "rec": "7-7",
+   "ap": "85-69",
+   "take": "Down 16.24 Monday morning, won by 20.66. Jakobi Meyers 23.80 and DK Metcalf 13.10 on Monday night took the 6 seed. Averaging 133.46 over the last four weeks. Jahmyr Gibbs is day-to-day."
   },
   {
    "rk": 6,
-   "prev": 7,
-   "team": "Mean Machine",
-   "own": "BertDirty",
-   "rec": "6-7",
-   "ap": "70-73",
-   "take": "Leads Hurts So Good 101.78 to 85.54 with Brenton Strange left. In the playoffs in 70.7% of simulations. Baker Mayfield scored 28.24 on the bench for a third straight big week there. Win and it's the 6 seed against Picken Weiners."
+   "prev": 5,
+   "team": "Trevor Have I Ever",
+   "own": "RedDevil904",
+   "rec": "9-5",
+   "ap": "85-69",
+   "take": "Beat Prepetente is the GOAT! 138.20 to 116.08 with Chuba Hubbard's 39.50. RedDevil904's first playoff trip in eight seasons opens against Ceedees ships coming! 🏆 with Trevor Lawrence in the concussion protocol. 0.8% for the title."
   },
   {
    "rk": 7,
    "prev": 6,
-   "team": "I Believe in Love",
-   "own": "Buccaneer51",
-   "rec": "7-6",
-   "ap": "59-83-1",
-   "take": "140.84, its fourth-best score of the year, and a 5.70-point loss to 50 Shades of Rae. 7-7 and out unless Monday's play-in ends in an exact tie. Five quarterbacks, $129 of FAAB left and its own 2027 first."
+   "team": "Mean Machine",
+   "own": "BertDirty",
+   "rec": "6-8",
+   "ap": "72-82",
+   "take": "Lost the play-in 122.44 to 101.78 after leading by 16.24. Brenton Strange 0.00 on Monday, Baker Mayfield 28.24 on the bench Sunday. Outscored Hurts So Good on the season, 1779.62 to 1778.18, and goes home."
   },
   {
    "rk": 8,
-   "prev": 8,
-   "team": "Hurts So Good",
-   "own": "MakeItRains",
-   "rec": "6-7",
-   "ap": "79-64",
-   "take": "85.54, its lowest score of the season, with Jahmyr Gibbs inactive. Down 16.24 and needs DK Metcalf and Jakobi Meyers to outscore Brenton Strange by 16.25 tonight. 29.3% to get in. Left the Los Angeles Chargers D/ST's 15.00 on the bench."
+   "prev": 7,
+   "team": "I Believe in Love",
+   "own": "Buccaneer51",
+   "rec": "7-7",
+   "ap": "67-86-1",
+   "take": "140.84, fourth-best of the week, and lost by 5.70 to 50 Shades of Rae. Finished 7-7 and lost the 6 seed on points, 1778.18 to 1622.00. Collects $25 for the trouble."
   },
   {
    "rk": 9,
    "prev": 9,
    "team": "Hanging with Hernandez",
    "own": "G8rDuc",
-   "rec": "4-9",
-   "ap": "48-95",
-   "take": "Lost to Lemon Squeezy, 175.26 to 101.58 with Jaylen Warren left. Bryce Young 29.18 started over Sam Darnold, who scored 30.36 on the bench. Travis Kelce 23.00. 4-10 is coming, and TotesMagoat owns the 2027 first."
+   "rec": "4-10",
+   "ap": "51-103",
+   "take": "Lost by 64.28 to Lemon Squeezy, the biggest margin of the week. Bryce Young scored 29.18 in the lineup and Sam Darnold 30.36 on the bench. 4-10, and no first-round pick in 2027."
   },
   {
    "rk": 10,
    "prev": 10,
    "team": "Prepetente is the GOAT!",
    "own": "Marco_Polo",
-   "rec": "4-9",
-   "ap": "37-106",
-   "take": "Trails Trevor Have I Ever 112.70 to 105.38 with J.K. Dobbins left. Carnell Tate 24.20, Khalil Shakir 21.30, Brock Purdy 20.48. The Indianapolis Colts D/ST scored 19.00 on the bench while the Chicago Bears D/ST started for 3.00."
+   "rec": "4-10",
+   "ap": "41-113",
+   "take": "Lost 138.20 to 116.08 with the Indianapolis Colts D/ST's 19.00 on the bench and the Chicago Bears D/ST's 3.00 in the lineup. Carnell Tate 24.20 at 21 years old is the reason to watch next year."
   },
   {
    "rk": 11,
    "prev": 11,
    "team": "Chubb So Big I Waddle",
    "own": "RobMeyers",
-   "rec": "3-10",
-   "ap": "52-91",
-   "take": "Down 71.10 to Ceedees ships coming! 🏆 with Josh Cameron left. Chase Brown 21.00, Caleb Williams 17.88. The ninth straight loss is a formality. Owns all its own picks."
+   "rec": "3-11",
+   "ap": "53-101",
+   "take": "Ninth straight loss, 162.78 to 101.58. Quentin Johnston scored 25.60 on the bench. Last win was Week 5. Owns all its own picks, which is the only good news."
   },
   {
    "rk": 12,
    "prev": 12,
    "team": "Young Love Hunters",
    "own": "BeatULikeABoss",
-   "rec": "1-12",
-   "ap": "7-136",
-   "take": "Lost to Picken Weiners by 29.54 and covered a 70.8-point spread, which is the best news BeatULikeABoss has had since Week 1. Jordan Love 29.28, Ted Hurst III 25.50. 1-13."
+   "rec": "1-13",
+   "ap": "7-147",
+   "take": "90.48, its third-best score of the season, and still the lowest of the week for the 12th time in 14 weeks. Raheim Sanders 22.70 and Cade Otton 21.50 on the bench. 7-147 all-play."
   }
  ],
  "teams": [
@@ -460,9 +467,9 @@
    "key": "lemon",
    "name": "Lemon Squeezy",
    "own": "TotesMagoat",
-   "rec": "11-2",
-   "pf": "2182.82",
-   "ap": "127-16",
+   "rec": "12-2",
+   "pf": "2358.08",
+   "ap": "138-16",
    "since": "2019",
    "titles": 4,
    "past": [
@@ -472,26 +479,27 @@
     "Swift kick in the Lance (2022, champion)",
     "Taylor (&) Swift (2021, champion)"
    ],
-   "w7": "vs. Hanging with Hernandez · leads 175.26 to 101.58 · 99% to win · Week 14 · Jaylen Warren is all Hanging with Hernandez has left",
+   "w7": "Bye · 1 seed · Week 15 · Gets the Ceedees ships coming! 🏆-Trevor Have I Ever winner in Week 16 · 50.4% to win the title",
    "inj": [
-    "Colston Loveland (knee, out, benched)",
     "Drake Maye (ankle, out, benched)",
     "Kimani Vidal (knee - mcl, out, benched)",
+    "Colston Loveland (knee, out, benched)",
+    "David Njoku (shoulder, questionable, benched)",
     "Tyjae Spears (knee, IR)"
    ],
    "body": [
-    "TotesMagoat is 11-2 after Week 13, 1st in the standings, with 2182.82 points (1st in the league) and a 127-16 all-play record. Locked into the playoffs, average seed 1.0.",
-    "Week 13: 163.12 and a 50.76-point win over Chubb So Big I Waddle, the biggest margin of the week. Justin Jefferson 41.90, Zach Charbonnet 26.50, Christian McCaffrey 24.80. Charbonnet's Monday night won TotesMagoat the FLEX payout, 31.70 to 29.70. Rome Odunze scored 31.90 on the bench while Malik Nabers started for 4.70.",
-    "Week 14: 175.26 against Hanging with Hernandez, the high score of the week and the third-best of TotesMagoat's season. Jaxon Smith-Njigba 43.10, Amon-Ra St. Brown 25.20, Jonathan Taylor 23.50. Justin Herbert scored 33.58 and Anthony Richardson Sr. 27.50 on the bench while C.J. Stroud started for 13.26. The 1 seed and a bye."
+    "TotesMagoat finished the regular season 12-2, 1st in the standings, with 2358.08 points (1st in the league) and a 138-16 all-play record. The 1 seed.",
+    "Week 14: 175.26 to 110.98 over Hanging with Hernandez, the high score of the week and the biggest margin, 64.28. Jaxon Smith-Njigba 43.10, Amon-Ra St. Brown 25.20, Jonathan Taylor 23.50. Justin Herbert scored 33.58 and Anthony Richardson Sr. 27.50 on the bench while C.J. Stroud started for 13.26.",
+    "Week 15: bye. 12-2, the 1 seed, 50.4% to win the title in 50,000 simulations, and a fifth title would make it three straight."
    ]
   },
   {
    "key": "trevor",
    "name": "Trevor Have I Ever",
    "own": "RedDevil904",
-   "rec": "8-5",
-   "pf": "1675.24",
-   "ap": "78-65",
+   "rec": "9-5",
+   "pf": "1813.44",
+   "ap": "85-69",
    "since": "2019",
    "titles": 0,
    "past": [
@@ -500,28 +508,33 @@
     "Rebuild 3.0 (2022, 5-9)",
     "RB Graveyard (2021, 6-8)"
    ],
-   "w7": "vs. Prepetente is the GOAT! · leads 112.70 to 105.38 · 99% to win · Week 14 · Monday: Trevor Lawrence, Nate Boerkircher, Germie Bernard, Jacksonville Jaguars D/ST",
+   "w7": "vs. Ceedees ships coming! 🏆 · +29.6 · 17% to win · Week 15, playoff round one · Trevor Lawrence is in the concussion protocol",
    "inj": [
-    "Tucker Kraft (knee, out, starting)",
-    "Dallas Goedert (shoulder, out, benched)",
-    "Jadarian Price (knee - acl, ir, benched)",
     "Jaleel McLaughlin (coach's decision, out, benched)",
+    "Jadarian Price (knee - acl, ir, benched)",
+    "Seth McGowan (hamstring, out, benched)",
+    "CJ Williams (coach's decision, out, on taxi)",
+    "Tyreek Hill (suspension, sus, benched)",
+    "Lamar Jackson (thumb, IR)",
+    "Dallas Goedert (shoulder, out, benched)",
+    "Trevor Lawrence (concussion, questionable, starting)",
     "Joshua Palmer (hamstring, ir, benched)",
+    "Tucker Kraft (knee, out, starting)",
     "Parker Washington (shoulder - ac joint, out, benched)"
    ],
    "body": [
-    "RedDevil904 is 8-5 after Week 13, 5th in the standings, with 1675.24 points (6th in the league) and a 78-65 all-play record. Locked into the playoffs, average seed 4.8.",
-    "Week 13: 98.56 to 92.06 over Young Love Hunters as a 48.6-point favorite. Matthew Golden 26.60, James Cook III 14.30. The two FLEX starters scored 5.00, and Kirk Cousins scored 22.68 on the bench behind Trevor Lawrence's 10.56.",
-    "Week 14: leads Prepetente is the GOAT! 112.70 to 105.38 with Trevor Lawrence, Nate Boerkircher, Germie Bernard and the Jacksonville Jaguars D/ST to play Monday night. Chuba Hubbard 39.50, James Cook III 26.70, Matthew Golden 25.40. RedDevil904 finally took the Arizona Cardinals D/ST out. The 5 seed either way; round one is Ceedees ships coming! 🏆."
+    "RedDevil904 finished the regular season 9-5, 5th in the standings, with 1813.44 points (5th in the league) and an 85-69 all-play record. The 5 seed.",
+    "Week 14: 138.20 to 116.08 over Prepetente is the GOAT!. Chuba Hubbard 39.50, James Cook III 26.70, Matthew Golden 25.40. Trevor Lawrence scored 7.20 on Monday night and entered the concussion protocol afterward.",
+    "Week 15: Ceedees ships coming! 🏆 in round one, a 29.6-point underdog and 17% to win. RedDevil904's first playoff game in eight seasons. Trevor Lawrence is in the concussion protocol; Kirk Cousins is on the bench."
    ]
   },
   {
    "key": "etn",
    "name": "Picken Weiners",
    "own": "Bill_Buttlicker",
-   "rec": "9-4",
-   "pf": "1716.20",
-   "ap": "83-59-1",
+   "rec": "10-4",
+   "pf": "1836.22",
+   "ap": "88-65-1",
    "since": "2019",
    "titles": 0,
    "past": [
@@ -533,28 +546,30 @@
     "Pattys Pub (2020)",
     "The worst biggest wiener (2019, as ThrockMorton515)"
    ],
-   "w7": "vs. Young Love Hunters · won 120.02 to 90.48 · Week 14 · Final",
+   "w7": "vs. Hurts So Good · -8.1 · 60% to win · Week 15, playoff round one · Patrick Mahomes plays Monday night",
    "inj": [
-    "Patrick Mahomes (hamstring, questionable, starting)",
+    "MarShawn Lloyd (coach's decision, out, benched)",
     "Adam Randall (coach's decision, out, benched)",
+    "Joe Royer (personal, pup, on taxi)",
+    "Patrick Mahomes (hamstring, questionable, starting)",
+    "Christian Kirk (knee - meniscus, IR)",
     "Ashton Dulin (toe, questionable, benched)",
-    "Bhayshul Tuten (ankle, questionable, benched)",
     "D'Andre Swift (knee, out, benched)",
-    "Joe Royer (personal, pup, on taxi)"
+    "Alec Pierce (heel, IR)"
    ],
    "body": [
-    "Bill_Buttlicker is 9-4 after Week 13, 3rd in the standings, with 1716.20 points (4th in the league) and a 83-59-1 all-play record. Locked into the playoffs, average seed 3.0.",
-    "Week 13: 129.50 to 113.00 over Prepetente is the GOAT!. Down 1.80 going into Monday, the Seattle Seahawks D/ST scored 13.00 and George Pickens 5.30. Ja'Marr Chase 29.20, Saquon Barkley 24.80, George Kittle 15.80 in the FLEX in place of Bhayshul Tuten. Cam Ward scored 28.10 on the bench behind Patrick Mahomes' 13.20; the bench scored 107.60.",
-    "Week 14: 120.02 to 90.48 over Young Love Hunters, a 29.54-point win as a 70.8-point favorite. The Seattle Seahawks D/ST 18.00, Harold Fannin Jr. 16.50, Ja'Marr Chase 15.00, Travis Etienne Jr. 14.90. Jacoby Brissett (23.52) and Cam Ward (22.54) outscored Patrick Mahomes (13.92) from the bench; Mahomes tweaked his hamstring late and said he'll be ready next week. The 3 seed, against the Mean Machine-Hurts So Good winner."
+    "Bill_Buttlicker finished the regular season 10-4, 3rd in the standings, with 1836.22 points (4th in the league) and an 88-65-1 all-play record. The 3 seed.",
+    "Week 14: 120.02 to 90.48 over Young Love Hunters, a 29.54-point win as a 70.8-point favorite. The Seattle Seahawks D/ST 18.00, Harold Fannin Jr. 16.50, Ja'Marr Chase 15.00, Travis Etienne Jr. 14.90. Jacoby Brissett (23.52) and Cam Ward (22.54) outscored Patrick Mahomes (13.92) from the bench, and Bhayshul Tuten scored 13.90 there on Monday night.",
+    "Week 15: Hurts So Good in round one, an 8.1-point favorite and 60% to win. Beat MakeItRains 121.68 to 94.24 in Week 5. Patrick Mahomes plays Monday night on the hamstring; Cam Ward and Jacoby Brissett play Sunday, so the quarterback call has to be made before Sunday's 1 PM games."
    ]
   },
   {
    "key": "rae",
    "name": "50 Shades of Rae",
    "own": "superdog91",
-   "rec": "11-2",
-   "pf": "2012.64",
-   "ap": "102-41",
+   "rec": "12-2",
+   "pf": "2159.18",
+   "ap": "111-43",
    "since": "2019",
    "titles": 3,
    "past": [
@@ -565,28 +580,29 @@
     "Rae Day (2020, champion)",
     "50 Shades of RAE (2019, champion)"
    ],
-   "w7": "vs. I Believe in Love · won 146.54 to 140.84 · Week 14 · Final",
+   "w7": "Bye · 2 seed · Week 15 · Gets the Picken Weiners-Hurts So Good winner in Week 16 · 28.4% to win the title",
    "inj": [
-    "Caleb Douglas (quadriceps, questionable, on taxi)",
+    "Tyquan Thornton (ankle, IR)",
     "Javonte Williams (ankle, questionable, benched)",
     "Michael Penix Jr. (shoulder, ir, benched)",
     "De'Von Achane (knee - acl, IR)",
     "Puka Nacua (knee - mcl, IR)",
+    "Caleb Douglas (quadriceps, questionable, on taxi)",
     "Terrance Ferguson (ankle, IR)"
    ],
    "body": [
-    "superdog91 is 11-2 after Week 13, 2nd in the standings, with 2012.64 points (3rd in the league) and a 102-41 all-play record. Locked into the playoffs, average seed 2.0.",
-    "Week 13: 157.18 over Hurts So Good for the seventh straight win. Tetairoa McMillan 24.40, Josh Allen 22.68, Christian Watson 21.30. Pat Bryant scored 31.50 and Reggie Virgil 26.40 on the bench; the bench totaled 111.90, the most in the league.",
-    "Week 14: 146.54 to 140.84 over I Believe in Love, the eighth straight win. Josh Allen 35.14, Isaiah Likely 19.60, Tetairoa McMillan 18.10, Pat Bryant 17.90. The 2 seed and a bye."
+    "superdog91 finished the regular season 12-2, 2nd in the standings, with 2159.18 points (3rd in the league) and an 111-43 all-play record. The 2 seed.",
+    "Week 14: 146.54 to 140.84 over I Believe in Love, an eighth straight win that eliminated Buccaneer51. Josh Allen 35.14, Isaiah Likely 19.60, Tetairoa McMillan 18.10, Pat Bryant 17.90. The Denver Broncos D/ST scored 1.00 with the Baltimore Ravens D/ST's 11.00 on the bench.",
+    "Week 15: bye. 12-2, the 2 seed, 28.4% to win the title. superdog91 has won three titles and made the playoffs all eight seasons."
    ]
   },
   {
    "key": "ceedee",
    "name": "Ceedees ships coming! 🏆",
    "own": "ChuckJ10",
-   "rec": "8-5",
-   "pf": "2023.40",
-   "ap": "115-28",
+   "rec": "9-5",
+   "pf": "2186.18",
+   "ap": "125-29",
    "since": "2019",
    "titles": 0,
    "past": [
@@ -595,28 +611,29 @@
     "Times Up! (2022, third place)",
     "LetsGetPhyZekiel!!! (2019, third place)"
    ],
-   "w7": "vs. Chubb So Big I Waddle · leads 162.78 to 91.68 · 99% to win · Week 14 · Josh Cameron is all Chubb So Big I Waddle has left",
+   "w7": "vs. Trevor Have I Ever · -29.6 · 83% to win · Week 15, playoff round one",
    "inj": [
-    "CeeDee Lamb (ankle, questionable, benched)",
-    "Chris Godwin Jr. (shoulder, out, benched)",
-    "Jake Ferguson (knee, out, benched)",
+    "Michael Wilson (neck, IR)",
     "Sione Vaki (ribs, out, benched)",
+    "Davante Adams (hamstring, IR)",
+    "Chris Godwin Jr. (shoulder, out, benched)",
     "A.J. Brown (hamstring, IR)",
-    "Davante Adams (hamstring, IR)"
+    "CeeDee Lamb (ankle, questionable, starting)",
+    "Jake Ferguson (knee, out, benched)"
    ],
    "body": [
-    "ChuckJ10 is 8-5 after Week 13, 4th in the standings, with 2023.40 points (2nd in the league) and a 115-28 all-play record. Locked into the playoffs, average seed 4.1.",
-    "Week 13: 129.92 to 96.68 over Hanging with Hernandez, third straight win. Drake London 22.80, CeeDee Lamb 21.90, Kenneth Walker III 19.00. Dak Prescott scored 8.82 on Monday night.",
-    "Week 14: leads Chubb So Big I Waddle 162.78 to 91.68 with Josh Cameron the only player left. Jameson Williams 32.50, Spencer Rattler 30.88, Drake London 26.60, Tony Pollard 24.80. Trey McBride started on Arizona's bye and scored 0.00. ChuckJ10 dropped Brevyn Spann-Ford Sunday morning. The 4 seed, against Trevor Have I Ever."
+    "ChuckJ10 finished the regular season 9-5, 4th in the standings, with 2186.18 points (2nd in the league) and a 125-29 all-play record. The 4 seed.",
+    "Week 14: 162.78 to 101.58 over Chubb So Big I Waddle, with Dak Prescott and CeeDee Lamb on Dallas' bye. Jameson Williams 32.50, Spencer Rattler 30.88, Drake London 26.60, Tony Pollard 24.80. Trey McBride started on Arizona's bye and scored 0.00.",
+    "Week 15: Trevor Have I Ever in round one, a 29.6-point favorite and 83% to win. Beat RedDevil904 165.80 to 137.98 in Week 9. Dallas is back from its bye; CeeDee Lamb is listed questionable with an ankle."
    ]
   },
   {
    "key": "hurts",
    "name": "Hurts So Good",
    "own": "MakeItRains",
-   "rec": "6-7",
-   "pf": "1655.74",
-   "ap": "79-64",
+   "rec": "7-7",
+   "pf": "1778.18",
+   "ap": "85-69",
    "since": "2019",
    "titles": 0,
    "past": [
@@ -625,28 +642,33 @@
     "Show us Your Pitts (2021)",
     "Vick in a Box (2020, third place)"
    ],
-   "w7": "vs. Mean Machine · trails 85.54 to 101.78 · 29% to win · Week 14 · Monday: DK Metcalf and Jakobi Meyers vs. Brenton Strange",
+   "w7": "vs. Picken Weiners · +8.1 · 40% to win · Week 15, playoff round one · Jahmyr Gibbs is day-to-day",
    "inj": [
-    "Bryce Lance (coach's decision, out, on taxi)",
     "Darren Waller (knee, out, benched)",
+    "Bryce Lance (coach's decision, out, on taxi)",
     "Jahmyr Gibbs (ankle, out, benched)",
     "Tommy DeVito (ribs, questionable, benched)",
+    "Chimere Dike (shoulder, IR)",
+    "De'Zhaun Stribling (ankle, IR)",
+    "Eli Heidenreich (coach's decision, out, on taxi)",
+    "James Conner (foot, IR)",
     "Tyler Shough (shoulder - ac joint, out, benched)",
-    "Chimere Dike (shoulder, IR)"
+    "Deebo Samuel Sr. (shoulder, questionable, starting)",
+    "Jalen Hurts (calf, IR)"
    ],
    "body": [
-    "MakeItRains is 6-7 after Week 13, 8th in the standings, with 1655.74 points (7th in the league) and a 79-64 all-play record. Makes the playoffs in 29.3% of 20,000 simulations of Monday night.",
-    "Week 13: 126.20 in a 30.98-point loss to 50 Shades of Rae, the highest losing score of the week. Jahmyr Gibbs scored 24.50 before he was carted off with an ankle injury. Tommy DeVito 23.70, Jakobi Meyers 17.30.",
-    "Week 14: down 85.54 to 101.78 to Mean Machine in the play-in, the lowest score of the Hurts So Good season. Jahmyr Gibbs was inactive and Blake Corum scored 13.10 in his spot. Tre Tucker 19.70, Deebo Samuel Sr. 15.20. The Las Vegas Raiders D/ST started for 1.00 while the Los Angeles Chargers D/ST scored 15.00 on the bench in the same game. DK Metcalf and Jakobi Meyers need to outscore Brenton Strange by 16.25 tonight."
+    "MakeItRains finished the regular season 7-7, 6th in the standings, with 1778.18 points (7th in the league) and an 85-69 all-play record. The 6 seed.",
+    "Week 14: 122.44 to 101.78 over Mean Machine in the play-in. Down 16.24 going into Monday, Jakobi Meyers scored 23.80 and DK Metcalf 13.10. Tre Tucker 19.70, Deebo Samuel Sr. 15.20, Blake Corum 13.10 in place of the inactive Jahmyr Gibbs. The Los Angeles Chargers D/ST scored 15.00 on the bench; the Las Vegas Raiders D/ST started and scored 1.00.",
+    "Week 15: Picken Weiners in round one, an 8.1-point underdog and 40% to win. Jahmyr Gibbs (low-ankle sprain) is day-to-day; Detroit plays Sunday at Minnesota."
    ]
   },
   {
    "key": "chubb",
    "name": "Chubb So Big I Waddle",
    "own": "RobMeyers",
-   "rec": "3-10",
-   "pf": "1428.90",
-   "ap": "52-91",
+   "rec": "3-11",
+   "pf": "1530.48",
+   "ap": "53-101",
    "since": "2019",
    "titles": 0,
    "past": [
@@ -654,54 +676,60 @@
     "RobMeyers (2020)",
     "MayfieldfFor6 (2019)"
    ],
-   "w7": "vs. Ceedees ships coming! 🏆 · trails 91.68 to 162.78 · 1% to win · Week 14 · Monday: Josh Cameron",
+   "w7": "Consolation bracket bye · Week 15",
    "inj": [
+    "Theo Johnson (coach's decision, out, benched)",
+    "Tre' Harris (back, out, benched)",
+    "TreVeyon Henderson (illness, IR)",
+    "Jaylin Lane (ankle, ir, on taxi)",
+    "Carson Beck (back, out, on taxi)",
     "Denzel Boston (concussion, out, starting)",
     "Brenen Thompson (hamstring, ir, on taxi)",
-    "Carson Beck (back, out, on taxi)",
-    "Jaylin Lane (ankle, ir, on taxi)",
-    "Theo Johnson (coach's decision, out, benched)",
-    "Tre' Harris (back, out, benched)"
+    "Deshaun Watson (knee - acl, IR)",
+    "David Montgomery (foot, IR)"
    ],
    "body": [
-    "RobMeyers is 3-10 after Week 13, 11th in the standings, with 1428.90 points (9th in the league) and a 52-91 all-play record. Eliminated.",
-    "Week 13: 112.36 in a 50.76-point loss to Lemon Squeezy, the eighth straight. Caleb Williams 23.16, Tyler Allgeier 21.80. Lost the FLEX payout by 2.00 on Monday night. Shedeur Sanders scored 22.86 on the bench.",
-    "Week 14: down 91.68 to 162.78 to Ceedees ships coming! 🏆 with Josh Cameron left, so the ninth straight loss is coming. Chase Brown 21.00, Caleb Williams 17.88. Quentin Johnston scored 25.60 on the bench."
+    "RobMeyers finished the regular season 3-11, 11th in the standings, with 1530.48 points (9th in the league) and a 53-101 all-play record. Missed the playoffs; $25 from the Week 14 payout.",
+    "Week 14: lost 162.78 to 101.58 to Ceedees ships coming! 🏆, a ninth straight loss. Chase Brown 21.00, Caleb Williams 17.88. Quentin Johnston scored 25.60 on the bench and Shedeur Sanders 15.70.",
+    "Week 15: consolation bracket bye. Owns its own first, second and third in all three of the next drafts."
    ]
   },
   {
    "key": "love",
    "name": "I Believe in Love",
    "own": "Buccaneer51",
-   "rec": "7-6",
-   "pf": "1481.16",
-   "ap": "59-83-1",
+   "rec": "7-7",
+   "pf": "1622.00",
+   "ap": "67-86-1",
    "since": "2025",
    "titles": 0,
    "past": [
     "Name Under Construction (2025, 5-9, as bucaneer50)"
    ],
-   "w7": "vs. 50 Shades of Rae · lost 140.84 to 146.54 · Week 14 · Final",
+   "w7": "vs. Prepetente is the GOAT! · -14.8 · 68% to win · Week 15, consolation bracket",
    "inj": [
-    "Jeremiyah Love (ankle, ir, benched)",
+    "Chris Rodriguez Jr. (coach's decision, out, benched)",
     "Ollie Gordon II (ankle, out, benched)",
-    "Skyler Bell (coach's decision, out, on taxi)",
     "Ty Simpson (coach's decision, out, on taxi)",
+    "Jeremiyah Love (ankle, ir, benched)",
+    "Drew Allar (coach's decision, out, on taxi)",
+    "Skyler Bell (coach's decision, out, on taxi)",
+    "Mac Jones (ankle, questionable, benched)",
     "Wan'Dale Robinson (ankle, IR)"
    ],
    "body": [
-    "Buccaneer51 is 7-6 after Week 13, 6th in the standings, with 1481.16 points (8th in the league) and a 59-83-1 all-play record. Out unless Monday's play-in ends in an exact tie; 0.0% in 20,000 simulations.",
-    "Week 13: 90.12 to 77.84 over Mean Machine. RJ Harvey 17.60, Ladd McConkey 17.20, Jared Goff 16.32. Bo Nix scored 22.42 on the bench. Buccaneer51 traded a 2029 4th for Keenan Allen on Sunday.",
-    "Week 14: 140.84 in a 5.70-point loss to 50 Shades of Rae, the fourth-best score of the year in the wrong week. Chris Olave 27.60, Jared Goff 26.84, DJ Moore 20.00. 7-7, out unless the Mean Machine-Hurts So Good game ends in an exact tie."
+    "Buccaneer51 finished the regular season 7-7, 7th in the standings, with 1622.00 points (8th in the league) and a 67-86-1 all-play record. Missed the playoffs; $25 from the Week 14 payout.",
+    "Week 14: lost 146.54 to 140.84 to 50 Shades of Rae, the fourth-best score of the week. Chris Olave 27.60, Jared Goff 26.84, DJ Moore 20.00, Ladd McConkey 18.00. Finished 7-7 and lost the 6 seed to Hurts So Good on points, 1778.18 to 1622.00.",
+    "Week 15: Prepetente is the GOAT! in the consolation bracket. Owns all of its 2027-2029 firsts."
    ]
   },
   {
    "key": "hernandez",
    "name": "Hanging with Hernandez",
    "own": "G8rDuc",
-   "rec": "4-9",
-   "pf": "1347.22",
-   "ap": "48-95",
+   "rec": "4-10",
+   "pf": "1458.20",
+   "ap": "51-103",
    "since": "2019",
    "titles": 0,
    "past": [
@@ -710,27 +738,27 @@
     "Someone's gotta do it (2023, 1-13)",
     "Why do I torture myself (2020, 1-12)"
    ],
-   "w7": "vs. Lemon Squeezy · trails 101.58 to 175.26 · 1% to win · Week 14 · Monday: Jaylen Warren",
+   "w7": "vs. Mean Machine · +23.0 · 23% to win · Week 15, consolation bracket",
    "inj": [
-    "Garrett Nussmeier (coach's decision, out, on taxi)",
+    "Malik Washington (knee - acl, IR)",
     "Kyle Williams (coach's decision, out, benched)",
+    "Garrett Nussmeier (coach's decision, out, on taxi)",
     "Kenny Gainwell (shoulder, IR)",
-    "Malik Davis (hip, IR)",
-    "Malik Washington (knee - acl, IR)"
+    "Malik Davis (hip, IR)"
    ],
    "body": [
-    "G8rDuc is 4-9 after Week 13, 9th in the standings, with 1347.22 points (10th in the league) and a 48-95 all-play record. Eliminated.",
-    "Week 13: 96.68 in a 33.24-point loss to Ceedees ships coming! 🏆. Josh Downs 16.60, DeVonta Smith 16.00. Sam Darnold scored 6.28 while Bryce Young scored 21.20 on the bench, and Harrison Wallace III scored 21.40 on the bench.",
-    "Week 14: down 101.58 to 175.26 to Lemon Squeezy with Jaylen Warren left. Bryce Young 29.18, Travis Kelce 23.00, Kyle Monangai 16.20. Sam Darnold scored 30.36 on the bench."
+    "G8rDuc finished the regular season 4-10, 9th in the standings, with 1458.20 points (10th in the league) and a 51-103 all-play record. Missed the playoffs; $25 from the Week 14 payout.",
+    "Week 14: lost 175.26 to 110.98 to Lemon Squeezy, the biggest margin of the week. Bryce Young 29.18, Travis Kelce 23.00, Kyle Monangai 16.20. Sam Darnold scored 30.36 on the bench.",
+    "Week 15: Mean Machine in the consolation bracket. No 2027 first, second or third-round pick."
    ]
   },
   {
    "key": "prepetente",
    "name": "Prepetente is the GOAT!",
    "own": "Marco_Polo",
-   "rec": "4-9",
-   "pf": "1299.34",
-   "ap": "37-106",
+   "rec": "4-10",
+   "pf": "1415.42",
+   "ap": "41-113",
    "since": "2019",
    "titles": 0,
    "past": [
@@ -742,28 +770,31 @@
     "Marky Mark's Funky Bunch (2020, as Besch42)",
     "Saved By Le Bell (2019, runner-up, as Besch42)"
    ],
-   "w7": "vs. Trevor Have I Ever · trails 105.38 to 112.70 · 1% to win · Week 14 · Monday: J.K. Dobbins",
+   "w7": "vs. I Believe in Love · +14.8 · 32% to win · Week 15, consolation bracket",
    "inj": [
-    "Dontayvion Wicks (ankle, ir, benched)",
-    "Jeremy McNichols (foot, ir, benched)",
-    "Kayshon Boutte (hip, out, benched)",
-    "Marlin Klein (concussion, questionable, on taxi)",
+    "Jayden Higgins (knee - acl, IR)",
     "Terry McLaurin (knee, ir, benched)",
-    "Brian Robinson Jr. (hamstring, IR)"
+    "Jaxson Dart (knee - meniscus, IR)",
+    "Marlin Klein (concussion, questionable, on taxi)",
+    "Jeremy McNichols (foot, ir, benched)",
+    "Dontayvion Wicks (ankle, ir, benched)",
+    "Brian Robinson Jr. (hamstring, IR)",
+    "Jayden Reed (neck, IR)",
+    "Kayshon Boutte (hip, out, benched)"
    ],
    "body": [
-    "Marco_Polo is 4-9 after Week 13, 10th in the standings, with 1299.34 points (11th in the league) and a 37-106 all-play record. Eliminated.",
-    "Week 13: 113.00 in a 16.50-point loss to Picken Weiners, which led until Monday night. Carnell Tate 32.70, Khalil Shakir 21.00. Brock Purdy scored 30.32 on the bench; Jayden Daniels scored 0.40.",
-    "Week 14: down 105.38 to 112.70 to Trevor Have I Ever with J.K. Dobbins left; Trevor Have I Ever has four starters to go. Carnell Tate 24.20, Khalil Shakir 21.30, Brock Purdy 20.48. The Indianapolis Colts D/ST scored 19.00 on the bench."
+    "Marco_Polo finished the regular season 4-10, 10th in the standings, with 1415.42 points (11th in the league) and a 41-113 all-play record. Missed the playoffs; $25 from the Week 14 payout.",
+    "Week 14: lost 138.20 to 116.08 to Trevor Have I Ever. Carnell Tate 24.20, Khalil Shakir 21.30, Brock Purdy 20.48, J.K. Dobbins 10.70 in his Jaguars debut. The Indianapolis Colts D/ST scored 19.00 on the bench while the Chicago Bears D/ST started for 3.00.",
+    "Week 15: I Believe in Love in the consolation bracket. Owns its 2027, 2028 and 2029 firsts."
    ]
   },
   {
    "key": "mean",
    "name": "Mean Machine",
    "own": "BertDirty",
-   "rec": "6-7",
-   "pf": "1677.84",
-   "ap": "70-73",
+   "rec": "6-8",
+   "pf": "1779.62",
+   "ap": "72-82",
    "since": "2019",
    "titles": 0,
    "past": [
@@ -773,132 +804,137 @@
     "RB's We have THE MEATS! (2022)",
     "Dirty Fuckin' Dangles! (2019)"
    ],
-   "w7": "vs. Hurts So Good · leads 101.78 to 85.54 · 71% to win · Week 14 · Monday: Brenton Strange vs. DK Metcalf and Jakobi Meyers",
+   "w7": "vs. Hanging with Hernandez · -23.0 · 77% to win · Week 15, consolation bracket",
    "inj": [
-    "LaJohntay Wester (undisclosed, out, on taxi)",
+    "Xavier Legette (knee, IR)",
+    "Ricky Pearsall (knee - pcl, IR)",
     "Quinshon Judkins (concussion, out, benched)",
     "Jaylin Noel (toe, IR)",
-    "Ricky Pearsall (knee - pcl, IR)",
-    "Xavier Legette (knee, IR)"
+    "LaJohntay Wester (undisclosed, out, on taxi)",
+    "Mike Evans (achilles, questionable, starting)"
    ],
    "body": [
-    "BertDirty is 6-7 after Week 13, 7th in the standings, with 1677.84 points (5th in the league) and a 70-73 all-play record. Makes the playoffs in 70.7% of 20,000 simulations of Monday night.",
-    "Week 13: 77.84, the lowest score of the week, in a 12.28-point loss to I Believe in Love. Baker Mayfield scored 19.36 on the bench while Joe Burrow started for 10.24. Pat Freiermuth 12.80 on the bench.",
-    "Week 14: leads Hurts So Good 101.78 to 85.54 in the play-in with Brenton Strange left, 70.7% to get in. Zay Flowers 19.80, Josh Jacobs 18.10, Nico Collins 15.30, Luther Burden III 15.10. Baker Mayfield scored 28.24 on the bench while Joe Burrow started for 14.68. Win and it's the 6 seed against Picken Weiners; TotesMagoat owns the Mean Machine 2027 first."
+    "BertDirty finished the regular season 6-8, 8th in the standings, with 1779.62 points (6th in the league) and a 72-82 all-play record. Missed the playoffs; $25 from the Week 14 payout.",
+    "Week 14: lost the play-in 122.44 to 101.78 after leading 101.78 to 85.54 going into Monday. Brenton Strange scored 0.00. Zay Flowers 19.80, Josh Jacobs 18.10, Nico Collins 15.30. Baker Mayfield scored 28.24 on the bench while Joe Burrow started for 14.68, the third straight week Mayfield outscored him from there.",
+    "Week 15: Hanging with Hernandez in the consolation bracket. 2027 first-round pick belongs to TotesMagoat; BertDirty owns RedDevil904's instead."
    ]
   },
   {
    "key": "young",
    "name": "Young Love Hunters",
    "own": "BeatULikeABoss",
-   "rec": "1-12",
-   "pf": "938.28",
-   "ap": "7-136",
+   "rec": "1-13",
+   "pf": "1028.76",
+   "ap": "7-147",
    "since": "2025",
    "titles": 0,
    "past": [
     "Mayfield Loves Mayhem (2025, 3-11)"
    ],
-   "w7": "vs. Picken Weiners · lost 90.48 to 120.02 · Week 14 · Final",
+   "w7": "Consolation bracket bye · Week 15",
    "inj": [
-    "Jack Bech (concussion, questionable, starting)",
-    "Antonio Williams (knee - meniscus, out, benched)",
-    "Chris Brazzell II (knee, ir, on taxi)",
-    "Erick All Jr. (knee - acl, ir, benched)",
+    "Jalen Royals (ankle, ir, benched)",
     "Isaiah Bond (coach's decision, out, benched)",
-    "Jalen Royals (ankle, ir, benched)"
+    "Malik Willis (groin, IR)",
+    "Jack Bech (concussion, questionable, starting)",
+    "Chris Brazzell II (knee, ir, on taxi)",
+    "Trey Benson (knee, IR)",
+    "Erick All Jr. (knee - acl, ir, benched)",
+    "Demond Claiborne (knee, IR)",
+    "Antonio Williams (knee - meniscus, out, benched)",
+    "Jake Tonges (knee, IR)"
    ],
    "body": [
-    "BeatULikeABoss is 1-12 after Week 13, 12th in the standings, with 938.28 points (12th in the league) and a 7-136 all-play record. Eliminated.",
-    "Week 13: 92.06 in a 6.50-point loss to Trevor Have I Ever, a 48.6-point favorite. Jordan Love 25.76, Eli Raridon 15.10. The bench scored 34.58, the least in the league.",
-    "Week 14: 90.48 in a 29.54-point loss to Picken Weiners, and a cover of the 70.8-point line. Jordan Love 29.28, Ted Hurst III 25.50, Jaylen Wright 14.70. Raheim Sanders scored 22.70 and Cade Otton 21.50 on the bench."
+    "BeatULikeABoss finished the regular season 1-13, 12th in the standings, with 1028.76 points (12th in the league) and a 7-147 all-play record. Missed the playoffs; $25 from the Week 14 payout.",
+    "Week 14: lost 120.02 to 90.48 to Picken Weiners, the low score of the week for the 12th time in 14 weeks. Jordan Love 29.28, Ted Hurst III 25.50. Raheim Sanders (22.70) and Cade Otton (21.50) scored on the bench; Corey Kiner (1.10) and Audric Estime (0.80) started.",
+    "Week 15: consolation bracket bye. Owns its own 2027 first and three 2027 seconds, none of them its own."
    ]
   }
  ],
  "rumors": [
   {
    "src": "Breaking",
-   "t": "Buccaneer51 has reportedly started a quarterback fantasy league inside his own fantasy roster. Jared Goff is the commissioner. Will Howard paid a $199 entry fee and has been told he's on the taxi squad of the taxi squad."
+   "t": "BertDirty has reportedly filed a formal petition with Sleeper to convert the 2026 standings to \"points for only, effective immediately.\" The petition is signed by BertDirty, Baker Mayfield's bench seat and a calculator that only displays 1.44."
   },
   {
    "src": "Developing",
-   "t": "MakeItRains has reportedly asked Sleeper to allow \"retroactive defense swaps\" for games in which he owns both defenses. Sleeper reportedly replied with the Chargers-Raiders box score and a single thumbs-down emoji."
+   "t": "MakeItRains is reportedly having Jakobi Meyers' Monday night stat line tattooed across his back. The artist asked about the Las Vegas Raiders D/ST's 1.00. MakeItRains asked him to leave that part off."
   },
   {
-   "src": "Sources",
-   "t": "ChuckJ10 has reportedly put a 'Missing' poster for a tight end on every telephone pole in Arizona. The poster has a picture of Trey McBride. Trey McBride is at home. He's on bye. He's been on bye all week."
+   "src": "Sources say",
+   "t": "Bill_Buttlicker has reportedly scheduled the Week 12 tight end ruling for \"right after the championship,\" which by his math is also \"right before the 2027 rookie draft,\" which is also \"basically on time.\""
   },
   {
-   "src": "Rumor mill",
-   "t": "BertDirty and MakeItRains have reportedly agreed that the loser of Monday night's play-in has to change his team name to \"Points For\" for all of 2027. Buccaneer51 asked to be included and was told he already lost."
+   "src": "Unconfirmed",
+   "t": "TotesMagoat has reportedly already ordered a 2026 championship banner and asked the printer to leave the team name blank \"in case I change it again.\" The printer reportedly charged extra for the five previous banners."
+  },
+  {
+   "src": "Per a league source",
+   "t": "RedDevil904 has reportedly framed the Sleeper screenshot showing Trevor Have I Ever in the playoff bracket and hung it above his fireplace, next to a smaller frame holding the 2027 first-round pick he no longer owns."
   },
   {
    "src": "Breaking",
-   "t": "G8rDuc has reportedly framed the $300 Xavier Restrepo waiver receipt and hung it where his 2027 first-round pick used to be. TotesMagoat has reportedly asked for a copy for his own collection."
+   "t": "RobMeyers has reportedly asked Sleeper whether nine straight losses qualifies Chubb So Big I Waddle for \"historic landmark status.\" Sleeper reportedly replied that Young Love Hunters already holds that designation."
   },
   {
    "src": "Developing",
-   "t": "BeatULikeABoss's $0 bid on Will Howard has reportedly been entered into the Hall of Fame as \"the most efficient loss in league history.\" BeatULikeABoss says he's \"saving the money for the No. 1 pick,\" which is not how rookie drafts work."
+   "t": "Buccaneer51 is reportedly holding open tryouts for a sixth quarterback. Applicants must bring their own helmet, a $199 FAAB bid and a signed waiver acknowledging they will never actually start."
   },
   {
-   "src": "Developing",
-   "t": "RedDevil904 has reportedly benched the Arizona Cardinals D/ST and sent it a handwritten apology. The Arizona Cardinals D/ST has reportedly not read it, because it is still on bye in his heart."
-  },
-  {
-   "src": "Rumor mill",
-   "t": "The Week 12 tight end payout ruling has reportedly been assigned a case number, a court date and a sketch artist. Bill_Buttlicker says he'll \"get to it after the playoffs, or the heat death of the universe, whichever is more convenient.\""
+   "src": "Sources say",
+   "t": "G8rDuc has reportedly started work on a documentary about Hanging with Hernandez's 2026 season, titled \"24-86.\" Netflix passed. So did YouTube. G8rDuc says it'll do numbers on the league chat."
   }
  ],
  "hotseat": {
   "trying": [
    [
-    "Hurts So Good",
-    "Owned both defenses in the Chargers-Raiders game and started the one that scored 1.00. The other scored 15.00 on the bench. MakeItRains is down 16.24 in a play-in game and needs two receivers on Monday night to cover a mistake he made on Sunday morning."
-   ],
-   [
     "Mean Machine",
-    "Baker Mayfield on the bench three weeks running: 14.92, 19.36, 28.24. Joe Burrow in the lineup: 20.14, 10.24, 14.68. BertDirty leads anyway, which is the most annoying way to be wrong."
+    "Outscored Hurts So Good by 1.44 on the season and lost the 6 seed to it by losing the play-in by 20.66. Baker Mayfield outscored Joe Burrow from the bench three straight weeks, by 17.46 combined. BertDirty did this to himself."
    ],
    [
     "Picken Weiners",
-    "Won, didn't cover a 70.8-point line, and left 46.06 of quarterback on the bench. The Week 12 tight end ruling has been sitting on the commissioner's desk for thirteen days. Bill_Buttlicker is the 3 seed and still owes the league a decision."
+    "10-4 on the fewest points allowed in the league and 3.2% to win the title. Patrick Mahomes plays Monday night on a sore hamstring and both backups lock on Sunday. And the Week 12 tight end ruling is fourteen days old. Bill_Buttlicker, do your job. Both of them."
+   ],
+   [
+    "Chubb So Big I Waddle",
+    "Nine straight losses. Last win in Week 5. Quentin Johnston scored 25.60 on the bench in the ninth. RobMeyers owns all his picks and none of his dignity."
    ]
   ],
   "gfy": [
    [
-    "Lemon Squeezy",
-    "175.26, the high of the week, with 61.08 points of quarterback on the bench. Jaxon Smith-Njigba 43.10. 12-2, the 1 seed and $0 of FAAB spent. TotesMagoat wins with his backups sitting down. Go to hell."
+    "Hurts So Good",
+    "Down 16.24 on Monday morning with two receivers left. Got 36.90. Took the 6 seed with fewer points than the team it beat. MakeItRains started a defense that scored 1.00 and still made it. Go to hell."
    ],
    [
-    "50 Shades of Rae",
-    "Eight straight wins, and the eighth one eliminated I Believe in Love. Josh Allen 35.14. superdog91 hasn't lost since Week 6 and gets a week off for it."
+    "Lemon Squeezy",
+    "12-2, 2358.08 points, the 1 seed, and 50.4% to win a fifth title. Left 61.08 points of quarterback on the bench in Week 14 and won by 64.28. TotesMagoat is the final boss and he knows it."
    ],
    [
     "Ceedees ships coming! 🏆",
-    "Picked up Spencer Rattler on Wednesday, got 30.88 on Sunday, and won by 71 with Trey McBride on bye in the lineup. ChuckJ10 manages like a man who forgot to set his lineup and it worked anyway."
+    "162.78 with Dak Prescott and CeeDee Lamb on bye. Picked up Spencer Rattler on a Wednesday and got 30.88. Four straight wins, and the 4 seed has better title odds than the 3 seed. ChuckJ10 isn't trying, and it's working."
    ]
   ]
  },
  "sources": [
   [
-   "Lions' Jahmyr Gibbs: Inactive in Week 14 (CBS Sports, Dec 13, 2026)",
-   "https://www.cbssports.com/fantasy/football/news/lions-jahmyr-gibbs-inactive-in-week-14/"
+   "Monday Night Football: Jaguars beat up Steelers 27-9 (NBC Sports / ProFootballTalk, Dec 15, 2026)",
+   "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-beat-up-steelers-27-9"
   ],
   [
-   "Steelers Week 14 injury report vs. Jaguars (Steelers.com, Dec 12, 2026)",
-   "https://www.steelers.com/news/week-14-injury-report-jaguars"
+   "Patrick Mahomes dealing with hamstring issue (The Fantasy Footballers, Dec 13, 2026)",
+   "https://www.thefantasyfootballers.com/news/653046/patrick-mahomes-dealing-with-hamstring-issue/"
   ],
   [
-   "Chiefs QB Patrick Mahomes provides update on apparent hamstring injury (AtoZ Sports, Dec 13, 2026)",
-   "https://atozsports.com/nfl/kansas-city-chiefs-news/chiefs-patrick-mahomes-latest-update-apparent-hamstring-injury-week-14-loss-bengals/"
-  ],
-  [
-   "Lions reveal final injury designation for Jahmyr Gibbs in Week 14 (Heavy, Dec 11, 2026)",
-   "https://heavy.com/sports/nfl/detroit-lions/jahmyr-gibbs-injury-designation/"
+   "When will Jahmyr Gibbs return? Lions RB day-to-day with ankle sprain (Covers, Dec 10, 2026)",
+   "https://www.covers.com/nfl/when-will-jahmyr-gibbs-return-2026"
   ],
   [
    "Sleeper league matchups, Week 14 (Sleeper API)",
    "https://api.sleeper.app/v1/league/1313296545755435008/matchups/14"
+  ],
+  [
+   "Sleeper winners and losers brackets (Sleeper API)",
+   "https://api.sleeper.app/v1/league/1313296545755435008/winners_bracket"
   ],
   [
    "Sleeper league transactions, Week 14 (Sleeper API)",
@@ -917,7 +953,7 @@
    "https://api.sleeper.com/schedule/nfl/regular/2026"
   ],
   [
-   "Sleeper player injury designations and depth charts (Sleeper API)",
+   "Sleeper player injury designations (Sleeper API)",
    "https://api.sleeper.app/v1/players/nfl"
   ]
  ],
@@ -953,89 +989,89 @@
  ],
  "columns": [
   {
-   "id": "dd-mouth38",
+   "id": "dd-mouth39",
    "by": "mouth",
    "kicker": "Opinion",
-   "title": "FORTY-SIX POINTS OF QUARTERBACK ON THE BENCH AND THE COMMISSIONER IS THE 3 SEED!",
-   "dek": "Jacoby Brissett 23.52. Cam Ward 22.54. Patrick Mahomes 13.92 in the lineup. Hugh G. Rection has opinions and a megaphone.",
+   "title": "TWELVE AND TWO! 2358 POINTS! TotesMagoat IS GOING FOR THREE STRAIGHT AND NOBODY IN THIS LEAGUE CAN STOP HIM!",
+   "dek": "Lemon Squeezy finishes 12‑2 with 171.90 more points than anyone else. The duopoly is 78.8% to make it eight for eight.",
    "body": [
-    "JACOBY BRISSETT! 23.52! CAM WARD! 22.54! BOTH ON THE BENCH! Patrick Mahomes STARTED and scored 13.92! Bill_Buttlicker is in the playoffs with a bench that ALMOST BEAT Young Love Hunters BY ITSELF! Picken Weiners' bench scored 87.76! Young Love Hunters SCORED 90.48! IT WAS ALMOST A FAIR FIGHT!",
-    "And I'm not saying the guy had to bench Mahomes! OK, I'm SAYING it! Cam Ward has outscored him THREE WEEKS IN A ROW! 25.42 to 7.16! 28.10 to 13.20! 22.54 to 13.92! Mahomes says he'll be ready next week and GOOD, GREAT, but at some point THE NUMBERS ARE THE NUMBERS!",
-    "Seventy-point favorite! Won by 29.54! DIDN'T COVER! BeatULikeABoss covered! Young Love Hunters COVERED! Put that on the banner!",
-    "And the Week 12 tight end payout! Tyler Warren and Trey McBride, SIX CATCHES EACH! THIRTEEN DAYS! Bill_Buttlicker can set a lineup with two quarterbacks on the bench but he CAN'T MAKE ONE RULING! MAKE THE CALL! SPLIT IT, BREAK IT ON YARDS, FLIP A COIN, I DON'T CARE! THE PLAYOFFS START SUNDAY!"
+    "TWO THOUSAND THREE HUNDRED FIFTY-EIGHT POINTS! Lemon Squeezy SCORED 171.90 MORE THAN THE SECOND-BEST TEAM! JAXON SMITH-NJIGBA HAS 343.3 POINTS THIS SEASON! CHRISTIAN McCAFFREY HAS 287.7! AND THE GUY SITS JUSTIN HERBERT!",
+    "FOUR TITLES! 2021! 2022! 2024! 2025! IF HE WINS THIS ONE IT'S FIVE AND IT'S THREE STRAIGHT! superdog91 HAS THREE! NOBODY ELSE HAS ONE! SEVEN SEASONS! TWO WINNERS! THE MODEL SAYS 78.8% IT'S ONE OF THEM AGAIN!",
+    "Ceedees ships coming! 🏆! YOU'RE 15.9%! Picken Weiners! 3.2%! Hurts So Good! 1.3%! Trevor Have I Ever! ZERO POINT EIGHT! RedDevil904 WAITED EIGHT YEARS TO MAKE THE PLAYOFFS AND THE COMPUTER GAVE HIM LESS THAN ONE PERCENT! I'M FURIOUS ON HIS BEHALF!",
+    "SOMEBODY BEAT THIS MAN! 50 Shades of Rae DID IT IN WEEK 4, 188.52 TO 157.68! Ceedees ships coming! 🏆 DID IT IN WEEK 12! IT CAN BE DONE! IT JUST USUALLY ISN'T!"
    ]
   },
   {
-   "id": "dd-tre36",
+   "id": "dd-tre37",
    "by": "tre",
    "kicker": "Opinion",
-   "title": "Six teams started their offseason Sunday. Only some of them own the picks to fix it.",
-   "dek": "I Believe in Love is out, one of Mean Machine and Hurts So Good joins it tonight, and the 2027 first-round picks are not where you'd want them.",
+   "title": "The commissioner's two jobs this week: set a quarterback by Sunday and rule on Week 12. He's 0 for 1 so far.",
+   "dek": "Bill_Buttlicker gets Hurts So Good in round one with Patrick Mahomes playing Monday night. The Week 12 tight end ruling is fourteen days old.",
    "body": [
-    "The season ended Sunday for I Believe in Love, Prepetente is the GOAT!, Hanging with Hernandez, Chubb So Big I Waddle and Young Love Hunters. One more joins them tonight. In a dynasty league, that's when you find out who planned and who just played. So let's check the 2027 picks, rounds one through three.",
-    "Chubb So Big I Waddle owns its own first, second and third. Young Love Hunters owns its own first and three extra seconds. Prepetente is the GOAT! has its first. I Believe in Love has its first and BertDirty's second. Those four can rebuild with their own picks. Fine.",
-    "Hanging with Hernandez has nothing in 2027. No first, no second, no third. TotesMagoat owns G8rDuc's first. That team is 4-9 with Jaylen Warren left to play, and the reward for its bad season goes to the 12-2 team that scored 175.26 on Sunday. That's not a rebuild. That's a tribute payment.",
-    "And the play-in. If Hurts So Good comes back tonight, Mean Machine misses, and its 2027 first, which TotesMagoat also owns, gets better. If Mean Machine holds on, BertDirty plays Picken Weiners and TotesMagoat gets a worse pick. MakeItRains owns his own first, so a loss at least pays him back in April. Root for whoever you want. TotesMagoat has three firsts in 2027 and he's going to be fine either way."
+    "Bill_Buttlicker is the 3 seed. Picken Weiners went 10-4 and allowed 1546.50 points, the fewest in the league. That's a nice way of saying the commissioner got a soft schedule. He's fourth in points. Ceedees ships coming! 🏆, the 4 seed, has better title odds than he does.",
+    "Now the quarterback. Patrick Mahomes tweaked his left hamstring in Week 14 and vowed he'll be ready for New England on Monday night. Kansas City plays last. Cam Ward plays Tennessee-Indianapolis on Sunday. Jacoby Brissett plays Baltimore-Pittsburgh on Sunday. If Mahomes is a late scratch Monday, both backups are already locked and Picken Weiners plays a playoff game with an empty quarterback slot. Ward has outscored Mahomes three weeks running. Make the call on Friday's report, not Monday's.",
+    "And then there's the other job. Week 12's tight end payout is tied, Tyler Warren and Trey McBride, six catches each. MakeItRains and ChuckJ10 have been waiting fourteen days for the commissioner to split it or break it. The regular season is over. Every other payout is settled. One man has the power to fix this and he's been busy benching quarterbacks.",
+    "Here's the kicker. One of those two managers, MakeItRains, is his round-one opponent. Rule before Sunday, Commissioner. Otherwise it looks like you're waiting to see who beat you."
    ]
   },
   {
-   "id": "dd-dale37",
+   "id": "dd-dale38",
    "by": "dale",
    "kicker": "Advice",
-   "title": "Holden McGroin's Saturday Sermon: Five Things to Do Before Sunday, Ranked by How Wrong They Are",
-   "dek": "Holden has reviewed Friday's injury report, the waiver wire and his own heart. Do not take his advice. Read the parentheses.",
+   "title": "Holden McGroin's Offseason Starts Now: Five Moves for the Six Teams That Got $25 and a Pat on the Head",
+   "dek": "Holden has a plan for every eliminated team. Holden finished 14th in a 12-team league. Read the parentheses.",
    "body": [
-    "1. MakeItRains, Jahmyr Gibbs is questionable. Bench him now so you're not disappointed later. (Gibbs averages 29.66, the most of any back in this league. Wait for the inactives 90 minutes before kickoff. If he's active, he plays. Have a backup ready either way.)",
-    "2. Buccaneer51, you have five quarterbacks. Start two. One at QB, one at FLEX. (Sleeper won't let a QB go in this league's FLEX. Jared Goff starts. The other four are a very expensive group chat.)",
-    "3. ChuckJ10, Trey McBride is on bye. Holden has a feeling Arizona plays anyway. Holden's feelings are 0-4 this week. (Arizona does not play in Week 14. Pick up a tight end. You're a 23.5-point favorite, so you'll probably survive, but probably isn't a lineup strategy.)",
-    "4. BertDirty, you benched Quinshon Judkins after he was ruled out. Put him back in for good luck. (Judkins is out. Woody Marks is a fine replacement. Mike Evans and Josh Jacobs are questionable; check their status before kickoff and have Kyren Williams ready.)",
-    "5. Bill_Buttlicker, you're a 70.8-point favorite. Start Cam Ward at kicker as a reward. (There's no kicker slot in this league. Holden checked. Holden checked twice. Holden should have checked before writing this.)"
+    "1. G8rDuc, trade for a 2027 first. Any 2027 first. (He doesn't own his. He doesn't own his 2027 second or third either. Hanging with Hernandez's best rookie-draft asset is a 2028 first. Holden says trade the 2028 first for a 2027 first. That's actually not terrible. Holden is suspicious of himself.)",
+    "2. BeatULikeABoss, cut everyone and start over. (Young Love Hunters owns its 2027 first and three 2027 seconds. That's how you start over. The roster had a 22-year-old, Ted Hurst III, score 25.50 in Week 14. Keep him.)",
+    "3. BertDirty, demand your 2027 first back from TotesMagoat. (He traded it in March for Quinshon Judkins. TotesMagoat says no. TotesMagoat always says no. BertDirty does own RedDevil904's 2027 first, so he's not empty-handed.)",
+    "4. Buccaneer51, draft a quarterback in round one. (I Believe in Love rosters Jared Goff, Matthew Stafford, Bo Nix, Will Howard, Ty Simpson, Drew Allar and Mac Jones. That's seven. Holden counts that as \"thin.\")",
+    "5. RobMeyers, blow it all up. (Chubb So Big I Waddle has a 28.8 core age, the oldest in the league with I Believe in Love, and owns every one of its own firsts, seconds and thirds through 2029. Holden got this one right by accident.)"
    ]
   },
   {
-   "id": "dd-gary37",
+   "id": "dd-gary38",
    "by": "gary",
    "kicker": "Analytics",
-   "title": "Ivana's Handcuff Custody Index: Hurts So Good owns 0% of Jahmyr Gibbs' backups",
-   "dek": "Detroit has two backup running backs on Sleeper rosters. MakeItRains owns neither. Ivana built a metric and it's mostly a custody dispute.",
+   "title": "Ivana's Hindsight Ledger, Week 14 Edition: Bill_Buttlicker's trade net hits +2575.3 and superdog91 drops to -3060.6",
+   "dek": "Ivana added every Week 14 point to all 179 graded trades since 2019. The commissioner gained 116.8. superdog91 lost 74.0 more. Neither of them traded anything.",
    "body": [
-    "I define the Handcuff Custody Index as the share of a star's backups that sit on the star's own roster. Jahmyr Gibbs: Isiah Pacheco is with BertDirty, Sione Vaki is with ChuckJ10. Hurts So Good's index is 0%. Mean Machine's index for Gibbs is 50%, which is impressive for a team that doesn't roster Gibbs.",
-    "The model hates this, then loves it. With Gibbs at 30% to play, Hurts So Good projects 109.7 and Mean Machine 122.9, a 13.2-point line, 66% to win. Yesterday, at 50%, it was 10.4. Each 10 points of Gibbs' availability is worth about 1.4 points of spread. I call that the Gibbs Coefficient, and I've been asked to stop saying it on air.",
-    "Isiah Pacheco has 0.00 fantasy points this season on the Mean Machine bench, all 13 weeks. That's a Bench Purity Score of 100%. I can't tell you if it's good. I can tell you it's the cleanest number in this league.",
-    "Play-in odds over 20,000 simulations: Mean Machine 47.0%, Hurts So Good 28.4%, I Believe in Love 24.7%. Mike Evans plays in 50% of runs, Josh Jacobs 80%, Gibbs 30%. The Trey McBride Bye Index is now five consecutive mornings, which I am told is not an analytic. It is a cry for help."
+    "Method: every graded trade in Sleeper history, 2019 through 2025, valued by the PPR points each player has scored since the trade, picks counted as the player drafted. I added Week 14. No grades or winners changed.",
+    "Bill_Buttlicker's net went from +2458.5 to +2575.3. One big Week 14 contributor: Chuba Hubbard, the pick that came with Patrick Mahomes in the trade with G8rDuc, scored 39.50 for RedDevil904. That trade now reads 3,138.8 to 532.0. I call this Passive Robbery Income: the commissioner profits from a player on somebody else's team.",
+    "superdog91 went from -2986.6 to -3060.6. The picks he sent TotesMagoat in January 2020 became Justin Jefferson and Justin Herbert, who scored 48.88 more this week, 33.58 of it on TotesMagoat's bench. That trade is now 4,324.2 to 1,448.6. He still has three titles. My Regret-Adjusted Ring Count gives him 0.34 of each.",
+    "MakeItRains is at -1426.1, down 65.6. RedDevil904 is at -318.9, down 26.5. Scubastanky left the league in 2023 and gained 50.4. That's a Ghost Dividend, and it means a manager who isn't here won more trades this week than ten who are."
    ]
   }
  ],
  "exits": [
   {
+   "p": "Baker Mayfield",
+   "team": "Mean Machine",
+   "t": "Scored 14.92, 19.36 and 28.24 on BertDirty's bench the last three weeks while Joe Burrow started for 20.14, 10.24 and 14.68. Mean Machine lost the play-in by 20.66 and missed the playoffs. He'd like to be traded to a team that reads box scores."
+  },
+  {
    "p": "Cam Ward",
    "team": "Picken Weiners",
-   "t": "22.54 on Bill_Buttlicker's bench in Week 14 while Patrick Mahomes started for 13.92, after 25.42 and 28.10 the two weeks before. Jacoby Brissett outscored Mahomes from the bench too. Picken Weiners is the 3 seed, and Ward would like to see the field before the second round."
+   "t": "22.54 on the Picken Weiners bench in Week 14 behind Patrick Mahomes' 13.92, after 25.42 and 28.10 the two weeks before. Now he's the backup in a playoff game where he'll be locked on Sunday before the starter takes the field Monday night."
   },
   {
    "p": "Justin Herbert",
    "team": "Lemon Squeezy",
-   "t": "33.58 on TotesMagoat's bench in Week 14 while C.J. Stroud started for 13.26. Lemon Squeezy scored 175.26 anyway, the high of the week. He's starting to suspect he's insurance for a team that never files a claim."
+   "t": "33.58 on TotesMagoat's bench in Week 14 while C.J. Stroud started for 13.26. Lemon Squeezy won by 64.28 anyway. He's the best insurance policy in the league and the claims department is closed."
   },
   {
-   "p": "Bo Nix",
-   "team": "I Believe in Love",
-   "t": "17.16 and 22.42 on Buccaneer51's bench the last two weeks. I Believe in Love has five quarterbacks, lost by 5.70 on Sunday and is out of the playoffs. He'd like to know what the other four were for."
+   "p": "Raheim Sanders",
+   "team": "Young Love Hunters",
+   "t": "22.70 on the Young Love Hunters bench in Week 14 while Corey Kiner started for 1.10 and Audric Estime for 0.80. BeatULikeABoss had the low score of the week for the 12th time in 14 weeks with him sitting down."
   },
   {
-   "p": "Baker Mayfield",
-   "team": "Mean Machine",
-   "t": "28.24 on BertDirty's bench in the play-in game while Joe Burrow started for 14.68. That's 14.92, 19.36 and 28.24 on the bench the last three weeks. Mean Machine leads by 16.24 anyway, and he'd like some credit."
+   "p": "Quentin Johnston",
+   "team": "Chubb So Big I Waddle",
+   "t": "25.60 on RobMeyers' bench in Week 14, more than any Chubb So Big I Waddle starter. Tee Higgins started for 7.60 and Jaylen Waddle for 9.70. Nine straight losses, and he watched the ninth from the bench."
   },
   {
-   "p": "Pat Bryant",
-   "team": "50 Shades of Rae",
-   "t": "Scored 31.50 on superdog91's bench in Week 13 while Malachi Fields started for 4.40. 50 Shades of Rae won by 30.98 anyway. He's started to suspect he's decorative."
-  },
-  {
-   "p": "Kirk Cousins",
-   "team": "Trevor Have I Ever",
-   "t": "Scored 22.68 on RedDevil904's bench in Week 13 while Trevor Lawrence started for 10.56, and Trevor Have I Ever won by 6.50 against a 1-12 team. He'd prefer a team that doesn't make it that close."
+   "p": "Sam Darnold",
+   "team": "Hanging with Hernandez",
+   "t": "30.36 on G8rDuc's bench in Week 14, the third-highest quarterback score in the league that week. Hanging with Hernandez lost by 64.28 and finished 4-10. He's asking for a team where 30 points gets him off the bench."
   }
  ],
  "history": {
@@ -1101,7 +1137,7 @@
    ],
    [
     "The Bottom",
-    "G8rDuc went 1-12 in 2020 and 1-13 in 2023. He's 24-85 all time and has never made the playoffs."
+    "G8rDuc went 1-12 in 2020 and 1-13 in 2023. He's 24-86 all time and has never made the playoffs."
    ],
    [
     "Same Guy, Same Result",
@@ -1119,80 +1155,80 @@
   "alltime": [
    [
     "TotesMagoat",
-    "83-26",
+    "84-26",
     "4",
-    "6"
+    "7"
    ],
    [
     "superdog91",
-    "82-27",
+    "83-27",
     "3",
-    "7"
+    "8"
    ],
    [
     "Bill_Buttlicker",
-    "67-42",
+    "68-42",
     "0",
-    "5"
+    "6"
    ],
    [
     "ChuckJ10",
-    "66-43",
+    "67-43",
     "0",
-    "7"
+    "8"
    ],
    [
     "MakeItRains",
-    "59-50",
+    "60-50",
     "0",
-    "5"
+    "6"
    ],
    [
     "BertDirty",
-    "52-57",
+    "52-58",
     "0",
     "2"
    ],
    [
     "Marco_Polo",
-    "51-58",
+    "51-59",
     "0",
     "4"
    ],
    [
     "RedDevil904",
-    "46-63",
+    "47-63",
     "0",
-    "0"
+    "1"
    ],
    [
     "RobMeyers",
-    "38-71",
+    "38-72",
     "0",
     "2"
    ],
    [
     "G8rDuc",
-    "24-85",
+    "24-86",
     "0",
     "0"
    ],
    [
     "Buccaneer51",
-    "12-15",
+    "12-16",
     "0",
     "0"
    ],
    [
     "BeatULikeABoss",
-    "4-23",
+    "4-24",
     "0",
     "0"
    ]
   ]
  },
  "hof": {
-  "note": "Regular season, 2019 through Week 13 of 2026. Playoff trips count 2019-2025.",
+  "note": "Regular season, 2019 through Week 14 of 2026. Playoff trips count 2019-2026.",
   "asterisk": "Sleeper history only goes back to 2019. If the league is older than that, take it up with whoever ran it before Sleeper.",
   "cats": [
    {
@@ -1222,28 +1258,28 @@
     "rows": [
      [
       "TotesMagoat",
-      "83 wins",
-      "83-26"
+      "84 wins",
+      "84-26"
      ],
      [
       "superdog91",
-      "82 wins",
-      "82-27"
+      "83 wins",
+      "83-27"
      ],
      [
       "Bill_Buttlicker",
-      "67 wins",
-      "67-42 (2019 as ThrockMorton515)"
+      "68 wins",
+      "68-42 (2019 as ThrockMorton515)"
      ],
      [
       "ChuckJ10",
-      "66 wins",
-      "66-43"
+      "67 wins",
+      "67-43"
      ],
      [
       "MakeItRains",
-      "59 wins",
-      "59-50"
+      "60 wins",
+      "60-50"
      ]
     ]
    },
@@ -1253,28 +1289,28 @@
     "rows": [
      [
       "G8rDuc",
-      "85 losses",
-      "24-85"
+      "86 losses",
+      "24-86"
      ],
      [
       "RobMeyers",
-      "71 losses",
-      "38-71"
+      "72 losses",
+      "38-72"
      ],
      [
       "RedDevil904",
       "63 losses",
-      "46-63"
+      "47-63"
      ],
      [
       "Marco_Polo",
-      "58 losses",
-      "51-58 (incl. 2019-22 as Besch42)"
+      "59 losses",
+      "51-59 (incl. 2019-22 as Besch42)"
      ],
      [
       "BertDirty",
-      "57 losses",
-      "52-57"
+      "58 losses",
+      "52-58"
      ]
     ]
    },
@@ -1342,32 +1378,32 @@
    },
    {
     "t": "Most Playoff Trips",
-    "s": "2019-2025",
+    "s": "2019-2026",
     "rows": [
      [
       "superdog91",
-      "7",
+      "8",
       "Every year"
      ],
      [
       "ChuckJ10",
-      "7",
+      "8",
       "Every year, zero finals"
      ],
      [
       "TotesMagoat",
-      "6",
+      "7",
       "Four titles"
      ],
      [
       "MakeItRains",
-      "5",
+      "6",
       "Zero finals"
      ],
      [
       "Bill_Buttlicker",
-      "5",
-      "2019, then 2022-2025"
+      "6",
+      "2019, then 2022-2026"
      ]
     ]
    },
@@ -1377,11 +1413,6 @@
     "rows": [
      [
       "G8rDuc",
-      "0",
-      "Eight seasons"
-     ],
-     [
-      "RedDevil904",
       "0",
       "Eight seasons"
      ],
@@ -1396,6 +1427,11 @@
       "Two seasons (2025 as bucaneer50)"
      ],
      [
+      "RedDevil904",
+      "1",
+      "Eight seasons; the first one is 2026"
+     ],
+     [
       "RobMeyers",
       "2",
       "Eight seasons"
@@ -1407,17 +1443,17 @@
    {
     "t": "The Emperor",
     "w": "TotesMagoat",
-    "why": "Four titles, two runner-ups, the best regular-season record in league history, and ten 2027 picks. 11-2 and still the final boss."
+    "why": "Four titles, two runner-ups, the best regular-season record in league history, and six firsts in the next three drafts. 12-2, the 1 seed and 50.4% to make it five."
    },
    {
     "t": "The Ringless King",
     "w": "ChuckJ10",
-    "why": "66 wins and seven playoff trips without a single final. Went 13-1 last year and still didn't get there."
+    "why": "67 wins and eight playoff trips without a single final. Went 13-1 last year and still didn't get there. This year he's the 4 seed with better title odds than the 3."
    },
    {
     "t": "The Lifer",
     "w": "G8rDuc",
-    "why": "24-85. Eight seasons. Zero playoff trips. Still shows up every year. Respect."
+    "why": "24-86. Eight seasons. Zero playoff trips. Still shows up every year. Respect."
    },
    {
     "t": "The 0-77",
@@ -1510,7 +1546,7 @@
     "w": 12,
     "c": "Not So Tight End: TE with the most receptions",
     "win": "",
-    "detail": "Tie at 6 catches among starting TEs: Tyler Warren (MakeItRains, 6 for 63) and Trey McBride (ChuckJ10, 6 for 67). Final, and Sleeper's stats still show the tie. The most catches by any TE was Greg Dulcich's 7, on the Hurts So Good bench. The rules don't cover a tie, so the commish has to rule: split it, or break it on yards (McBride) or fantasy points (McBride, 18.70 to 12.30). Still waiting on Bill_Buttlicker, thirteen days and counting.",
+    "detail": "Tie at 6 catches among starting TEs: Tyler Warren (MakeItRains, 6 for 63) and Trey McBride (ChuckJ10, 6 for 67). Final, and Sleeper's stats still show the tie. The most catches by any TE was Greg Dulcich's 7, on the Hurts So Good bench. The rules don't cover a tie, so the commish has to rule: split it, or break it on yards (McBride) or fantasy points (McBride, 18.70 to 12.30). Still waiting on Bill_Buttlicker, fourteen days and counting, and the regular season is over.",
     "st": "ruling"
    },
    {
@@ -1523,9 +1559,9 @@
    {
     "w": 14,
     "c": "Sorry You Suck: losers bracket bye week, $25 each",
-    "win": "",
-    "detail": "Pays every team that misses the playoffs. Already in: Prepetente is the GOAT! (Marco_Polo), Hanging with Hernandez (G8rDuc), Chubb So Big I Waddle (RobMeyers), Young Love Hunters (BeatULikeABoss) and I Believe in Love (Buccaneer51), which lost 146.54 to 140.84 and is out unless Monday's play-in ends in an exact tie. The loser of Mean Machine (BertDirty) and Hurts So Good (MakeItRains) joins them after Monday night; Mean Machine leads 101.78 to 85.54.",
-    "st": "live"
+    "win": "Buccaneer51, BertDirty, G8rDuc, Marco_Polo, RobMeyers, BeatULikeABoss",
+    "detail": "Final. $25 each, $150 total, to the six teams that missed the playoffs: I Believe in Love (Buccaneer51), Mean Machine (BertDirty), Hanging with Hernandez (G8rDuc), Prepetente is the GOAT! (Marco_Polo), Chubb So Big I Waddle (RobMeyers) and Young Love Hunters (BeatULikeABoss). Mean Machine joined Monday night, losing the play-in 122.44 to 101.78.",
+    "st": "paid"
    }
   ]
  },
@@ -1664,98 +1700,98 @@
    [
     "Lemon Squeezy",
     "TotesMagoat",
-    "11-2",
-    "25.4",
+    "12-2",
+    "25.9",
     "Contend",
-    "11-2, six firsts, the most points in the league and a 25.4 core age. Won the FLEX payout with Jaxon Smith-Njigba scoring 5.20. The window is the next five years."
+    "12-2, the 1 seed, six firsts in the next three drafts and a 25.9 core age. Jaxon Smith-Njigba (24) has 343.3 points. The window is the next five years."
    ],
    [
     "50 Shades of Rae",
     "superdog91",
-    "11-2",
+    "12-2",
     "25.8",
     "Contend",
-    "11-2, seven straight wins, four firsts including G8rDuc's 2029, and Bijan Robinson and Bucky Irving at 24. Core age 25.8. Left 111.90 on the bench in Week 13 and won by 30.98."
+    "12-2, eight straight wins, the 2 seed, four firsts including G8rDuc's 2029. Bijan Robinson and Bucky Irving are 24. Core age 25.8."
    ],
    [
     "Picken Weiners",
     "Bill_Buttlicker",
-    "9-4",
-    "27.7",
+    "10-4",
+    "27.8",
     "Contend",
-    "9-4 and in, four firsts, Ja'Marr Chase (26) and George Pickens (25) up top, Cam Ward (24) behind a 31-year-old Mahomes. Core age 27.7. Playoff team, no bye."
+    "10-4 and the 3 seed, four firsts, Ja'Marr Chase (26) and George Pickens (25), plus Cam Ward (24) behind a 31-year-old Mahomes. KC Concepcion Jr. leads all taxi stashes. Core age 27.8."
    ],
    [
     "Ceedees ships coming! 🏆",
     "ChuckJ10",
-    "8-5",
+    "9-5",
     "27.2",
     "Stuck",
-    "8-5, second in points, one first in three drafts. Dak Prescott is 33. Core age 27.2. Has to win now, and Trey McBride is starting on a bye."
+    "9-5, second in points, 15.9% for the title and one first in three drafts. Dak Prescott is 33. Core age 27.2. Has to win now, and might."
    ],
    [
     "Trevor Have I Ever",
     "RedDevil904",
-    "8-5",
-    "27.0",
+    "9-5",
+    "26.6",
     "All-In",
-    "8-5 and in with no 2027 first, second or third and Lamar Jackson on IR. Core age 27.0. This is the year, because next year is already traded."
-   ],
-   [
-    "I Believe in Love",
-    "Buccaneer51",
-    "7-6",
-    "28.3",
-    "Purgatory",
-    "7-6 and 24.7% for the last spot. Spent $199 on Will Howard, its fifth quarterback, days after trading a 2029 4th for 34-year-old Keenan Allen. Jared Goff is 32 and Matthew Stafford 38. Core age 28.3. Owns all its firsts."
-   ],
-   [
-    "Mean Machine",
-    "BertDirty",
-    "6-7",
-    "27.1",
-    "Purgatory",
-    "6-7 and the sixth-seed favorite at 47.0%. TotesMagoat owns the 2027 first; BertDirty owns RedDevil904's instead. Core age 27.1. Luther Burden III (22) is the young piece."
+    "9-5 and RedDevil904's first playoff trip, with no 2027 first, second or third. Chuba Hubbard (27) and James Cook III (27) carry it. Core age 26.6. This was the year to go for it, and he did."
    ],
    [
     "Hurts So Good",
     "MakeItRains",
-    "6-7",
-    "28.3",
+    "7-7",
+    "27.8",
     "Purgatory",
-    "6-7 and 28.4%, with Jahmyr Gibbs (24) and Ashton Jeanty (22) and all its firsts. Core age 28.3. Miss the playoffs and this becomes a very good rebuild."
+    "7-7 and the 6 seed on a Monday night comeback. Jahmyr Gibbs (24) and Ashton Jeanty (23) and all its firsts, but Geno Smith is 36. Core age 27.8."
    ],
    [
-    "Hanging with Hernandez",
-    "G8rDuc",
-    "4-9",
-    "27.6",
-    "Stuck",
-    "4-9, no 2027 picks, a 37-year-old tight end. Core age 27.6. Every loss helps TotesMagoat, who owns its 2027 first."
+    "I Believe in Love",
+    "Buccaneer51",
+    "7-7",
+    "28.8",
+    "Purgatory",
+    "7-7, out on points. Seven quarterbacks, Jared Goff 32 and Matthew Stafford 38. Core age 28.8, tied for oldest in the league. Owns all its firsts."
+   ],
+   [
+    "Mean Machine",
+    "BertDirty",
+    "6-8",
+    "27.3",
+    "Purgatory",
+    "6-8 with the sixth-most points and out. TotesMagoat owns the 2027 first; BertDirty owns RedDevil904's instead. Luther Burden III (23) is the young piece. Core age 27.3."
    ],
    [
     "Prepetente is the GOAT!",
     "Marco_Polo",
-    "4-9",
-    "26.4",
+    "4-10",
+    "26.9",
     "Rebuild",
-    "4-9 with Brock Purdy (26), Jayden Daniels (25) and all its 2028-29 picks. Core age 26.4. Carnell Tate (32.70 in Week 13) is a keeper. Lean in."
+    "4-10. Carnell Tate (21) scored 172.1 as a rookie. Owns all three firsts. Core age 26.9. The rebuild has a centerpiece."
+   ],
+   [
+    "Hanging with Hernandez",
+    "G8rDuc",
+    "4-10",
+    "27.9",
+    "Stuck",
+    "4-10 with Travis Kelce (37) and Derrick Henry (32) in the top ten and no 2027 first, second or third. Core age 27.9. Old and pickless is the worst place to be."
    ],
    [
     "Chubb So Big I Waddle",
     "RobMeyers",
-    "3-10",
-    "28.2",
+    "3-11",
+    "28.8",
     "Rebuild",
-    "3-10, eight straight losses, Aaron Rodgers (42) on the roster. Owns every one of its own picks. Core age 28.2. Sell Tee Higgins this offseason."
+    "3-11, nine straight losses, Aaron Rodgers (42) in the top ten. Owns every pick in rounds 1-3 through 2029. Core age 28.8. Tear it down."
    ],
    [
     "Young Love Hunters",
     "BeatULikeABoss",
-    "1-12",
-    "24.2",
+    "1-13",
+    "24.5",
     "Rebuild",
-    "1-12 with the youngest core in the league (24.2) and eight 2027 picks in the first three rounds. The plan is the top pick."
+    "1-13 and the youngest core in the league at 24.5. Owns its 2027 first and three 2027 seconds. Ted Hurst III (22) is a start."
    ]
   ],
   "taxiNote": "Five taxi spots per team. These are the stashes worth watching.",
@@ -1763,37 +1799,37 @@
    {
     "p": "KC Concepcion Jr.",
     "tag": "Picken Weiners",
-    "t": "22 years old with 128.80 points, still the only taxi stash in the league past 100. Scored 18.40 in Week 13 on the commissioner's taxi squad."
-   },
-   {
-    "p": "Makai Lemon",
-    "tag": "Lemon Squeezy",
-    "t": "22 years old with 96.20 points on TotesMagoat's taxi squad. TotesMagoat already promoted Jonah Coleman, who scored 16.30 as a starter in Week 13. Makai Lemon is the next one up."
+    "t": "22 years old with 147.70 points on the commissioner's taxi squad, the most of any taxi stash in the league. Scored 16.90 in Week 14 from the taxi squad."
    },
    {
     "p": "Caleb Douglas",
     "tag": "50 Shades of Rae",
-    "t": "23 years old with 94.60 points on superdog91's taxi squad, 11.00 in Week 13. Javonte Williams is on bye in Week 14, which is the kind of week a promotion gets made."
+    "t": "23 years old with 108.00 points on superdog91's taxi squad, 12.40 in Week 14. Sleeper lists him questionable with a quad issue."
+   },
+   {
+    "p": "Makai Lemon",
+    "tag": "Lemon Squeezy",
+    "t": "22 years old with 104.90 points on TotesMagoat's taxi squad, 8.70 in Week 14. TotesMagoat promoted Jonah Coleman earlier this season; Makai Lemon is still waiting."
    },
    {
     "p": "Elic Ayomanor",
     "tag": "Picken Weiners",
-    "t": "23 years old with 79.90 points on the commissioner's taxi squad, 10.40 in Week 13. Two of the three best taxi stashes in the league belong to Picken Weiners."
+    "t": "23 years old with 89.80 points on the commissioner's taxi squad, 7.90 in Week 14. Two of the four best taxi stashes in the league belong to Picken Weiners."
    },
    {
     "p": "Kaelon Black",
     "tag": "Hurts So Good",
-    "t": "25 years old with 59.50 points. If Hurts So Good loses the play-in game, he's a piece MakeItRains keeps for 2027."
+    "t": "25 years old with 72.50 points on MakeItRains' taxi squad, 13.00 in Week 14. Hurts So Good's best stash, and taxi players have to be promoted before they can start."
    },
    {
-    "p": "Jordan Watkins",
-    "tag": "Prepetente is the GOAT!",
-    "t": "24 years old with 55.10 points on Marco_Polo's taxi squad. Prepetente is the GOAT! is eliminated, so 2027 is the only season that matters to him."
+    "p": "Dylan Sampson",
+    "tag": "Lemon Squeezy",
+    "t": "22 years old with 71.40 points on TotesMagoat's taxi squad, 16.10 in Week 14. The 1 seed has more young running backs than it can start."
    }
   ]
  },
  "th": {
-  "note": "Every trade in Sleeper history, 2019 through 2025, graded by what each side actually got. Value = PPR fantasy points each player scored from the day of the trade through Week 13 of 2026. Picks count the player who was actually drafted with that pick, from his rookie year on. It measures production, not trade value today: a 2025 rookie hasn't had time to catch up to a five-year vet.",
+  "note": "Every trade in Sleeper history, 2019 through 2025, graded by what each side actually got. Value = PPR fantasy points each player scored from the day of the trade through Week 14 of 2026. Picks count the player who was actually drafted with that pick, from his rookie year on. It measures production, not trade value today: a 2025 rookie hasn't had time to catch up to a five-year vet.",
   "ledgerNote": "Graded trades only. Net = points received minus points sent, added up across every trade. Former managers in italics. Old usernames are rolled into the manager's current name: ThrockMorton515 is Bill_Buttlicker, Besch42 is Marco_Polo, bucaneer50 is Buccaneer51, and BeauBeau86 also covers GoFantYourself and LAWRENCEndORDER.",
   "ledger": [
    [
@@ -1801,7 +1837,7 @@
     62,
     28,
     31,
-    2458.5,
+    2575.3,
     1
    ],
    [
@@ -1809,7 +1845,7 @@
     27,
     15,
     12,
-    2299.9,
+    2350.3,
     0
    ],
    [
@@ -1817,7 +1853,7 @@
     24,
     13,
     9,
-    1836.7,
+    1807.8,
     1
    ],
    [
@@ -1825,7 +1861,7 @@
     11,
     7,
     3,
-    1776.0,
+    1771.5,
     1
    ],
    [
@@ -1833,7 +1869,7 @@
     2,
     2,
     0,
-    618.4,
+    634.6,
     0
    ],
    [
@@ -1841,7 +1877,7 @@
     2,
     1,
     1,
-    586.2,
+    598.1,
     0
    ],
    [
@@ -1849,7 +1885,7 @@
     6,
     2,
     2,
-    71.4,
+    108.3,
     1
    ],
    [
@@ -1857,7 +1893,7 @@
     3,
     0,
     2,
-    -189.0,
+    -176.4,
     1
    ],
    [
@@ -1865,7 +1901,7 @@
     54,
     26,
     25,
-    -292.4,
+    -318.9,
     1
    ],
    [
@@ -1873,7 +1909,7 @@
     59,
     23,
     27,
-    -574.7,
+    -483.9,
     1
    ],
    [
@@ -1881,7 +1917,7 @@
     29,
     13,
     13,
-    -784.1,
+    -837.6,
     1
    ],
    [
@@ -1889,7 +1925,7 @@
     5,
     2,
     3,
-    -900.7,
+    -892.2,
     1
    ],
    [
@@ -1897,7 +1933,7 @@
     6,
     2,
     4,
-    -1045.1,
+    -1078.7,
     0
    ],
    [
@@ -1905,7 +1941,7 @@
     11,
     4,
     5,
-    -1360.5,
+    -1426.1,
     1
    ],
    [
@@ -1913,7 +1949,7 @@
     19,
     9,
     8,
-    -1514.0,
+    -1571.5,
     1
    ],
    [
@@ -1921,7 +1957,7 @@
     38,
     17,
     19,
-    -2986.6,
+    -3060.6,
     1
    ]
   ],
@@ -1929,12 +1965,12 @@
    {
     "i": 4,
     "t": "The Trade That Built an Empire",
-    "take": "In January 2020, superdog91 sent the picks that became Justin Jefferson and Justin Herbert to TotesMagoat for Devin Singletary and a third. Jefferson and Herbert have scored 3,860.6 points since. TotesMagoat has four titles. superdog91 has three, which is impressive given he handed his rival the keys."
+    "take": "In January 2020, superdog91 sent the picks that became Justin Jefferson and Justin Herbert to TotesMagoat for Devin Singletary and a third. Jefferson and Herbert have scored 3,909.5 points since. TotesMagoat has four titles. superdog91 has three, which is impressive given he handed his rival the keys."
    },
    {
     "i": 22,
     "t": "Mahomes for Brees, Basically",
-    "take": "Bill_Buttlicker got Patrick Mahomes and the pick that became Chuba Hubbard. G8rDuc got Drew Brees, who retired after the season, and the Michael Carter pick. The scoreboard says 3,083.4 to 532.0. G8rDuc is 24-85 all time, and this is part of why."
+    "take": "Bill_Buttlicker got Patrick Mahomes and the pick that became Chuba Hubbard. G8rDuc got Drew Brees, who retired after the season, and the Michael Carter pick. The scoreboard says 3,138.8 to 532.0. G8rDuc is 24-86 all time, and this is part of why."
    },
    {
     "i": 20,
@@ -1944,17 +1980,17 @@
    {
     "i": 66,
     "t": "The Fourth-Round Heist",
-    "take": "superdog91 got Kenny Gainwell and the picks that became George Pickens (#16) and Kyren Williams, a fourth-rounder at #40, all for Devin Singletary. Kyren alone has 1,004.2 points. RedDevil904 still has never made the playoffs."
+    "take": "superdog91 got Kenny Gainwell and the picks that became George Pickens (#16) and Kyren Williams, a fourth-rounder at #40, all for Devin Singletary. Kyren alone has 1,007.7 points. RedDevil904 didn't make the playoffs until 2026, four seasons later."
    },
    {
     "i": 24,
     "t": "Five Picks for CMC",
-    "take": "RedDevil904 sent five picks to Bill_Buttlicker for Christian McCaffrey. Those picks became Javonte Williams, Elijah Moore, Kenneth Walker III, Malik Willis and Roschon Johnson. CMC gave RedDevil904 1,609.7 points. The picks have given 3,020.3."
+    "take": "RedDevil904 sent five picks to Bill_Buttlicker for Christian McCaffrey. Those picks became Javonte Williams, Elijah Moore, Kenneth Walker III, Malik Willis and Roschon Johnson. CMC gave RedDevil904 1,623.3 points. The picks have given 3,030.4."
    },
    {
     "i": 50,
     "t": "Amon-Ra for Spare Parts",
-    "take": "TotesMagoat got Amon-Ra St. Brown from Besch42 (now Marco_Polo) for Mecole Hardman Jr. and Quintez Cephus. St. Brown has 1,689.7 points since. Four months later, Besch42 lost the 2021 final to TotesMagoat. He'd handed him the WR1 himself."
+    "take": "TotesMagoat got Amon-Ra St. Brown from Besch42 (now Marco_Polo) for Mecole Hardman Jr. and Quintez Cephus. St. Brown has 1,714.9 points since. Four months later, Besch42 lost the 2021 final to TotesMagoat. He'd handed him the WR1 himself."
    },
    {
     "i": 33,
@@ -1964,7 +2000,7 @@
    {
     "i": 8,
     "t": "Pollard for a Pick That Missed",
-    "take": "superdog91 sent Tony Pollard to ChuckJ10 for a 2021 second that became Terrace Marshall. Pollard has 1,316.5 points since. Marshall has 155.8."
+    "take": "superdog91 sent Tony Pollard to ChuckJ10 for a 2021 second that became Terrace Marshall. Pollard has 1,341.3 points since. Marshall has 155.8."
    }
   ],
   "all": [
@@ -2096,11 +2132,11 @@
     "sides": [
      [
       "superdog91",
-      1447.3,
+      1448.6,
       [
        [
         "Devin Singletary (RB)",
-        942.1
+        943.4
        ],
        [
         "2020 R3 (TotesMagoat's) = Chase Claypool (WR) #27",
@@ -2110,7 +2146,7 @@
      ],
      [
       "TotesMagoat",
-      4275.3,
+      4324.2,
       [
        [
         "Mecole Hardman Jr. (WR)",
@@ -2118,11 +2154,11 @@
        ],
        [
         "2020 R1 (superdog91's) = Justin Jefferson (WR) #12",
-        1874.0
+        1889.3
        ],
        [
         "2020 R2 (superdog91's) = Justin Herbert (QB) #13",
-        1986.6
+        2020.2
        ]
       ]
      ]
@@ -2182,11 +2218,11 @@
      ],
      [
       "TotesMagoat",
-      1193.9,
+      1195.6,
       [
        [
         "2020 R2 (Bill_Buttlicker's) = Michael Pittman Jr. (WR) #18",
-        1193.9
+        1195.6
        ]
       ]
      ]
@@ -2200,11 +2236,11 @@
     "sides": [
      [
       "TotesMagoat",
-      364.2,
+      389.9,
       [
        [
         "2021 R4 (ChuckJ10's) = Tommy Tremble (TE) #41",
-        364.2
+        389.9
        ]
       ]
      ],
@@ -2242,11 +2278,11 @@
      ],
      [
       "ChuckJ10",
-      1316.5,
+      1341.3,
       [
        [
         "Tony Pollard (RB)",
-        1316.5
+        1341.3
        ]
       ]
      ]
@@ -2310,7 +2346,7 @@
      ],
      [
       "Scubastanky",
-      1106.8,
+      1114.3,
       [
        [
         "Mike Boone (RB)",
@@ -2318,7 +2354,7 @@
        ],
        [
         "2021 R3 (Bill_Buttlicker's) = Rhamondre Stevenson (RB) #26",
-        1035.2
+        1042.7
        ]
       ]
      ]
@@ -2332,11 +2368,11 @@
     "sides": [
      [
       "Scubastanky",
-      1026.6,
+      1030.1,
       [
        [
         "Jerry Jeudy (WR)",
-        1026.6
+        1030.1
        ]
       ]
      ],
@@ -2396,11 +2432,11 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      1471.4,
+      1474.2,
       [
        [
         "Mike Evans (WR)",
-        1471.4
+        1474.2
        ]
       ]
      ],
@@ -2428,7 +2464,7 @@
     "sides": [
      [
       "superdog91",
-      907.3,
+      909.9,
       [
        [
         "Mitchell Trubisky (QB)",
@@ -2436,17 +2472,17 @@
        ],
        [
         "Dawson Knox (TE)",
-        614.5
+        617.1
        ]
       ]
      ],
      [
       "TotesMagoat",
-      665.3,
+      683.3,
       [
        [
         "2021 R4 (superdog91's) = Jason Sanders (K) #37",
-        654.0
+        672.0
        ],
        [
         "2022 R3 (superdog91's) = Justyn Ross (WR) #33",
@@ -2487,21 +2523,21 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      796.0,
+      806.0,
       [
        [
         "Baltimore Ravens (DEF)",
-        796.0
+        806.0
        ]
       ]
      ],
      [
       "G8rDuc",
-      1013.9,
+      1018.9,
       [
        [
         "Houston Texans (DEF)",
-        779.0
+        784.0
        ],
        [
         "2021 R2 (Bill_Buttlicker's) = Dyami Brown (WR) #23",
@@ -2519,11 +2555,11 @@
     "sides": [
      [
       "Scubastanky",
-      772.0,
+      781.2,
       [
        [
         "2021 R1 (MakeItRains's) = Pat Freiermuth (TE) #10",
-        772.0
+        781.2
        ]
       ]
      ],
@@ -2627,7 +2663,7 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      2241.1,
+      2268.7,
       [
        [
         "Christian Kirk (WR)",
@@ -2639,7 +2675,7 @@
        ],
        [
         "2022 R1 (ChuckJ10's) = Chris Olave (WR) #8",
-        963.6
+        991.2
        ]
       ]
      ],
@@ -2699,15 +2735,15 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      3083.4,
+      3138.8,
       [
        [
         "Patrick Mahomes (QB)",
-        2046.6
+        2062.5
        ],
        [
         "2021 R2 (G8rDuc's) = Chuba Hubbard (RB) #21",
-        1036.8
+        1076.3
        ]
       ]
      ],
@@ -2735,7 +2771,7 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      1991.8,
+      2006.8,
       [
        [
         "2021 R2 (Bill_Buttlicker's) = Dyami Brown (WR) #23",
@@ -2743,17 +2779,17 @@
        ],
        [
         "2021 R1 (G8rDuc's) = Ja'Marr Chase (WR) #4",
-        1756.9
+        1771.9
        ]
       ]
      ],
      [
       "G8rDuc",
-      1351.7,
+      1354.5,
       [
        [
         "Mike Evans (WR)",
-        1351.7
+        1354.5
        ]
       ]
      ]
@@ -2767,7 +2803,7 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      3020.3,
+      3030.4,
       [
        [
         "2021 R1 (RedDevil904's) = Javonte Williams (RB) #6",
@@ -2775,11 +2811,11 @@
        ],
        [
         "2021 R2 (RedDevil904's) = Elijah Moore (WR) #19",
-        522.3
+        521.9
        ],
        [
         "2022 R1 (RedDevil904's) = Kenneth Walker III (RB) #2",
-        990.4
+        1000.9
        ],
        [
         "2022 R2 (RedDevil904's) = Malik Willis (QB) #23",
@@ -2793,11 +2829,11 @@
      ],
      [
       "RedDevil904",
-      1609.7,
+      1623.3,
       [
        [
         "Christian McCaffrey (RB)",
-        1609.7
+        1623.3
        ]
       ]
      ]
@@ -2811,15 +2847,15 @@
     "sides": [
      [
       "G8rDuc",
-      1119.6,
+      1148.3,
       [
        [
         "Salvon Ahmed (RB)",
-        110.2
+        113.2
        ],
        [
         "2021 R4 (ChuckJ10's) = Tommy Tremble (TE) #41",
-        364.2
+        389.9
        ],
        [
         "2021 R2 (TotesMagoat's) = Rashod Bateman (WR) #14",
@@ -2887,11 +2923,11 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      156.0,
+      159.3,
       [
        [
         "Ian Thomas (TE)",
-        144.4
+        147.7
        ],
        [
         "Anthony McFarland (RB)",
@@ -2933,11 +2969,11 @@
      ],
      [
       "GoFantYourself",
-      1180.8,
+      1188.0,
       [
        [
         "Cooper Kupp (WR)",
-        1180.8
+        1188.0
        ]
       ]
      ]
@@ -2951,11 +2987,11 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      1048.5,
+      1063.4,
       [
        [
         "2021 R1 (Scubastanky's) = Travis Etienne Jr. (RB) #5",
-        940.8
+        955.7
        ],
        [
         "2021 R2 (superdog91's) = Trey Lance (QB) #13",
@@ -2965,11 +3001,11 @@
      ],
      [
       "Scubastanky",
-      1756.9,
+      1771.9,
       [
        [
         "2021 R1 (G8rDuc's) = Ja'Marr Chase (WR) #4",
-        1756.9
+        1771.9
        ]
       ]
      ]
@@ -3021,11 +3057,11 @@
      ],
      [
       "TotesMagoat",
-      390.8,
+      400.4,
       [
        [
         "2022 R3 (Bill_Buttlicker's) = Jalen Tolbert (WR) #30",
-        283.1
+        292.7
        ],
        [
         "2021 R2 (superdog91's) = Trey Lance (QB) #13",
@@ -3103,11 +3139,11 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      386.0,
+      404.0,
       [
        [
         "Andy Dalton (QB)",
-        386.0
+        404.0
        ]
       ]
      ],
@@ -3145,11 +3181,11 @@
      ],
      [
       "BertDirty",
-      1454.8,
+      1472.8,
       [
        [
         "Andy Dalton (QB)",
-        386.0
+        404.0
        ],
        [
         "Tua Tagovailoa (QB)",
@@ -3177,11 +3213,11 @@
      ],
      [
       "RedDevil904",
-      1293.5,
+      1300.0,
       [
        [
         "Kirk Cousins (QB)",
-        1293.5
+        1300.0
        ]
       ]
      ]
@@ -3195,11 +3231,11 @@
     "sides": [
      [
       "Scubastanky",
-      657,
+      665.0,
       [
        [
         "Zach Ertz (TE)",
-        657
+        665.0
        ]
       ]
      ],
@@ -3241,7 +3277,7 @@
      ],
      [
       "BertDirty",
-      932.8,
+      950.8,
       [
        [
         "DeVante Parker (WR)",
@@ -3249,7 +3285,7 @@
        ],
        [
         "2021 R4 (superdog91's) = Jason Sanders (K) #37",
-        654.0
+        672.0
        ]
       ]
      ]
@@ -3277,11 +3313,11 @@
      ],
      [
       "TotesMagoat",
-      522.3,
+      521.9,
       [
        [
         "2021 R2 (RedDevil904's) = Elijah Moore (WR) #19",
-        522.3
+        521.9
        ]
       ]
      ]
@@ -3415,11 +3451,11 @@
     "sides": [
      [
       "Scubastanky",
-      1771.0,
+      1796.8,
       [
        [
         "Jared Goff (QB)",
-        1650.7
+        1676.5
        ],
        [
         "2022 R3 (RedDevil904's) = Zamir White (RB) #26",
@@ -3485,11 +3521,11 @@
      ],
      [
       "TotesMagoat",
-      459.4,
+      468.1,
       [
        [
         "2023 R5 (Bill_Buttlicker's) = Tucker Kraft (TE) #58",
-        459.4
+        468.1
        ]
       ]
      ]
@@ -3503,7 +3539,7 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      1297.8,
+      1339.9,
       [
        [
         "2022 R1 (G8rDuc's) = Treylon Burks (WR) #5",
@@ -3511,7 +3547,7 @@
        ],
        [
         "2023 R1 (G8rDuc's) = Jaxon Smith-Njigba (WR) #3",
-        1057.9
+        1100.0
        ]
       ]
      ],
@@ -3539,7 +3575,7 @@
     "sides": [
      [
       "G8rDuc",
-      863.3,
+      872.9,
       [
        [
         "O.J. Howard (TE)",
@@ -3551,7 +3587,7 @@
        ],
        [
         "2022 R3 (Bill_Buttlicker's) = Jalen Tolbert (WR) #30",
-        283.1
+        292.7
        ],
        [
         "2022 R3 (superdog91's) = Justyn Ross (WR) #33",
@@ -3565,7 +3601,7 @@
      ],
      [
       "TotesMagoat",
-      834.1,
+      844.9,
       [
        [
         "2023 R2 (G8rDuc's) = Israel Abanikanda (RB) #22",
@@ -3573,11 +3609,11 @@
        ],
        [
         "2023 R3 (G8rDuc's) = Josh Downs (WR) #27",
-        596.2
+        599.9
        ],
        [
         "2024 R2 (G8rDuc's) = Adonai Mitchell (WR) #22",
-        219.6
+        226.7
        ]
       ]
      ]
@@ -3591,7 +3627,7 @@
     "sides": [
      [
       "TotesMagoat",
-      1694.8,
+      1722.7,
       [
        [
         "Rondale Moore (WR)",
@@ -3599,21 +3635,21 @@
        ],
        [
         "2023 R1 (GoFantYourself's) = Jordan Addison (WR) #5",
-        628.9
+        638.9
        ],
        [
         "2024 R1 (GoFantYourself's) = Caleb Williams (QB) #5",
-        762.9
+        780.8
        ]
       ]
      ],
      [
       "GoFantYourself",
-      1549.6,
+      1558.2,
       [
        [
         "Derrick Henry (RB)",
-        1549.6
+        1558.2
        ]
       ]
      ]
@@ -3641,11 +3677,11 @@
      ],
      [
       "TotesMagoat",
-      1689.7,
+      1714.9,
       [
        [
         "Amon-Ra St. Brown (WR)",
-        1689.7
+        1714.9
        ]
       ]
      ]
@@ -3659,29 +3695,29 @@
     "sides": [
      [
       "Besch42",
-      2164.4,
+      2200.5,
       [
        [
         "Josh Allen (QB)",
-        2164.4
+        2200.5
        ]
       ]
      ],
      [
       "TotesMagoat",
-      1496.8,
+      1553.7,
       [
        [
         "2022 R1 (Besch42's) = Christian Watson (WR) #11",
-        723.5
+        740.3
        ],
        [
         "2023 R1 (Besch42's) = Anthony Richardson Sr. (QB) #8",
-        270.5
+        297.0
        ],
        [
         "2024 R1 (Besch42's) = Malik Nabers (WR) #2",
-        502.8
+        516.4
        ],
        [
         "$1 FAAB",
@@ -3713,7 +3749,7 @@
      ],
      [
       "TotesMagoat",
-      922.5,
+      928.3,
       [
        [
         "Michael Gallup (WR)",
@@ -3721,7 +3757,7 @@
        ],
        [
         "2023 R2 (superdog91's) = Sam LaPorta (TE) #14",
-        645.4
+        651.2
        ]
       ]
      ]
@@ -3735,7 +3771,7 @@
     "sides": [
      [
       "TotesMagoat",
-      1630.3,
+      1654.9,
       [
        [
         "D'Andre Swift (RB)",
@@ -3743,17 +3779,17 @@
        ],
        [
         "2023 R1 (RedDevil904's) = Quentin Johnston (WR) #6",
-        496.4
+        521.0
        ]
       ]
      ],
      [
       "RedDevil904",
-      1478.1,
+      1484.2,
       [
        [
         "Saquon Barkley (RB)",
-        1274.6
+        1280.7
        ],
        [
         "2022 R2 (Scubastanky's) = John Metchie III (WR) #18",
@@ -3803,17 +3839,17 @@
     "sides": [
      [
       "TotesMagoat",
-      1361.1,
+      1369.7,
       [
        [
         "Derrick Henry (RB)",
-        1361.1
+        1369.7
        ]
       ]
      ],
      [
       "GoFantYourself",
-      647.3,
+      649.0,
       [
        [
         "Elijah Mitchell (RB)",
@@ -3821,7 +3857,7 @@
        ],
        [
         "2022 R1 (TotesMagoat's) = Jahan Dotson (WR) #12",
-        420.1
+        421.8
        ],
        [
         "$2 FAAB",
@@ -3849,7 +3885,7 @@
      ],
      [
       "RedDevil904",
-      1089.7,
+      1093.2,
       [
        [
         "2022 R3 (Scubastanky's) = Jelani Woods (TE) #31",
@@ -3857,7 +3893,7 @@
        ],
        [
         "2022 R4 (superdog91's) = Kyren Williams (RB) #40",
-        1004.2
+        1007.7
        ]
       ]
      ]
@@ -3871,17 +3907,17 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      1164.9,
+      1171.4,
       [
        [
         "Kirk Cousins (QB)",
-        1164.9
+        1171.4
        ]
       ]
      ],
      [
       "RedDevil904",
-      995.7,
+      994.7,
       [
        [
         "2022 R2 (Bill_Buttlicker's) = Wan'Dale Robinson (WR) #19",
@@ -3889,7 +3925,7 @@
        ],
        [
         "2023 R4 (Bill_Buttlicker's) = Jake Moody (K) #39",
-        329.0
+        328.0
        ]
       ]
      ]
@@ -3903,17 +3939,17 @@
     "sides": [
      [
       "superdog91",
-      1274.6,
+      1280.7,
       [
        [
         "Saquon Barkley (RB)",
-        1274.6
+        1280.7
        ]
       ]
      ],
      [
       "RedDevil904",
-      814.5,
+      846.0,
       [
        [
         "James Robinson (RB)",
@@ -3921,7 +3957,7 @@
        ],
        [
         "2022 R1 (superdog91's) = Jameson Williams (WR) #9",
-        678.9
+        710.4
        ]
       ]
      ]
@@ -4005,7 +4041,7 @@
      ],
      [
       "RedDevil904",
-      317.3,
+      318.1,
       [
        [
         "2023 R3 (superdog91's) = Trey Palmer (WR) #35",
@@ -4017,7 +4053,7 @@
        ],
        [
         "2024 R3 (superdog91's) = Audric Estime (RB) #36",
-        134.2
+        135.0
        ]
       ]
      ]
@@ -4059,11 +4095,11 @@
     "sides": [
      [
       "TotesMagoat",
-      2593.3,
+      2606.9,
       [
        [
         "Christian McCaffrey (RB)",
-        1483.2
+        1496.8
        ],
        [
         "James Robinson (RB)",
@@ -4077,11 +4113,11 @@
      ],
      [
       "RedDevil904",
-      1354.3,
+      1362.9,
       [
        [
         "Derrick Henry (RB)",
-        1354.3
+        1362.9
        ]
       ]
      ]
@@ -4105,11 +4141,11 @@
      ],
      [
       "TotesMagoat",
-      228.9,
+      237.2,
       [
        [
         "2024 R3 (G8rDuc's) = Braelon Allen (RB) #27",
-        228.9
+        237.2
        ]
       ]
      ]
@@ -4123,11 +4159,11 @@
     "sides": [
      [
       "TotesMagoat",
-      222.7,
+      223.2,
       [
        [
         "2023 R2 (ChuckJ10's) = Tank Bigsby (RB) #16",
-        222.7
+        223.2
        ]
       ]
      ],
@@ -4155,7 +4191,7 @@
     "sides": [
      [
       "superdog91",
-      2574.4,
+      2577.9,
       [
        [
         "Kenny Gainwell (RB)",
@@ -4167,17 +4203,17 @@
        ],
        [
         "2022 R4 (superdog91's) = Kyren Williams (RB) #40",
-        1004.2
+        1007.7
        ]
       ]
      ],
      [
       "RedDevil904",
-      606.7,
+      608.0,
       [
        [
         "Devin Singletary (RB)",
-        606.7
+        608.0
        ]
       ]
      ]
@@ -4269,11 +4305,11 @@
      ],
      [
       "ChuckJ10",
-      922.3,
+      929.8,
       [
        [
         "Rhamondre Stevenson (RB)",
-        922.3
+        929.8
        ]
       ]
      ]
@@ -4297,11 +4333,11 @@
      ],
      [
       "ChuckJ10",
-      1489.1,
+      1521.9,
       [
        [
         "Devin Singletary (RB)",
-        606.7
+        608.0
        ],
        [
         "2022 R2 (Scubastanky's) = John Metchie III (WR) #18",
@@ -4309,7 +4345,7 @@
        ],
        [
         "2022 R1 (superdog91's) = Jameson Williams (WR) #9",
-        678.9
+        710.4
        ]
       ]
      ]
@@ -4323,7 +4359,7 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      1021.0,
+      1024.5,
       [
        [
         "Rondale Moore (WR)",
@@ -4331,17 +4367,17 @@
        ],
        [
         "2022 R2 (TotesMagoat's) = Rachaad White (RB) #13",
-        828.1
+        831.6
        ]
       ]
      ],
      [
       "TotesMagoat",
-      783.0,
+      786.5,
       [
        [
         "Jerry Jeudy (WR)",
-        783.0
+        786.5
        ]
       ]
      ]
@@ -4355,21 +4391,21 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      783.0,
+      786.5,
       [
        [
         "Jerry Jeudy (WR)",
-        783.0
+        786.5
        ]
       ]
      ],
      [
       "Scubastanky",
-      963.6,
+      991.2,
       [
        [
         "2022 R1 (ChuckJ10's) = Chris Olave (WR) #8",
-        963.6
+        991.2
        ]
       ]
      ]
@@ -4383,7 +4419,7 @@
     "sides": [
      [
       "Besch42",
-      1087.1,
+      1088.4,
       [
        [
         "Ryan Tannehill (QB)",
@@ -4395,7 +4431,7 @@
        ],
        [
         "2022 R4 (RedDevil904's) = Daniel Bellinger (TE) #47",
-        243.9
+        245.2
        ],
        [
         "2023 R3 (superdog91's) = Trey Palmer (WR) #35",
@@ -4427,15 +4463,15 @@
     "sides": [
      [
       "G8rDuc",
-      669.0,
+      678.6,
       [
        [
         "Laquon Treadwell (WR)",
-        63.9
+        74.5
        ],
        [
         "2023 R4 (Bill_Buttlicker's) = Jake Moody (K) #39",
-        329.0
+        328.0
        ],
        [
         "2022 R5 (RedDevil904's) = Ty Chandler (RB) #50",
@@ -4449,11 +4485,11 @@
      ],
      [
       "RedDevil904",
-      960.3,
+      963.1,
       [
        [
         "Mike Evans (WR)",
-        960.3
+        963.1
        ]
       ]
      ]
@@ -4477,7 +4513,7 @@
      ],
      [
       "ChuckJ10",
-      417.2,
+      419.7,
       [
        [
         "Cameron Brate (TE)",
@@ -4489,7 +4525,7 @@
        ],
        [
         "2024 R2 (RedDevil904's) = Keon Coleman (WR) #19",
-        291.1
+        293.6
        ]
       ]
      ]
@@ -4579,7 +4615,7 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      320.3,
+      353.2,
       [
        [
         "2023 R2 (BertDirty's) = Jonathan Mingo (WR) #18",
@@ -4587,7 +4623,7 @@
        ],
        [
         "2024 R4 (BertDirty's) = Spencer Rattler (QB) #48",
-        190.5
+        223.4
        ]
       ]
      ],
@@ -4611,7 +4647,7 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      580.8,
+      591.1,
       [
        [
         "2023 R3 (RedDevil904's) = Luke Musgrave (TE) #30",
@@ -4619,7 +4655,7 @@
        ],
        [
         "2024 R1 (G8rDuc's) = Rome Odunze (WR) #3",
-        444.9
+        455.2
        ]
       ]
      ],
@@ -4643,17 +4679,17 @@
     "sides": [
      [
       "superdog91",
-      943.5,
+      952.1,
       [
        [
         "2022 R1 (BertDirty's) = Breece Hall (RB) #1",
-        943.5
+        952.1
        ]
       ]
      ],
      [
       "BertDirty",
-      1285.2,
+      1288.7,
       [
        [
         "Dalvin Cook (RB)",
@@ -4661,7 +4697,7 @@
        ],
        [
         "2022 R4 (superdog91's) = Kyren Williams (RB) #40",
-        1004.2
+        1007.7
        ],
        [
         "2022 R5 (superdog91's) = Abram Smith (RB) #57",
@@ -4679,7 +4715,7 @@
     "sides": [
      [
       "superdog91",
-      1171.8,
+      1194.6,
       [
        [
         "James Robinson (RB)",
@@ -4687,21 +4723,21 @@
        ],
        [
         "2022 R1 (Besch42's) = Christian Watson (WR) #11",
-        723.5
+        740.3
        ],
        [
         "2023 R3 (TotesMagoat's) = Tank Dell (WR) #36",
-        358.7
+        364.7
        ]
       ]
      ],
      [
       "TotesMagoat",
-      1276.1,
+      1293.0,
       [
        [
         "2023 R1 (superdog91's) = Zach Charbonnet (RB) #11",
-        535.8
+        552.7
        ],
        [
         "2024 R2 (superdog91's) = Drake Maye (QB) #13",
@@ -4719,17 +4755,17 @@
     "sides": [
      [
       "Scubastanky",
-      1071.5,
+      1094.5,
       [
        [
         "Travis Kelce (TE)",
-        1071.5
+        1094.5
        ]
       ]
      ],
      [
       "superdog91",
-      1318.3,
+      1332.7,
       [
        [
         "2022 R3 (RedDevil904's) = Zamir White (RB) #26",
@@ -4737,7 +4773,7 @@
        ],
        [
         "2023 R1 (Scubastanky's) = Bijan Robinson (RB) #1",
-        1198.0
+        1212.4
        ]
       ]
      ]
@@ -4783,11 +4819,11 @@
     "sides": [
      [
       "TotesMagoat",
-      525.2,
+      523.2,
       [
        [
         "New York Giants (DEF)",
-        522.0
+        520.0
        ],
        [
         "2024 R5 (superdog91's) = Jase McClellan (RB) #60",
@@ -4797,11 +4833,11 @@
      ],
      [
       "RedDevil904",
-      587.0,
+      597.0,
       [
        [
         "Jacksonville Jaguars (DEF)",
-        587.0
+        597.0
        ]
       ]
      ]
@@ -4829,11 +4865,11 @@
      ],
      [
       "RedDevil904",
-      1071.5,
+      1094.5,
       [
        [
         "Travis Kelce (TE)",
-        1071.5
+        1094.5
        ]
       ]
      ]
@@ -4847,17 +4883,17 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      927.9,
+      937.5,
       [
        [
         "2022 R1 (Scubastanky's) = Garrett Wilson (WR) #7",
-        927.9
+        937.5
        ]
       ]
      ],
      [
       "Scubastanky",
-      1494.8,
+      1498.3,
       [
        [
         "2022 R2 (Bill_Buttlicker's) = Wan'Dale Robinson (WR) #19",
@@ -4865,7 +4901,7 @@
        ],
        [
         "2022 R2 (TotesMagoat's) = Rachaad White (RB) #13",
-        828.1
+        831.6
        ]
       ]
      ]
@@ -4981,11 +5017,11 @@
      ],
      [
       "TotesMagoat",
-      329.0,
+      328.0,
       [
        [
         "2023 R4 (Bill_Buttlicker's) = Jake Moody (K) #39",
-        329.0
+        328.0
        ],
        [
         "$150 FAAB",
@@ -5035,11 +5071,11 @@
     "sides": [
      [
       "TotesMagoat",
-      1090.1,
+      1110.2,
       [
        [
         "Cooper Kupp (WR)",
-        712.5
+        719.7
        ],
        [
         "Skyy Moore (WR)",
@@ -5047,13 +5083,13 @@
        ],
        [
         "2025 R1 (LAWRENCEndORDER's) = Omarion Hampton (RB) #2",
-        256.5
+        269.4
        ]
       ]
      ],
      [
       "LAWRENCEndORDER",
-      1673.6,
+      1679.1,
       [
        [
         "Joe Mixon (RB)",
@@ -5061,7 +5097,7 @@
        ],
        [
         "Courtland Sutton (WR)",
-        864.4
+        869.9
        ],
        [
         "Eno Benjamin (RB)",
@@ -5107,21 +5143,21 @@
     "sides": [
      [
       "superdog91",
-      2210.9,
+      2242.5,
       [
        [
         "Travis Kelce (TE)",
-        942.5
+        965.5
        ],
        [
         "Derrick Henry (RB)",
-        1268.4
+        1277.0
        ]
       ]
      ],
      [
       "RedDevil904",
-      1455.2,
+      1476.7,
       [
        [
         "Jonnu Smith (TE)",
@@ -5141,7 +5177,7 @@
        ],
        [
         "2025 R2 (superdog91's) = Cam Ward (QB) #14",
-        392.0
+        413.5
        ]
       ]
      ]
@@ -5195,7 +5231,7 @@
     "sides": [
      [
       "G8rDuc",
-      818.2,
+      821.9,
       [
        [
         "Jimmy Garoppolo (QB)",
@@ -5207,7 +5243,7 @@
        ],
        [
         "2023 R3 (G8rDuc's) = Josh Downs (WR) #27",
-        596.2
+        599.9
        ],
        [
         "2023 R4 (TotesMagoat's) = Zach Evans (RB) #37",
@@ -5221,7 +5257,7 @@
      ],
      [
       "TotesMagoat",
-      488.6,
+      503.7,
       [
        [
         "Tom Brady (QB)",
@@ -5229,7 +5265,7 @@
        ],
        [
         "2025 R1 (G8rDuc's) = RJ Harvey (RB) #5",
-        291.6
+        306.7
        ]
       ]
      ]
@@ -5253,11 +5289,11 @@
      ],
      [
       "RedDevil904",
-      976.2,
+      990.5,
       [
        [
         "2023 R2 (Bill_Buttlicker's) = C.J. Stroud (QB) #15",
-        976.2
+        990.5
        ]
       ]
      ]
@@ -5271,21 +5307,21 @@
     "sides": [
      [
       "Besch42",
-      866.9,
+      869.7,
       [
        [
         "Mike Evans (WR)",
-        866.9
+        869.7
        ]
       ]
      ],
      [
       "RedDevil904",
-      839.6,
+      858.4,
       [
        [
         "2023 R2 (Besch42's) = Zay Flowers (WR) #17",
-        836.5
+        855.3
        ],
        [
         "2024 R5 (Besch42's) = Jared Wiley (TE) #50",
@@ -5313,11 +5349,11 @@
      ],
      [
       "RedDevil904",
-      894.3,
+      900.8,
       [
        [
         "Kirk Cousins (QB)",
-        894.3
+        900.8
        ]
       ]
      ]
@@ -5331,7 +5367,7 @@
     "sides": [
      [
       "G8rDuc",
-      608.7,
+      619.7,
       [
        [
         "Donald Parham (TE)",
@@ -5347,17 +5383,17 @@
        ],
        [
         "Jordan Mason (RB)",
-        351.1
+        362.1
        ]
       ]
      ],
      [
       "TotesMagoat",
-      168.2,
+      186.1,
       [
        [
         "2025 R3 (G8rDuc's) = Pat Bryant (WR) #29",
-        168.2
+        186.1
        ]
       ]
      ]
@@ -5371,17 +5407,17 @@
     "sides": [
      [
       "TotesMagoat",
-      392.0,
+      413.5,
       [
        [
         "2025 R2 (superdog91's) = Cam Ward (QB) #14",
-        392.0
+        413.5
        ]
       ]
      ],
      [
       "RedDevil904",
-      1229.5,
+      1238.9,
       [
        [
         "Calvin Ridley (WR)",
@@ -5393,7 +5429,7 @@
        ],
        [
         "Jaylen Warren (RB)",
-        709.7
+        719.1
        ]
       ]
      ]
@@ -5407,11 +5443,11 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      459.4,
+      468.1,
       [
        [
         "2023 R5 (Bill_Buttlicker's) = Tucker Kraft (TE) #58",
-        459.4
+        468.1
        ],
        [
         "$1000 FAAB",
@@ -5439,11 +5475,11 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      836.5,
+      855.3,
       [
        [
         "2023 R2 (Marco_Polo's) = Zay Flowers (WR) #17",
-        836.5
+        855.3
        ]
       ]
      ],
@@ -5467,7 +5503,7 @@
     "sides": [
      [
       "TotesMagoat",
-      195.7,
+      205.1,
       [
        [
         "2025 R1 (RedDevil904's) = Kaleb Johnson (RB) #3",
@@ -5475,17 +5511,17 @@
        ],
        [
         "2025 R3 (RedDevil904's) = Mason Taylor (TE) #27",
-        154.1
+        163.5
        ]
       ]
      ],
      [
       "RedDevil904",
-      1287.9,
+      1294.2,
       [
        [
         "2023 R2 (ChuckJ10's) = Tank Bigsby (RB) #16",
-        222.7
+        223.2
        ],
        [
         "2023 R2 (Scubastanky's) = Evan Hull (RB) #24",
@@ -5493,7 +5529,7 @@
        ],
        [
         "2023 R2 (superdog91's) = Sam LaPorta (TE) #14",
-        645.4
+        651.2
        ],
        [
         "2023 R2 (NixInTheStix's) = Tyjae Spears (RB) #20",
@@ -5511,11 +5547,11 @@
     "sides": [
      [
       "superdog91",
-      1158.3,
+      1172.6,
       [
        [
         "2023 R2 (Bill_Buttlicker's) = C.J. Stroud (QB) #15",
-        976.2
+        990.5
        ],
        [
         "2024 R1 (superdog91's) = Ricky Pearsall (WR) #12",
@@ -5525,11 +5561,11 @@
      ],
      [
       "RedDevil904",
-      755.2,
+      778.2,
       [
        [
         "Travis Kelce (TE)",
-        755.2
+        778.2
        ]
       ]
      ]
@@ -5589,11 +5625,11 @@
      ],
      [
       "RedDevil904",
-      165.3,
+      176.5,
       [
        [
         "2024 R4 (Bill_Buttlicker's) = Jalen McMillan (WR) #40",
-        165.3
+        176.5
        ]
       ]
      ]
@@ -5625,11 +5661,11 @@
      ],
      [
       "ChuckJ10",
-      755.2,
+      778.2,
       [
        [
         "Travis Kelce (TE)",
-        755.2
+        778.2
        ]
       ]
      ]
@@ -5643,7 +5679,7 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      578.1,
+      602.7,
       [
        [
         "Skyy Moore (WR)",
@@ -5651,17 +5687,17 @@
        ],
        [
         "2023 R1 (RedDevil904's) = Quentin Johnston (WR) #6",
-        496.4
+        521.0
        ]
       ]
      ],
      [
       "TotesMagoat",
-      712.2,
+      721.8,
       [
        [
         "Garrett Wilson (WR)",
-        712.2
+        721.8
        ]
       ]
      ]
@@ -5675,15 +5711,15 @@
     "sides": [
      [
       "superdog91",
-      823.8,
+      834.4,
       [
        [
         "2024 R3 (TotesMagoat's) = Ray Davis (RB) #35",
-        194.9
+        195.5
        ],
        [
         "2023 R1 (NixInTheStix's) = Jordan Addison (WR) #5",
-        628.9
+        638.9
        ]
       ]
      ],
@@ -5711,7 +5747,7 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      1482.6,
+      1492.6,
       [
        [
         "George Pickens (WR)",
@@ -5719,13 +5755,13 @@
        ],
        [
         "2023 R1 (NixInTheStix's) = Jordan Addison (WR) #5",
-        628.9
+        638.9
        ]
       ]
      ],
      [
       "superdog91",
-      623.2,
+      631.0,
       [
        [
         "2023 R3 (RedDevil904's) = Luke Musgrave (TE) #30",
@@ -5733,7 +5769,7 @@
        ],
        [
         "2023 R1 (RobMeyers's) = Dalton Kincaid (TE) #4",
-        487.3
+        495.1
        ],
        [
         "$700 FAAB",
@@ -5751,25 +5787,25 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      487.3,
+      495.1,
       [
        [
         "2023 R1 (RobMeyers's) = Dalton Kincaid (TE) #4",
-        487.3
+        495.1
        ]
       ]
      ],
      [
       "RobMeyers",
-      719.1,
+      744.2,
       [
        [
         "2023 R1 (RedDevil904's) = Quentin Johnston (WR) #6",
-        496.4
+        521.0
        ],
        [
         "2023 R2 (ChuckJ10's) = Tank Bigsby (RB) #16",
-        222.7
+        223.2
        ]
       ]
      ]
@@ -5783,7 +5819,7 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      1706.1,
+      1712.4,
       [
        [
         "2023 R1 (ChuckJ10's) = De'Von Achane (RB) #9",
@@ -5791,21 +5827,21 @@
        ],
        [
         "2023 R2 (ChuckJ10's) = Tank Bigsby (RB) #16",
-        222.7
+        223.2
        ],
        [
         "2023 R2 (superdog91's) = Sam LaPorta (TE) #14",
-        645.4
+        651.2
        ]
       ]
      ],
      [
       "RedDevil904",
-      1057.9,
+      1100.0,
       [
        [
         "2023 R1 (G8rDuc's) = Jaxon Smith-Njigba (WR) #3",
-        1057.9
+        1100.0
        ]
       ]
      ]
@@ -5819,11 +5855,11 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      549.6,
+      562.6,
       [
        [
         "Juwan Johnson (TE)",
-        485.5
+        498.5
        ],
        [
         "2024 R2 (ChuckJ10's) = MarShawn Lloyd (RB) #18",
@@ -5855,15 +5891,15 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      546.4,
+      570.0,
       [
        [
         "2024 R2 (G8rDuc's) = Adonai Mitchell (WR) #22",
-        219.6
+        226.7
        ],
        [
         "2025 R3 (TotesMagoat's) = Harold Fannin Jr. (TE) #36",
-        326.8
+        343.3
        ]
       ]
      ],
@@ -5905,11 +5941,11 @@
      ],
      [
       "RedDevil904",
-      836.5,
+      855.3,
       [
        [
         "2023 R2 (Marco_Polo's) = Zay Flowers (WR) #17",
-        836.5
+        855.3
        ]
       ]
      ]
@@ -5923,17 +5959,17 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      1212.9,
+      1227.9,
       [
        [
         "Ja'Marr Chase (WR)",
-        1212.9
+        1227.9
        ]
       ]
      ],
      [
       "Scubastanky",
-      1555.7,
+      1573.7,
       [
        [
         "Alexander Mattison (RB)",
@@ -5945,7 +5981,7 @@
        ],
        [
         "2024 R1 (Bill_Buttlicker's) = Ladd McConkey (WR) #9",
-        517.1
+        535.1
        ],
        [
         "2024 R1 (RedDevil904's) = Xavier Worthy (WR) #6",
@@ -5963,21 +5999,21 @@
     "sides": [
      [
       "superdog91",
-      287.1,
+      292.8,
       [
        [
         "2023 R2 (TotesMagoat's) = Michael Mayer (TE) #13",
-        287.1
+        292.8
        ]
       ]
      ],
      [
       "TotesMagoat",
-      1112.1,
+      1126.4,
       [
        [
         "2023 R2 (Bill_Buttlicker's) = C.J. Stroud (QB) #15",
-        976.2
+        990.5
        ],
        [
         "2023 R3 (RedDevil904's) = Luke Musgrave (TE) #30",
@@ -6031,11 +6067,11 @@
     "sides": [
      [
       "superdog91",
-      459.4,
+      468.1,
       [
        [
         "2023 R5 (Bill_Buttlicker's) = Tucker Kraft (TE) #58",
-        459.4
+        468.1
        ]
       ]
      ],
@@ -6073,11 +6109,11 @@
      ],
      [
       "RedDevil904",
-      459.4,
+      468.1,
       [
        [
         "2023 R5 (Bill_Buttlicker's) = Tucker Kraft (TE) #58",
-        459.4
+        468.1
        ]
       ]
      ]
@@ -6119,29 +6155,29 @@
     "sides": [
      [
       "superdog91",
-      1028.7,
+      1071.5,
       [
        [
         "2024 R1 (ChuckJ10's) = Jonathon Brooks (RB) #7",
-        19.6
+        34.5
        ],
        [
         "2024 R3 (ChuckJ10's) = Bucky Irving (RB) #31",
-        611.5
+        621.3
        ],
        [
         "2025 R1 (ChuckJ10's) = Tetairoa McMillan (WR) #8",
-        397.6
+        415.7
        ]
       ]
      ],
      [
       "ChuckJ10",
-      829.4,
+      838.0,
       [
        [
         "Breece Hall (RB)",
-        829.4
+        838.0
        ]
       ]
      ]
@@ -6155,11 +6191,11 @@
     "sides": [
      [
       "RobMeyers",
-      634.9,
+      644.6,
       [
        [
         "Aaron Jones Sr. (RB)",
-        632.7
+        642.4
        ],
        [
         "2024 R3 (Bill_Buttlicker's) = Javon Baker (WR) #33",
@@ -6169,15 +6205,15 @@
      ],
      [
       "ChuckJ10",
-      1056.3,
+      1092.5,
       [
        [
         "Drake London (WR)",
-        835.2
+        861.8
        ],
        [
         "2024 R5 (RobMeyers's) = Jalen Tolbert (WR) #52",
-        221.1
+        230.7
        ]
       ]
      ]
@@ -6201,11 +6237,11 @@
      ],
      [
       "superdog91",
-      694.0,
+      723.4,
       [
        [
         "2024 R5 (Bill_Buttlicker's) = Sam Darnold (QB) #57",
-        694.0
+        723.4
        ]
       ]
      ]
@@ -6219,11 +6255,11 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      907.5,
+      913.6,
       [
        [
         "Saquon Barkley (RB)",
-        907.5
+        913.6
        ]
       ]
      ],
@@ -6291,21 +6327,21 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      540.9,
+      548.1,
       [
        [
         "Cooper Kupp (WR)",
-        540.9
+        548.1
        ]
       ]
      ],
      [
       "TotesMagoat",
-      444.9,
+      455.2,
       [
        [
         "2024 R1 (G8rDuc's) = Rome Odunze (WR) #3",
-        444.9
+        455.2
        ]
       ]
      ]
@@ -6333,11 +6369,11 @@
      ],
      [
       "ChuckJ10",
-      1154.5,
+      1167.9,
       [
        [
         "Geno Smith (QB)",
-        880.5
+        893.9
        ],
        [
         "2025 R3 (BertDirty's) = Jaxson Dart (QB) #25",
@@ -6393,11 +6429,11 @@
      ],
      [
       "superdog91",
-      38.6,
+      50.2,
       [
        [
         "2026 R1 (G8rDuc's) = Jordyn Tyson (WR) #4",
-        38.6
+        50.2
        ]
       ]
      ]
@@ -6439,11 +6475,11 @@
     "sides": [
      [
       "G8rDuc",
-      270.3,
+      278.1,
       [
        [
         "Tutu Atwell (WR)",
-        208.9
+        216.7
        ],
        [
         "2024 R4 (superdog91's) = Cade Stover (TE) #37",
@@ -6471,7 +6507,7 @@
     "sides": [
      [
       "Marco_Polo",
-      788.2,
+      802.9,
       [
        [
         "Gus Edwards (RB)",
@@ -6479,17 +6515,17 @@
        ],
        [
         "2024 R1 (MakeItRains's) = Jayden Daniels (QB) #10",
-        645.6
+        660.3
        ]
       ]
      ],
      [
       "MakeItRains",
-      292.1,
+      301.9,
       [
        [
         "Austin Ekeler (RB)",
-        292.1
+        301.9
        ]
       ]
      ]
@@ -6503,25 +6539,25 @@
     "sides": [
      [
       "Marco_Polo",
-      904.7,
+      928.6,
       [
        [
         "Brock Purdy (QB)",
-        839.7
+        859.2
        ],
        [
         "2026 R1 (superdog91's) = Kenyon Sadiq (TE) #9",
-        65.0
+        69.4
        ]
       ]
      ],
      [
       "superdog91",
-      1180.6,
+      1216.7,
       [
        [
         "Josh Allen (QB)",
-        1180.6
+        1216.7
        ]
       ]
      ]
@@ -6535,25 +6571,25 @@
     "sides": [
      [
       "TotesMagoat",
-      588.7,
+      597.2,
       [
        [
         "2024 R1 (RobMeyers's) = Brock Bowers (TE) #4",
-        588.7
+        597.2
        ]
       ]
      ],
      [
       "RobMeyers",
-      991.8,
+      1018.0,
       [
        [
         "2024 R3 (G8rDuc's) = Braelon Allen (RB) #27",
-        228.9
+        237.2
        ],
        [
         "2024 R1 (JeremyVaughn20's) = Caleb Williams (QB) #5",
-        762.9
+        780.8
        ]
       ]
      ]
@@ -6567,11 +6603,11 @@
     "sides": [
      [
       "G8rDuc",
-      644.3,
+      657.7,
       [
        [
         "Geno Smith (QB)",
-        644.3
+        657.7
        ]
       ]
      ],
@@ -6599,11 +6635,11 @@
     "sides": [
      [
       "G8rDuc",
-      252.0,
+      265.1,
       [
        [
         "2024 R2 (TotesMagoat's) = J.J. McCarthy (QB) #14",
-        234.3
+        247.4
        ],
        [
         "2024 R5 (TotesMagoat's) = Ainias Smith (WR) #59",
@@ -6617,7 +6653,7 @@
      ],
      [
       "TotesMagoat",
-      195.6,
+      208.0,
       [
        [
         "2026 R2 (G8rDuc's) = Antonio Williams (WR) #16",
@@ -6625,7 +6661,7 @@
        ],
        [
         "2026 R5 (G8rDuc's) = Caleb Douglas (WR) #52",
-        94.6
+        107.0
        ]
       ]
      ]
@@ -6639,15 +6675,15 @@
     "sides": [
      [
       "JeremyVaughn20",
-      772.3,
+      785.7,
       [
        [
         "2024 R4 (Bill_Buttlicker's) = Jalen McMillan (WR) #40",
-        165.3
+        176.5
        ],
        [
         "2024 R4 (RedDevil904's) = Tyrone Tracy Jr. (RB) #43",
-        375
+        377.2
        ],
        [
         "2024 R5 (RedDevil904's) = Johnny Wilson (WR) #54",
@@ -6693,7 +6729,7 @@
      ],
      [
       "TroyMcCoy",
-      881.1,
+      899.3,
       [
        [
         "2024 R2 (Marco_Polo's) = Ben Sinnott (TE) #23",
@@ -6701,7 +6737,7 @@
        ],
        [
         "2024 R3 (Marco_Polo's) = Bo Nix (QB) #26",
-        818.2
+        836.4
        ]
       ]
      ]
@@ -6715,7 +6751,7 @@
     "sides": [
      [
       "G8rDuc",
-      321.7,
+      336.0,
       [
        [
         "2025 R4 (RedDevil904's) = Chimere Dike (WR) #46",
@@ -6723,7 +6759,7 @@
        ],
        [
         "2025 R5 (RedDevil904's) = Gunnar Helm (TE) #51",
-        143.9
+        158.2
        ]
       ]
      ],
@@ -6747,7 +6783,7 @@
     "sides": [
      [
       "superdog91",
-      137.3,
+      138.1,
       [
        [
         "2024 R5 (Marco_Polo's) = Jared Wiley (TE) #50",
@@ -6755,17 +6791,17 @@
        ],
        [
         "2024 R3 (superdog91's) = Audric Estime (RB) #36",
-        134.2
+        135.0
        ]
       ]
      ],
      [
       "RedDevil904",
-      194.9,
+      195.5,
       [
        [
         "2024 R3 (TotesMagoat's) = Ray Davis (RB) #35",
-        194.9
+        195.5
        ]
       ]
      ]
@@ -6807,11 +6843,11 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      694.0,
+      723.4,
       [
        [
         "Sam Darnold (QB)",
-        694.0
+        723.4
        ]
       ]
      ],
@@ -6839,11 +6875,11 @@
     "sides": [
      [
       "G8rDuc",
-      465.4,
+      482.9,
       [
        [
         "Elijah Moore (WR)",
-        163.9
+        163.5
        ],
        [
         "Isaiah Davis (RB)",
@@ -6851,7 +6887,7 @@
        ],
        [
         "2025 R3 (G8rDuc's) = Pat Bryant (WR) #29",
-        168.2
+        186.1
        ]
       ]
      ],
@@ -6875,25 +6911,25 @@
     "sides": [
      [
       "TotesMagoat",
-      910.1,
+      952.2,
       [
        [
         "Jaxon Smith-Njigba (WR)",
-        910.1
+        952.2
        ]
       ]
      ],
      [
       "RedDevil904",
-      725.5,
+      743.1,
       [
        [
         "Jerry Jeudy (WR)",
-        442.0
+        445.5
        ],
        [
         "2025 R1 (TotesMagoat's) = Luther Burden III (WR) #12",
-        283.5
+        297.6
        ]
       ]
      ]
@@ -6907,11 +6943,11 @@
     "sides": [
      [
       "Marco_Polo",
-      327.2,
+      337.9,
       [
        [
         "J.K. Dobbins (RB)",
-        327.2
+        337.9
        ],
        [
         "$15 FAAB",
@@ -6921,11 +6957,11 @@
      ],
      [
       "TroyMcCoy",
-      65.0,
+      69.4,
       [
        [
         "2026 R1 (superdog91's) = Kenyon Sadiq (TE) #9",
-        65.0
+        69.4
        ],
        [
         "$7 FAAB",
@@ -6971,15 +7007,15 @@
     "sides": [
      [
       "MakeItRains",
-      323.1,
+      326.9,
       [
        [
         "Michael Pittman Jr. (WR)",
-        314.5
+        316.2
        ],
        [
         "2026 R3 (TotesMagoat's) = Max Klare (TE) #36",
-        8.6
+        10.7
        ]
       ]
      ],
@@ -7003,21 +7039,21 @@
     "sides": [
      [
       "TotesMagoat",
-      129.3,
+      140.2,
       [
        [
         "2026 R1 (BertDirty's) = Jonah Coleman (RB) #11",
-        129.3
+        140.2
        ]
       ]
      ],
      [
       "BertDirty",
-      546.9,
+      563.5,
       [
        [
         "Emanuel Wilson (RB)",
-        225.5
+        232.7
        ],
        [
         "Ricky Pearsall (WR)",
@@ -7025,7 +7061,7 @@
        ],
        [
         "2025 R3 (RedDevil904's) = Mason Taylor (TE) #27",
-        154.1
+        163.5
        ]
       ]
      ]
@@ -7053,11 +7089,11 @@
      ],
      [
       "JeremyVaughn20",
-      357.9,
+      360.7,
       [
        [
         "Mike Evans (WR)",
-        357.9
+        360.7
        ]
       ]
      ]
@@ -7071,7 +7107,7 @@
     "sides": [
      [
       "G8rDuc",
-      285.8,
+      302.0,
       [
        [
         "Will Levis (QB)",
@@ -7079,7 +7115,7 @@
        ],
        [
         "2025 R5 (superdog91's) = Kyle Monangai (RB) #59",
-        231.5
+        247.7
        ],
        [
         "2026 R3 (superdog91's) = Jam Miller (RB) #33",
@@ -7117,11 +7153,11 @@
      ],
      [
       "ChuckJ10",
-      168.2,
+      186.1,
       [
        [
         "2025 R3 (G8rDuc's) = Pat Bryant (WR) #29",
-        168.2
+        186.1
        ]
       ]
      ]
@@ -7145,7 +7181,7 @@
      ],
      [
       "bucaneer50",
-      39.7,
+      44.9,
       [
        [
         "Gus Edwards (RB)",
@@ -7157,7 +7193,7 @@
        ],
        [
         "2026 R3 (Marco_Polo's) = Zachariah Branch (WR) #25",
-        19.4
+        24.6
        ]
       ]
      ]
@@ -7171,11 +7207,11 @@
     "sides": [
      [
       "Marco_Polo",
-      613.1,
+      640.2,
       [
        [
         "Khalil Shakir (WR)",
-        291.7
+        313.0
        ],
        [
         "2025 R3 (BertDirty's) = Jaxson Dart (QB) #25",
@@ -7183,7 +7219,7 @@
        ],
        [
         "2026 R3 (ChuckJ10's) = Mike Washington Jr. (RB) #34",
-        47.4
+        53.2
        ]
       ]
      ],
@@ -7211,7 +7247,7 @@
     "sides": [
      [
       "G8rDuc",
-      530.3,
+      541.3,
       [
        [
         "DeVonta Smith (WR)",
@@ -7219,7 +7255,7 @@
        ],
        [
         "Jordan Mason (RB)",
-        191.4
+        202.4
        ]
       ]
      ],
@@ -7243,7 +7279,7 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      34.2,
+      40.1,
       [
        [
         "AJ Dillon (RB)",
@@ -7251,7 +7287,7 @@
        ],
        [
         "Khalil Herbert (RB)",
-        18.5
+        24.4
        ]
       ]
      ],
@@ -7275,7 +7311,7 @@
     "sides": [
      [
       "RedDevil904",
-      490.0,
+      502.5,
       [
        [
         "Tyreek Hill (WR)",
@@ -7283,7 +7319,7 @@
        ],
        [
         "2025 R1 (BertDirty's) = Ashton Jeanty (RB) #1",
-        436.5
+        449.0
        ],
        [
         "2026 R3 (BertDirty's) = J'Mari Taylor (RB) #35",
@@ -7293,11 +7329,11 @@
      ],
      [
       "BertDirty",
-      704.1,
+      737.0,
       [
        [
         "Zay Flowers (WR)",
-        420.6
+        439.4
        ],
        [
         "2027 R1 (RedDevil904's) (not drafted yet)",
@@ -7305,7 +7341,7 @@
        ],
        [
         "2025 R1 (TotesMagoat's) = Luther Burden III (WR) #12",
-        283.5
+        297.6
        ]
       ]
      ]
@@ -7347,11 +7383,11 @@
     "sides": [
      [
       "superdog91",
-      353.8,
+      374.2,
       [
        [
         "Keon Coleman (WR)",
-        179.6
+        182.1
        ],
        [
         "2025 R4 (ChuckJ10's) = Jordan James (RB) #41",
@@ -7359,7 +7395,7 @@
        ],
        [
         "2025 R3 (G8rDuc's) = Pat Bryant (WR) #29",
-        168.2
+        186.1
        ]
       ]
      ],
@@ -7383,11 +7419,11 @@
     "sides": [
      [
       "bucaneer50",
-      291.6,
+      306.7,
       [
        [
         "2025 R1 (G8rDuc's) = RJ Harvey (RB) #5",
-        291.6
+        306.7
        ],
        [
         "2026 R2 (TotesMagoat's) = Skyler Bell (WR) #24",
@@ -7419,7 +7455,7 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      392.0,
+      413.5,
       [
        [
         "2026 R3 (G8rDuc's) = Adam Randall (RB) #28",
@@ -7427,17 +7463,17 @@
        ],
        [
         "2025 R2 (superdog91's) = Cam Ward (QB) #14",
-        392.0
+        413.5
        ]
       ]
      ],
      [
       "TotesMagoat",
-      202.9,
+      219.0,
       [
        [
         "2025 R2 (Bill_Buttlicker's) = Dylan Sampson (RB) #16",
-        142.9
+        159.0
        ],
        [
         "2025 R2 (RedDevil904's) = Devin Neal (RB) #22",
@@ -7455,7 +7491,7 @@
     "sides": [
      [
       "BeatULikeABoss",
-      89.2,
+      100.3,
       [
        [
         "Russell Wilson (QB)",
@@ -7463,17 +7499,17 @@
        ],
        [
         "2026 R3 (RedDevil904's) = Kevin Coleman Jr. (WR) #29",
-        36.4
+        47.5
        ]
       ]
      ],
      [
       "RedDevil904",
-      573.9,
+      582.1,
       [
        [
         "Trevor Lawrence (QB)",
-        573.9
+        582.1
        ]
       ]
      ]
@@ -7487,11 +7523,11 @@
     "sides": [
      [
       "Bill_Buttlicker",
-      244.4,
+      258.3,
       [
        [
         "2025 R2 (bucaneer50's) = Bhayshul Tuten (RB) #19",
-        244.4
+        258.3
        ]
       ]
      ],
@@ -7519,7 +7555,7 @@
     "sides": [
      [
       "bucaneer50",
-      238.4,
+      244.6,
       [
        [
         "2025 R4 (Bill_Buttlicker's) = Will Howard (QB) #40",
@@ -7527,13 +7563,13 @@
        ],
        [
         "2025 R2 (TotesMagoat's) = Cam Skattebo (RB) #13",
-        238.4
+        244.6
        ]
       ]
      ],
      [
       "TotesMagoat",
-      264.7,
+      278.6,
       [
        [
         "2025 R2 (Marco_Polo's) = Jaydon Blue (RB) #21",
@@ -7541,7 +7577,7 @@
        ],
        [
         "2025 R2 (bucaneer50's) = Bhayshul Tuten (RB) #19",
-        244.4
+        258.3
        ]
       ]
      ]
@@ -7569,11 +7605,11 @@
      ],
      [
       "RedDevil904",
-      308.6,
+      317.5,
       [
        [
         "2025 R1 (Bill_Buttlicker's) = Emeka Egbuka (WR) #9",
-        308.6
+        317.5
        ]
       ]
      ]
@@ -7587,29 +7623,29 @@
     "sides": [
      [
       "MakeItRains",
-      436.5,
+      449.0,
       [
        [
         "2025 R1 (BertDirty's) = Ashton Jeanty (RB) #1",
-        436.5
+        449.0
        ]
       ]
      ],
      [
       "RedDevil904",
-      851.7,
+      914.1,
       [
        [
         "James Cook III (RB)",
-        523.3
+        550.0
        ],
        [
         "2025 R1 (MakeItRains's) = Matthew Golden (WR) #10",
-        276.4
+        301.8
        ],
        [
         "2026 R1 (MakeItRains's) = Fernando Mendoza (QB) #8",
-        52.0
+        62.3
        ]
       ]
      ]
@@ -7693,11 +7729,11 @@
      ],
      [
       "BertDirty",
-      212.0,
+      214.8,
       [
        [
         "Mike Evans (WR)",
-        212.0
+        214.8
        ],
        [
         "2026 R5 (BeatULikeABoss's) = Riley Leonard (QB) #50",
@@ -7715,7 +7751,7 @@
     "sides": [
      [
       "superdog91",
-      75.3,
+      78.7,
       [
        [
         "Luke Musgrave (TE)",
@@ -7723,17 +7759,17 @@
        ],
        [
         "2026 R5 (TotesMagoat's) = Jack Endries (TE) #60",
-        26.1
+        29.5
        ]
       ]
      ],
      [
       "TotesMagoat",
-      307.9,
+      313.8,
       [
        [
         "Keenan Allen (WR)",
-        307.9
+        313.8
        ]
       ]
      ]
@@ -7793,11 +7829,11 @@
      ],
      [
       "BeatULikeABoss",
-      479.4,
+      508.7,
       [
        [
         "Jordan Love (QB)",
-        479.4
+        508.7
        ]
       ]
      ]
@@ -7811,11 +7847,11 @@
     "sides": [
      [
       "BeatULikeABoss",
-      351.6,
+      359.1,
       [
        [
         "Rhamondre Stevenson (RB)",
-        351.6
+        359.1
        ]
       ]
      ],
@@ -7839,11 +7875,11 @@
     "sides": [
      [
       "Marco_Polo",
-      52.2,
+      62.0,
       [
        [
         "Austin Ekeler (RB)",
-        52.2
+        62.0
        ]
       ]
      ],
@@ -7877,11 +7913,11 @@
      ],
      [
       "G8rDuc",
-      348.8,
+      378.2,
       [
        [
         "Sam Darnold (QB)",
-        348.8
+        378.2
        ]
       ]
      ]
@@ -7895,7 +7931,7 @@
     "sides": [
      [
       "superdog91",
-      272.3,
+      282.6,
       [
        [
         "Michael Penix Jr. (QB)",
@@ -7907,7 +7943,7 @@
        ],
        [
         "2026 R1 (MakeItRains's) = Fernando Mendoza (QB) #8",
-        52.0
+        62.3
        ]
       ]
      ],
@@ -7931,11 +7967,11 @@
     "sides": [
      [
       "MakeItRains",
-      134.3,
+      143.7,
       [
        [
         "Romeo Doubs (WR)",
-        113.5
+        122.9
        ],
        [
         "2026 R4 (ChuckJ10's) = Bryce Lance (WR) #46",
@@ -7945,11 +7981,11 @@
      ],
      [
       "ChuckJ10",
-      104.6,
+      106.1,
       [
        [
         "Alvin Kamara (RB)",
-        104.6
+        106.1
        ]
       ]
      ]
@@ -8478,75 +8514,75 @@
   ]
  },
  "picks": {
-  "sub": "This week's three shows · Week 14 · updated Monday",
+  "sub": "Playoff round one · Week 15 · updated Tuesday",
   "items": [
    {
     "type": "Matchup of the Week",
     "tag": "Tonight's Headliners",
-    "a": "Mean Machine",
+    "a": "Picken Weiners",
     "b": "Hurts So Good",
-    "fav": "Mean Machine",
-    "line": "-4.7",
-    "proj": "110.6–105.9",
-    "prob": 71,
-    "note": "Mean Machine leads by 16.24 with Brenton Strange left. Hurts So Good has DK Metcalf and Jakobi Meyers tonight and started the Las Vegas Raiders D/ST (1.00) with the Los Angeles Chargers D/ST (15.00) on the bench in the game those two played against each other.",
-    "live": "101.78 to 85.54 after Sunday",
-    "when": "Week 14 · Monday, Dec 14 · Last call 8:15 PM",
+    "fav": "Picken Weiners",
+    "line": "-8.1",
+    "proj": "131.2–123.0",
+    "prob": 60,
+    "note": "The commissioner against the team that just crawled out of the play-in. Hurts So Good has averaged 133.46 over the last four weeks, Picken Weiners 123.46, and Bill_Buttlicker's quarterback plays Monday night on a sore hamstring with both backups locked by Sunday.",
+    "live": "",
+    "when": "Week 15 · Sunday, Dec 20 · Doors at 1 PM · Last call Monday 8:15 PM",
     "last": {
-     "w": 13,
-     "a": "I Believe in Love",
-     "sa": "90.12",
+     "w": 14,
+     "a": "Hurts So Good",
+     "sa": "122.44",
      "b": "Mean Machine",
-     "sb": "77.84",
-     "t": "I Believe in Love was a 9.5-point favorite and won by 12.28. Covered."
+     "sb": "101.78",
+     "t": "Mean Machine was a 4.7-point favorite and lost by 20.66 when Jakobi Meyers and DK Metcalf scored 36.90 on Monday night. Favorite lost."
     }
    },
    {
     "type": "Shit Show of the Week",
     "tag": "Amateur Night on the Main Stage",
-    "a": "Trevor Have I Ever",
+    "a": "I Believe in Love",
     "b": "Prepetente is the GOAT!",
-    "fav": "Trevor Have I Ever",
-    "line": "-38.9",
-    "proj": "151.2–112.3",
-    "prob": 99,
-    "note": "Chuba Hubbard scored 39.50 and RedDevil904 finally swapped the Arizona Cardinals D/ST for the Jacksonville Jaguars D/ST. Trevor Have I Ever has four starters left tonight; Prepetente is the GOAT! has J.K. Dobbins, who has 0.00 in each of the last four weeks, and the Indianapolis Colts D/ST's 19.00 on the bench.",
-    "live": "112.70 to 105.38 after Sunday",
-    "when": "Week 14 · Monday, Dec 14 · Last call 8:15 PM",
+    "fav": "I Believe in Love",
+    "line": "-14.8",
+    "proj": "115.9–101.1",
+    "prob": 68,
+    "note": "Consolation bracket, lowest projected total of the week at 217.0. Buccaneer51 has five quarterbacks and no playoff game. Marco_Polo started the Chicago Bears D/ST for 3.00 last week with the Indianapolis Colts D/ST scoring 19.00 on his bench.",
+    "live": "",
+    "when": "Week 15 · Sunday, Dec 20 · Doors at 1 PM",
     "last": {
-     "w": 13,
+     "w": 14,
      "a": "Trevor Have I Ever",
-     "sa": "98.56",
-     "b": "Young Love Hunters",
-     "sb": "92.06",
-     "t": "Trevor Have I Ever was a 48.6-point favorite and won by 6.50. Didn't cover."
+     "sa": "138.20",
+     "b": "Prepetente is the GOAT!",
+     "sb": "116.08",
+     "t": "Trevor Have I Ever was a 38.9-point favorite and won by 22.12. Didn't cover."
     }
    },
    {
     "type": "Blowout of the Week",
     "tag": "One Night Only: A Massacre",
-    "a": "Picken Weiners",
-    "b": "Young Love Hunters",
-    "fav": "Picken Weiners",
-    "line": "-70.8",
-    "proj": "130.1–59.3",
-    "prob": 99,
-    "note": "Picken Weiners won by 29.54 as a 70.8-point favorite. Didn't cover. Jordan Love scored 29.28 and Ted Hurst III 25.50, and Bill_Buttlicker left Jacoby Brissett (23.52) and Cam Ward (22.54) on the bench behind Patrick Mahomes' 13.92.",
-    "live": "Final: 120.02 to 90.48",
-    "when": "Week 14 · Sunday, Dec 13 · Final",
+    "a": "Ceedees ships coming! 🏆",
+    "b": "Trevor Have I Ever",
+    "fav": "Ceedees ships coming! 🏆",
+    "line": "-29.6",
+    "proj": "156.2–126.5",
+    "prob": 83,
+    "note": "Ceedees ships coming! 🏆 has won four straight and scored 162.78 last week with Dak Prescott on bye. Trevor Have I Ever's quarterback is in the concussion protocol, and RedDevil904's first playoff trip in eight seasons opens against the second-highest-scoring team in the league.",
+    "live": "",
+    "when": "Week 15 · Sunday, Dec 20 · Doors at 1 PM",
     "last": {
-     "w": 13,
-     "a": "Lemon Squeezy",
-     "sa": "163.12",
-     "b": "Chubb So Big I Waddle",
-     "sb": "112.36",
-     "t": "Lemon Squeezy was a 32.9-point favorite and won by 50.76, the biggest margin of Week 13. Covered."
+     "w": 14,
+     "a": "Picken Weiners",
+     "sa": "120.02",
+     "b": "Young Love Hunters",
+     "sb": "90.48",
+     "t": "Picken Weiners was a 70.8-point favorite and won by 29.54. Didn't cover."
     }
    }
   ]
  },
  "proj": {
-  "sub": "20,000 simulations of Monday night · updated Monday",
+  "sub": "Regular season final · title odds from 50,000 bracket simulations · updated Tuesday",
   "rows": [
    {
     "team": "Lemon Squeezy",
@@ -8589,18 +8625,10 @@
     "seed": 5.0
    },
    {
-    "team": "Mean Machine",
-    "own": "BertDirty",
-    "wins": 6.7,
-    "odds": 70.7,
-    "bye": 0.0,
-    "seed": 6.0
-   },
-   {
     "team": "Hurts So Good",
     "own": "MakeItRains",
-    "wins": 6.3,
-    "odds": 29.3,
+    "wins": 7.0,
+    "odds": 100.0,
     "bye": 0.0,
     "seed": 6.0
    },
@@ -8608,6 +8636,14 @@
     "team": "I Believe in Love",
     "own": "Buccaneer51",
     "wins": 7.0,
+    "odds": 0.0,
+    "bye": 0.0,
+    "seed": "—"
+   },
+   {
+    "team": "Mean Machine",
+    "own": "BertDirty",
+    "wins": 6.0,
     "odds": 0.0,
     "bye": 0.0,
     "seed": "—"
@@ -8645,7 +8681,7 @@
     "seed": "—"
    }
   ],
-  "out": "I Believe in Love, Prepetente is the GOAT!, Hanging with Hernandez, Chubb So Big I Waddle and Young Love Hunters: 0%. I Believe in Love finished 7-7 and gets in only if Mean Machine and Hurts So Good tie exactly, which rounds to 0.0%. Seeds 1 through 5 are locked: Lemon Squeezy, 50 Shades of Rae, Picken Weiners, Ceedees ships coming! 🏆, Trevor Have I Ever. Sunday's points are final; each starter still to play Monday night is drawn from his own 2026 average and spread. Real Sleeper schedule; top six by wins, then points for."
+  "out": "I Believe in Love, Mean Machine, Prepetente is the GOAT!, Hanging with Hernandez, Chubb So Big I Waddle and Young Love Hunters: 0%, eliminated. The regular season is over and every seed is final. Title odds from 50,000 runs of the real Sleeper bracket, each team's weekly score drawn from its own 2026 average and spread (Week 15 nudged for Trevor Lawrence and Jahmyr Gibbs): Lemon Squeezy 50.4%, 50 Shades of Rae 28.4%, Ceedees ships coming! 🏆 15.9%, Picken Weiners 3.2%, Hurts So Good 1.3%, Trevor Have I Ever 0.8%."
  },
  "rip": {
   "title": "R.I.P.",
