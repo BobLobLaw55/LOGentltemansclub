@@ -1,5 +1,5 @@
 {
- "updated": "Thursday, Dec 17, 2026 · 7:00 AM ET",
+ "updated": "Friday, Dec 18, 2026 · 7:00 AM ET",
  "week": 15,
  "ticker": [
   [
@@ -41,55 +41,83 @@
  ],
  "wire": [
   {
-   "h": "Pickens back in the lineup",
-   "t": "Bill_Buttlicker moved George Pickens back into the Picken Weiners lineup for round one and sent Jordan Addison to the bench. Pickens has 189.6 points this season, Addison 73.0. Sleeper now projects Picken Weiners ahead of Hurts So Good, 134.8 to 129.8.",
+   "h": "Kittle 13.8, Deebo 9.5",
+   "t": "Thursday night's opening act went to the commissioner. George Kittle caught a touchdown and scored 13.80 for Picken Weiners; Deebo Samuel Sr. played through his shoulder and scored 9.50 for Hurts So Good. Picken Weiners leads round one 13.80 to 9.50 with nine starters each still to play.",
    "src": "League matchups",
    "url": "https://sleeper.com/leagues/1313296545755435008"
   },
   {
-   "h": "Lawrence sits out Wednesday",
-   "t": "Trevor Lawrence (concussion) did not practice Wednesday. Liam Coen said he's 'getting better each day.' Quinn Ewers starts at Houston on Sunday if Lawrence isn't cleared. RedDevil904 has Kirk Cousins starting for Trevor Have I Ever.",
+   "h": "Purdy throws three in LA",
+   "t": "San Francisco beat the Chargers 31-21. Brock Purdy went 24 of 33 for 327 yards, three touchdowns and an interception, and Christian McCaffrey had 152 scrimmage yards and a 50-yard touchdown catch. Mike Evans had five catches for 106 yards before leaving with a left Achilles injury.",
+   "src": "Field Level Media",
+   "url": "https://fieldlevelmedia.com/nfl/brock-purdy-49ers-overpower-chargers-for-seventh-consecutive-win/"
+  },
+  {
+   "h": "Goedert out Saturday",
+   "t": "Philadelphia ruled Dallas Goedert (shoulder) out for Saturday's 5 PM game against Seattle, his third straight missed game. RedDevil904 has him starting at tight end for Trevor Have I Ever. The lineup locks at kickoff; Nate Boerkircher is the only active tight end on the Trevor Have I Ever bench.",
+   "src": "Philadelphia Eagles",
+   "url": "https://www.philadelphiaeagles.com/news/seahawks-vs-eagles-injury-report-2026-week-15"
+  },
+  {
+   "h": "Reid: no injuries to report",
+   "t": "Andy Reid had no injuries to report for Kansas City on Thursday and said everybody on the active roster would practice, Patrick Mahomes included. Sleeper has dropped the questionable tag. Mahomes starts Monday night against New England for Picken Weiners.",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/chiefs-reid-shares-huge-patrick-210056137.html"
+  },
+  {
+   "h": "Gibbs: 'good enough'",
+   "t": "Jahmyr Gibbs (ankle) was limited again Thursday but said he feels 90 to 95 percent, 'good enough' to play Sunday night at Minnesota. 'I really didn't feel it today.' He's starting at FLEX for Hurts So Good.",
+   "src": "NBC Sports / ProFootballTalk",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-limited-again-in-thursday-practice-says-ankle-feels-really-good"
+  },
+  {
+   "h": "Lawrence misses Thursday too",
+   "t": "Trevor Lawrence (concussion) missed practice again Thursday and would almost certainly need to practice Friday to have a shot at Sunday. Quinn Ewers starts at Houston if he can't. RedDevil904 already has Kirk Cousins in for Trevor Have I Ever.",
    "src": "CBS Sports",
-   "url": "https://www.cbssports.com/fantasy/football/news/jaguars-trevor-lawrence-officially-a-dnp-on-wednesday/"
+   "url": "https://www.cbssports.com/fantasy/football/news/jaguars-trevor-lawrence-absent-from-thursdays-practice/"
   },
   {
-   "h": "Gibbs limited: 'That's the plan'",
-   "t": "Jahmyr Gibbs (ankle) was limited in Detroit's Wednesday walkthrough. Asked about Sunday night at Minnesota, Dan Campbell said, 'That's the plan. Now, there again, I'm hopeful.' Gibbs is starting at FLEX for Hurts So Good.",
-   "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/lions-vikings-week-15-injury-211657278.html"
-  },
-  {
-   "h": "Deebo, Evans questionable tonight",
-   "t": "San Francisco listed Deebo Samuel Sr. (shoulder) and Mike Evans (Achilles) as questionable for Thursday night at the Chargers. Both were limited Tuesday and Wednesday. Samuel starts for Hurts So Good, Evans for Mean Machine. George Kittle has no designation.",
-   "src": "49ers.com",
-   "url": "https://www.49ers.com/news/lenoir-ruled-out-four-questionable-vs-chargers-practice-report-sfvslac"
-  },
-  {
-   "h": "Hockenson misses walkthrough",
-   "t": "T.J. Hockenson (chest/illness) did not practice Wednesday; Kevin O'Connell is hopeful he returns Thursday. He's starting at tight end for I Believe in Despair in the consolation bracket. Justin Jefferson was limited for rest.",
-   "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/lions-vikings-week-15-injury-211657278.html"
-  },
-  {
-   "h": "Love 'should be ready'",
-   "t": "Arizona will be 'smart' with Jeremiyah Love, but he should be ready Sunday against the Jets. He's still on injured reserve, with a decision due by Saturday's activation deadline. Buccaneer51 has him starting at FLEX for I Believe in Despair.",
-   "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/cardinals-reveal-smart-plan-rb-192735097.html"
-  },
-  {
-   "h": "Mahomes says he'll be ready",
-   "t": "Patrick Mahomes (hamstring) says he'll be 'ready to go' Monday night against New England, and Ian Rapoport reported he's expected to play. Kansas City's first practice report is Thursday. He's starting for Picken Weiners; Cam Ward and Jacoby Brissett play Sunday.",
+   "h": "Tuten limited, trending up",
+   "t": "Bhayshul Tuten (ankle/foot) was limited again Thursday. Rotoworld calls it a positive sign and expects him to be good to go at Houston. He's starting at FLEX for Picken Weiners.",
    "src": "NBC Sports",
-   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-14/mahomes-hamstring-expects-to-play-vs-patriots"
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-17/bhayshul-tuten-ankle-foot-limited-again-on-thu"
   },
   {
-   "h": "RedDevil904 cleans house",
-   "t": "Wednesday night RedDevil904 added the Washington Commanders D/ST and dropped the Arizona Cardinals D/ST, moved Tucker Kraft to IR and started Colby Parkinson at FLEX, and put Kirk Cousins in at quarterback for Trevor Lawrence.",
-   "src": "League transactions",
-   "url": "https://sleeper.com/leagues/1313296545755435008"
+   "h": "Love limited again",
+   "t": "Jeremiyah Love (ankle) was limited a second straight day and is still on injured reserve, expected to play Sunday against the Jets. Buccaneer51 has him at FLEX for I Believe in Despair, which trails Prepetente is the GOAT! 24.58 to 14.30 after Brock Purdy's Thursday.",
+   "src": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-17/jeremiyah-love-ankle-logs-second-limited-session"
   }
  ],
  "stories": [
+  {
+   "id": "fri1218",
+   "kicker": "Round One, Night One",
+   "by": "tre",
+   "title": "George Kittle draws first blood for Picken Weiners, Patrick Mahomes is off the injury report, and Trevor Have I Ever is starting a tight end the Eagles already ruled out",
+   "dek": "Picken Weiners leads Hurts So Good 13.80 to 9.50 after Thursday and is now an 8.5‑point favorite. Dallas Goedert is out Saturday and still in RedDevil904's lineup.",
+   "body": [
+    "Round one opened Thursday night in Los Angeles and the commissioner won the undercard. George Kittle caught a touchdown from Brock Purdy and scored 13.80 for Picken Weiners. Deebo Samuel Sr. played through the shoulder that had him questionable all week and scored 9.50 for Hurts So Good. San Francisco won 31-21. Picken Weiners leads 13.80 to 9.50 with nine starters a side to go.",
+    "Better news for Bill_Buttlicker came out of Kansas City. Andy Reid had no injuries to report Thursday and said everybody on the active roster would practice. Sleeper has dropped the questionable tag on Patrick Mahomes. The Monday-night problem this staff has been yelling about all week, a quarterback on a sore hamstring with Cam Ward and Jacoby Brissett locking Sunday, just got a lot smaller. Mahomes still has to outplay a guy who outscored him three weeks running. He just gets to try healthy.",
+    "Saturday is a big day for Picken Weiners: Saquon Barkley and the Seattle Seahawks D/ST meet head-on in Philadelphia at 5, and D'Andre Swift plays at Buffalo. Bhayshul Tuten was limited again Thursday with his ankle and foot but is trending toward playing at Houston on Sunday. We moved the line from 5.1 to 8.5. Picken Weiners projects 130.8 to 122.3 and is 61% to win. Jahmyr Gibbs, limited again, says his ankle is 90 to 95 percent and 'good enough.' If he plays like his 29.7 a game, this thing is a coin flip Sunday night.",
+    "Now RedDevil904. Wednesday this page gave him a standing ovation for fixing Trevor Lawrence, Tucker Kraft and his defense. Thursday the Eagles ruled Dallas Goedert out for Saturday with the shoulder that's cost him three straight games, and Goedert is sitting in the Trevor Have I Ever tight end slot. It's not a dumb move yet: Goedert was limited all week and the ruling came Thursday. It's a dumb move at 5:00 PM Saturday if he's still there. Nate Boerkircher, who started in Week 14, is the only active tight end on the bench, projected for 2.47. That's 2.47 more than Goedert.",
+    "We have Ceedees ships coming! 🏆 by 32.6 and 85% until RedDevil904 makes the swap. Lawrence missed practice again Thursday, so Kirk Cousins was the right call. Consolation bracket: Brock Purdy put up 24.58 for Prepetente is the GOAT!, which leads I Believe in Despair 24.58 to 14.30. Mike Evans scored 16.60 for Mean Machine before leaving with an Achilles injury.",
+    "We ran the bracket 50,000 more times with Thursday's points locked in. Lemon Squeezy 50.8%, 50 Shades of Rae 28.4%, Ceedees ships coming! 🏆 16.1%, Picken Weiners 3.0%, Hurts So Good 1.1%, Trevor Have I Ever 0.7%. Christian McCaffrey scored 29.20 and Justin Herbert 22.44 for Lemon Squeezy Thursday night, on a bye. TotesMagoat's guys don't even need a game to show off."
+   ]
+  },
+  {
+   "id": "fri1218b",
+   "kicker": "Advice",
+   "by": "dale",
+   "title": "Holden McGroin's Saturday Survival Guide: Four Lineup Moves Before the Eagles Kick Off, Ranked by How Wrong He Is",
+   "dek": "Two Saturday games, two playoff matchups with players in them, and one tight end who isn't playing. Holden has notes. The parentheses have corrections.",
+   "body": [
+    "1. RedDevil904, keep Dallas Goedert in. Tight ends heal fastest on Saturdays. (The Eagles ruled him out Thursday. He scores zero. Nate Boerkircher is on the bench and projects 2.47. Holden has been told 2.47 is more than zero by several people, including a calculator.)",
+    "2. Bill_Buttlicker, bench Patrick Mahomes for Cam Ward because Holden said so on Tuesday. (Andy Reid reported no injuries Thursday and Sleeper took the questionable tag off Mahomes. Sleeper projects Ward 18.36, Mahomes 17.47. Either one is fine. Holden is not fine, but that's a separate column.)",
+    "3. MakeItRains, start the Los Angeles Chargers D/ST, they scored 14 last night. (Last night is over. The Chargers D/ST scored 14.00 on the Hurts So Good bench, Thursday's game is locked, and the Tampa Bay Buccaneers D/ST hosts New Orleans on Sunday. Holden has never understood time, which explains his 401(k) and his fantasy record.)",
+    "4. Buccaneer51, put Keenan Allen in, he's due. (Allen already played. 3.30 on the I Believe in Despair bench. Holden wants it noted that this is the first time he's ever recommended a player who would have scored fewer points than the guy he replaced, and he'd like credit for the consistency.)"
+   ]
+  },
   {
    "id": "thu1217",
    "kicker": "Round One Preview",
@@ -129,34 +157,6 @@
     "MACK HOLLINS IS 33! THIS IS A DYNASTY LEAGUE! YOU DON'T BUY 33-YEAR-OLDS IN DECEMBER WHEN YOU'RE OUT! YOU SELL THEM! BertDirty HAS SPENT $400 THIS SEASON AND HALF OF IT JUST WENT TO A GUY Buccaneer51 DROPPED SIX DAYS AGO FOR JOE MIXON!",
     "AND SPEAKING OF Buccaneer51! NEW NAME! I Believe in Despair! SEVEN AND SEVEN, OUT ON POINTS, $871 OF FAAB SPENT, AND NOW HE'S WRITING POETRY! I RESPECT IT! I HATE IT! I RESPECT IT!",
     "MEANWHILE superdog91! 12-2! ON A BYE! PICKS UP JOSH WILLIAMS FOR ZERO DOLLARS! ZERO! THAT'S HOW THE RICH STAY RICH! BertDirty PAYS $200 TO PLAY FOR NOTHING AND superdog91 PAYS NOTHING TO PLAY FOR A TITLE! I NEED TO LIE DOWN!"
-   ]
-  },
-  {
-   "id": "tue1215",
-   "kicker": "Weekly Recap",
-   "by": "tre",
-   "title": "Meyers and Metcalf flip the play-in: Hurts So Good steals the 6 seed, Mean Machine goes home with more points, and the commissioner gets MakeItRains in round one",
-   "dek": "Hurts So Good scored 36.90 on Monday night and won 122.44 to 101.78. Mean Machine finishes 6‑8 with 1.44 more points than the team that took its spot. Lemon Squeezy is 12‑2 and the title favorite at 50.4%.",
-   "body": [
-    "Sunday night this staff had Mean Machine at 71%. Monday night Jacksonville beat Pittsburgh 27-9, and both of MakeItRains' guys showed up. Jakobi Meyers caught nine balls for 88 yards and a touchdown, 23.80. DK Metcalf caught three for 91, 13.10. That's 36.90. Brenton Strange played the whole game for BertDirty and scored 0.00. Hurts So Good won 122.44 to 101.78, finished 7-7, and took the 6 seed over I Believe in Despair on points, 1778.18 to 1622.00.",
-    "Here's the part BertDirty gets to chew on all winter. Mean Machine scored 1779.62 points this season. Hurts So Good scored 1778.18. BertDirty outscored the team that eliminated him and finished a game behind it. He also benched Baker Mayfield three straight weeks while Mayfield scored 14.92, 19.36 and 28.24, and started Joe Burrow for 20.14, 10.24 and 14.68. Add those three weeks up and that's 17.46 points of quarterback he left on the bench. The play-in was decided by 20.66. That's not all of it, but it's a lot of it.",
-    "MakeItRains isn't clean either. He started the Las Vegas Raiders D/ST for 1.00 while the Los Angeles Chargers D/ST scored 15.00 on his bench in the same game. Didn't matter. Wins don't come with footnotes.",
-    "Up top, Lemon Squeezy put up 175.26, the high of the week, and beat Hanging with Hernandez by 64.28, the biggest margin of Week 14. Jaxon Smith-Njigba scored 43.10, the best starter in the league. TotesMagoat finishes 12-2 with 2358.08 points, 171.90 more than anyone else, and gets the 1 seed and a bye. 50 Shades of Rae won its eighth straight, 146.54 to 140.84 over I Believe in Despair behind Josh Allen's 35.14, and is the 2 seed. Ceedees ships coming! 🏆 beat Chubb So Big I Waddle 162.78 to 101.58 with Spencer Rattler (30.88) and Jameson Williams (32.50). RobMeyers has lost nine straight. Trevor Have I Ever beat Prepetente is the GOAT! 138.20 to 116.08 behind Chuba Hubbard's 39.50.",
-    "Round one. Picken Weiners is the 3 seed and gets Hurts So Good, which has averaged 133.46 over the last four weeks to Picken Weiners' 123.46. Bill_Buttlicker is an 8.1-point favorite and 60% to win. He beat MakeItRains 121.68 to 94.24 in Week 5. But Patrick Mahomes has a tweaked hamstring and plays Monday night against New England, and both of the commissioner's backup quarterbacks, Cam Ward and Jacoby Brissett, play Sunday. If he waits on Mahomes, he's waiting without a net. Ceedees ships coming! 🏆 is a 29.6-point favorite over Trevor Have I Ever, whose quarterback, Trevor Lawrence, entered the concussion protocol after Monday's game.",
-    "We ran the bracket 50,000 times. Lemon Squeezy wins it 50.4%, 50 Shades of Rae 28.4%, Ceedees ships coming! 🏆 15.9%, Picken Weiners 3.2%, Hurts So Good 1.3%, Trevor Have I Ever 0.8%. TotesMagoat and superdog91 have won all seven titles since 2019. The model says it's 78.8% they make it eight for eight. Somebody prove it wrong."
-   ]
-  },
-  {
-   "id": "tue1215c",
-   "kicker": "Analytics",
-   "by": "gary",
-   "title": "Ivana's Bracket Math: Lemon Squeezy 50.4%, the duopoly 78.8%, and a Points Mean Nothing Index of 1.44",
-   "dek": "Ivana ran the bracket 50,000 times using each team's real 2026 average and spread. She also has a new index for Mean Machine, and BertDirty will hate it.",
-   "body": [
-    "Method first. Each team's weekly score is drawn from its own 2026 average and standard deviation. I knocked 3 points off Trevor Have I Ever for Trevor Lawrence's concussion protocol and 4 off Hurts So Good for Jahmyr Gibbs' ankle in Week 15 only. Fixed Sleeper bracket: 1 seed gets the 4-5 winner, 2 seed gets the 3-6 winner.",
-    "Title odds: Lemon Squeezy 50.4%, 50 Shades of Rae 28.4%, Ceedees ships coming! 🏆 15.9%, Picken Weiners 3.2%, Hurts So Good 1.3%, Trevor Have I Ever 0.8%. Final odds: Lemon Squeezy 71.0%, 50 Shades of Rae 70.2%, Ceedees ships coming! 🏆 26.6%, Picken Weiners 18.4%, Hurts So Good 11.4%, Trevor Have I Ever 2.4%.",
-    "Why is Picken Weiners, the 3 seed, behind the 4 seed? Season average. Ceedees ships coming! 🏆 averages 156.16, Picken Weiners 131.16. Bill_Buttlicker finished 10-4 with the league's fewest points allowed, 1546.50. I call that the Schedule Gift Coefficient, and it does not travel to the playoffs.",
-    "Now the Points Mean Nothing Index: points scored by a team that missed the playoffs minus points scored by the team that took its spot. Mean Machine 1779.62, Hurts So Good 1778.18. Index: 1.44. A positive number means you were robbed. BertDirty's bench quarterback scored 62.52 over the last three weeks. That number is also positive. I'm told that one is his fault."
    ]
   }
  ],
@@ -374,7 +374,7 @@
    "own": "TotesMagoat",
    "rec": "12-2",
    "ap": "138-16",
-   "take": "175.26, the high score of Week 14, and a 64.28-point win over Hanging with Hernandez. Jaxon Smith-Njigba 43.10, the best starter of the week, with Justin Herbert's 33.58 on the bench. 2358.08 points, 171.90 more than anyone. The 1 seed, a bye, and 50.7% to win it all."
+   "take": "175.26, the high score of Week 14, and a 64.28-point win over Hanging with Hernandez. Jaxon Smith-Njigba 43.10, the best starter of the week, with Justin Herbert's 33.58 on the bench. 2358.08 points, 171.90 more than anyone. The 1 seed, a bye, and 50.8% to win it all."
   },
   {
    "rk": 2,
@@ -392,7 +392,7 @@
    "own": "ChuckJ10",
    "rec": "9-5",
    "ap": "125-29",
-   "take": "162.78 with Dak Prescott and CeeDee Lamb on bye: Jameson Williams 32.50, Spencer Rattler 30.88, Drake London 26.60. Four straight wins, the second-most points in the league and the 4 seed. 15.7% for the title, more than the 3 seed."
+   "take": "162.78 with Dak Prescott and CeeDee Lamb on bye: Jameson Williams 32.50, Spencer Rattler 30.88, Drake London 26.60. Four straight wins, the second-most points in the league and the 4 seed. 16.1% for the title, 85% in round one against a lineup with Dallas Goedert ruled out in it, more than the 3 seed."
   },
   {
    "rk": 4,
@@ -401,7 +401,7 @@
    "own": "Bill_Buttlicker",
    "rec": "10-4",
    "ap": "88-65-1",
-   "take": "Beat Young Love Hunters by 29.54 with 46.06 of quarterback on the bench. 10-4 and the 3 seed thanks to the fewest points allowed in the league. George Pickens is back in the lineup for round one against Hurts So Good; Patrick Mahomes' hamstring still plays Monday night. 3.1% for the title."
+   "take": "Beat Young Love Hunters by 29.54 with 46.06 of quarterback on the bench. 10-4 and the 3 seed thanks to the fewest points allowed in the league. Leads Hurts So Good 13.80 to 9.50 after George Kittle's Thursday touchdown, and Patrick Mahomes is off the injury report. 61% in round one, 3.0% for the title."
   },
   {
    "rk": 5,
@@ -410,7 +410,7 @@
    "own": "MakeItRains",
    "rec": "7-7",
    "ap": "85-69",
-   "take": "Down 16.24 Monday morning, won by 20.66. Jakobi Meyers 23.80 and DK Metcalf 13.10 on Monday night took the 6 seed. Averaging 133.46 over the last four weeks, and Jahmyr Gibbs was limited Wednesday with Dan Campbell planning to play him Sunday."
+   "take": "Down 16.24 Monday morning, won by 20.66. Jakobi Meyers 23.80 and DK Metcalf 13.10 on Monday night took the 6 seed. Trails Picken Weiners 9.50 to 13.80 after Thursday with the Los Angeles Chargers D/ST's 14.00 on the bench. Jahmyr Gibbs says his ankle is 'good enough.' 1.1% for the title."
   },
   {
    "rk": 6,
@@ -419,7 +419,7 @@
    "own": "RedDevil904",
    "rec": "9-5",
    "ap": "85-69",
-   "take": "Beat Prepetente is the GOAT! 138.20 to 116.08 with Chuba Hubbard's 39.50. RedDevil904 fixed his round-one lineup: Kirk Cousins for Trevor Lawrence, Colby Parkinson for Tucker Kraft, and a new defense. Still a 29.6-point underdog to Ceedees ships coming! 🏆. 0.8% for the title."
+   "take": "Beat Prepetente is the GOAT! 138.20 to 116.08 with Chuba Hubbard's 39.50. RedDevil904 fixed quarterback, FLEX and defense on Wednesday, then the Eagles ruled out his starting tight end, Dallas Goedert, on Thursday. A 32.6-point underdog to Ceedees ships coming! 🏆. 0.7% for the title."
   },
   {
    "rk": 7,
@@ -493,18 +493,19 @@
     "Swift kick in the Lance (2022, champion)",
     "Taylor (&) Swift (2021, champion)"
    ],
-   "w7": "Bye · 1 seed · Week 15 · Gets the Ceedees ships coming! 🏆-Trevor Have I Ever winner in Week 16 · 50.7% to win the title",
+   "w7": "Bye · 1 seed · Week 15 · Gets the Ceedees ships coming! 🏆-Trevor Have I Ever winner in Week 16 · 50.8% to win the title",
    "inj": [
     "Drake Maye (ankle, out, benched)",
     "Brock Bowers (ankle, questionable, starting)",
     "Kimani Vidal (knee - mcl, out, benched)",
     "Colston Loveland (knee, out, benched)",
-    "Tyjae Spears (knee, IR)"
+    "Tyjae Spears (knee, IR)",
+    "Zach Charbonnet (knee, questionable, benched)"
    ],
    "body": [
     "TotesMagoat finished the regular season 12-2, 1st in the standings, with 2358.08 points (1st in the league) and a 138-16 all-play record. The 1 seed.",
     "Week 14: 175.26 to 110.98 over Hanging with Hernandez, the high score of the week and the biggest margin, 64.28. Jaxon Smith-Njigba 43.10, Amon-Ra St. Brown 25.20, Jonathan Taylor 23.50. Justin Herbert scored 33.58 and Anthony Richardson Sr. 27.50 on the bench while C.J. Stroud started for 13.26.",
-    "Week 15: bye. 12-2, the 1 seed, 50.7% to win the title in 50,000 simulations, and a fifth title would make it three straight."
+    "Week 15: bye. 12-2, the 1 seed, 50.8% to win the title in 50,000 simulations, and a fifth title would make it three straight. Christian McCaffrey scored 29.20 and Justin Herbert 22.44 on Thursday night, none of it counting."
    ]
   },
   {
@@ -522,23 +523,21 @@
     "Rebuild 3.0 (2022, 5-9)",
     "RB Graveyard (2021, 6-8)"
    ],
-   "w7": "vs. Ceedees ships coming! 🏆 · +29.6 · 17% to win · Week 15, playoff round one · Kirk Cousins starts for Trevor Lawrence; Colby Parkinson for Tucker Kraft",
+   "w7": "vs. Ceedees ships coming! 🏆 · +32.6 · 15% to win · Week 15, playoff round one · Dallas Goedert ruled out and still starting",
    "inj": [
     "Jadarian Price (knee - acl, ir, benched)",
-    "Seth McGowan (hamstring, questionable, benched)",
     "Tyreek Hill (suspension, sus, benched)",
     "Lamar Jackson (thumb, IR)",
-    "Dallas Goedert (shoulder, questionable, starting)",
+    "Dallas Goedert (shoulder, out, starting)",
     "Trevor Lawrence (concussion, questionable, benched)",
     "Joshua Palmer (hamstring, ir, benched)",
     "Jalen Nailor (knee, questionable, benched)",
-    "Tucker Kraft (knee - mcl, ir, benched)",
-    "Parker Washington (shoulder - ac joint, questionable, starting)"
+    "Tucker Kraft (knee - mcl, ir, benched)"
    ],
    "body": [
     "RedDevil904 finished the regular season 9-5, 5th in the standings, with 1813.44 points (5th in the league) and an 85-69 all-play record. The 5 seed.",
     "Week 14: 138.20 to 116.08 over Prepetente is the GOAT!. Chuba Hubbard 39.50, James Cook III 26.70, Matthew Golden 25.40. Trevor Lawrence scored 7.20 on Monday night and entered the concussion protocol afterward.",
-    "Week 15: Ceedees ships coming! 🏆 in round one, a 29.6-point underdog and 17% to win. Trevor Lawrence didn't practice Wednesday (concussion), so Kirk Cousins is starting. Tucker Kraft is on IR and Colby Parkinson starts at FLEX. Added the Washington Commanders D/ST and dropped the Arizona Cardinals D/ST on Wednesday night. 0.8% for the title."
+    "Week 15: Ceedees ships coming! 🏆 in round one, a 32.6-point underdog and 15% to win. Philadelphia ruled Dallas Goedert (shoulder) out for Saturday and he's still starting at tight end; Nate Boerkircher is the only active tight end on the bench. Trevor Lawrence missed practice again Thursday and Kirk Cousins is starting. 0.7% for the title."
    ]
   },
   {
@@ -559,20 +558,19 @@
     "Pattys Pub (2020)",
     "The worst biggest wiener (2019, as ThrockMorton515)"
    ],
-   "w7": "vs. Hurts So Good · -5.1 · 57% to win · Week 15, playoff round one · George Kittle plays tonight; Patrick Mahomes plays Monday night",
+   "w7": "vs. Hurts So Good · -8.5 · 61% to win · Week 15, playoff round one · Leads 13.80 to 9.50 after Thursday",
    "inj": [
     "Bhayshul Tuten (ankle, questionable, starting)",
     "Harold Fannin Jr. (groin, questionable, benched)",
     "Joe Royer (personal, pup, on taxi)",
-    "Patrick Mahomes (hamstring, questionable, starting)",
     "Christian Kirk (knee - meniscus, IR)",
-    "Ashton Dulin (toe, questionable, benched)",
-    "Alec Pierce (heel, IR)"
+    "Alec Pierce (heel, IR)",
+    "DeMario Douglas (ankle, questionable, benched)"
    ],
    "body": [
     "Bill_Buttlicker finished the regular season 10-4, 3rd in the standings, with 1836.22 points (4th in the league) and an 88-65-1 all-play record. The 3 seed.",
     "Week 14: 120.02 to 90.48 over Young Love Hunters, a 29.54-point win as a 70.8-point favorite. The Seattle Seahawks D/ST 18.00, Harold Fannin Jr. 16.50, Ja'Marr Chase 15.00, Travis Etienne Jr. 14.90. Jacoby Brissett (23.52) and Cam Ward (22.54) outscored Patrick Mahomes (13.92) from the bench, and Bhayshul Tuten scored 13.90 there on Monday night.",
-    "Week 15: Hurts So Good in round one, a 5.1-point favorite and 57% to win. George Pickens (189.6 points) is back in the lineup and Jordan Addison (73.0) is on the bench. Patrick Mahomes (hamstring) is questionable and starting Monday night; Cam Ward and Jacoby Brissett play Sunday. George Kittle plays Thursday night at the Chargers. 3.1% for the title."
+    "Week 15: Hurts So Good in round one, leading 13.80 to 9.50 after George Kittle's Thursday touchdown. Now an 8.5-point favorite and 61% to win. Andy Reid reported no injuries Thursday and Sleeper dropped Patrick Mahomes' questionable tag; he starts Monday night. Saquon Barkley, D'Andre Swift and the Seattle Seahawks D/ST play Saturday. Bhayshul Tuten (ankle/foot) was limited Thursday and is expected to play. 3.0% for the title."
    ]
   },
   {
@@ -595,10 +593,10 @@
    "w7": "Bye · 2 seed · Week 15 · Gets the Picken Weiners-Hurts So Good winner in Week 16 · 28.4% to win the title",
    "inj": [
     "Tank Dell (shoulder, questionable, starting)",
+    "Zachariah Branch (hamstring, questionable, on taxi)",
     "Michael Penix Jr. (shoulder, IR)",
     "De'Von Achane (knee - acl, IR)",
     "Puka Nacua (knee - mcl, IR)",
-    "Caleb Douglas (quadriceps, questionable, on taxi)",
     "Terrance Ferguson (ankle, IR)",
     "Bucky Irving (ankle, questionable, benched)"
    ],
@@ -623,19 +621,20 @@
     "Times Up! (2022, third place)",
     "LetsGetPhyZekiel!!! (2019, third place)"
    ],
-   "w7": "vs. Trevor Have I Ever · -29.6 · 83% to win · Week 15, playoff round one",
+   "w7": "vs. Trevor Have I Ever · -32.6 · 85% to win · Week 15, playoff round one · Opponent is starting Dallas Goedert, ruled out",
    "inj": [
     "Michael Wilson (neck, IR)",
     "Sione Vaki (concussion, questionable, benched)",
     "Davante Adams (hamstring, IR)",
+    "Alvin Kamara (illness, questionable, benched)",
+    "Samaje Perine (hip, questionable, benched)",
     "A.J. Brown (hamstring, IR)",
-    "Tony Pollard (ankle, questionable, starting)",
     "Jake Ferguson (knee - mcl, questionable, benched)"
    ],
    "body": [
     "ChuckJ10 finished the regular season 9-5, 4th in the standings, with 2186.18 points (2nd in the league) and a 125-29 all-play record. The 4 seed.",
     "Week 14: 162.78 to 101.58 over Chubb So Big I Waddle, with Dak Prescott and CeeDee Lamb on Dallas' bye. Jameson Williams 32.50, Spencer Rattler 30.88, Drake London 26.60, Tony Pollard 24.80. Trey McBride started on Arizona's bye and scored 0.00.",
-    "Week 15: Trevor Have I Ever in round one, a 29.6-point favorite and 83% to win. Beat RedDevil904 165.80 to 137.98 in Week 9. Dallas is back from its bye and CeeDee Lamb no longer carries an injury designation on Sleeper. Kenneth Walker III and the Kansas City Chiefs D/ST play Monday night. 15.7% for the title."
+    "Week 15: Trevor Have I Ever in round one, a 32.6-point favorite and 85% to win, with Dallas Goedert ruled out and still in the Trevor Have I Ever lineup. Beat RedDevil904 165.80 to 137.98 in Week 9. Dak Prescott and CeeDee Lamb are back from bye; Kenneth Walker III and the Kansas City Chiefs D/ST play Monday night. 16.1% for the title."
    ]
   },
   {
@@ -653,9 +652,9 @@
     "Show us Your Pitts (2021)",
     "Vick in a Box (2020, third place)"
    ],
-   "w7": "vs. Picken Weiners · +5.1 · 43% to win · Week 15, playoff round one · Jahmyr Gibbs was limited Wednesday; Deebo Samuel Sr. is questionable tonight",
+   "w7": "vs. Picken Weiners · +8.5 · 39% to win · Week 15, playoff round one · Trails 9.50 to 13.80 after Thursday",
    "inj": [
-    "Darren Waller (knee, questionable, benched)",
+    "Darren Waller (knee, doubtful, benched)",
     "Greg Dulcich (ankle, questionable, benched)",
     "Jahmyr Gibbs (ankle, questionable, starting)",
     "Tommy DeVito (ribs, questionable, benched)",
@@ -669,7 +668,7 @@
    "body": [
     "MakeItRains finished the regular season 7-7, 6th in the standings, with 1778.18 points (7th in the league) and an 85-69 all-play record. The 6 seed.",
     "Week 14: 122.44 to 101.78 over Mean Machine in the play-in. Down 16.24 going into Monday, Jakobi Meyers scored 23.80 and DK Metcalf 13.10. Tre Tucker 19.70, Deebo Samuel Sr. 15.20, Blake Corum 13.10 in place of the inactive Jahmyr Gibbs. The Los Angeles Chargers D/ST scored 15.00 on the bench; the Las Vegas Raiders D/ST started and scored 1.00.",
-    "Week 15: Picken Weiners in round one, a 5.1-point underdog and 43% to win. Jahmyr Gibbs (ankle) was limited Wednesday and Dan Campbell says the plan is for him to play Sunday night at Minnesota; he's starting at FLEX. Deebo Samuel Sr. (shoulder) is questionable for Thursday night at the Chargers. 1.4% for the title."
+    "Week 15: Picken Weiners in round one, trailing 9.50 to 13.80 after Deebo Samuel Sr. scored 9.50 Thursday. The Los Angeles Chargers D/ST scored 14.00 on the bench. An 8.5-point underdog and 39% to win. Jahmyr Gibbs (ankle) was limited again Thursday and says he's 'good enough' to play Sunday night at Minnesota. 1.1% for the title."
    ]
   },
   {
@@ -688,14 +687,15 @@
    ],
    "w7": "Consolation bracket bye · Week 15",
    "inj": [
-    "Tre' Harris (back, questionable, benched)",
+    "Tre' Harris (back, out, benched)",
     "TreVeyon Henderson (illness, IR)",
     "Jaylin Lane (ankle, ir, on taxi)",
     "Carson Beck (back, questionable, on taxi)",
     "Denzel Boston (concussion, questionable, starting)",
     "Brenen Thompson (hamstring, ir, on taxi)",
     "Deshaun Watson (knee - acl, IR)",
-    "David Montgomery (foot, IR)"
+    "David Montgomery (foot, IR)",
+    "Brandon Aiyuk (undisclosed, questionable, benched)"
    ],
    "body": [
     "RobMeyers finished the regular season 3-11, 11th in the standings, with 1530.48 points (9th in the league) and a 53-101 all-play record. Missed the playoffs; $25 from the Week 14 payout.",
@@ -715,18 +715,17 @@
    "past": [
     "Name Under Construction (2025, 5-9, as bucaneer50)"
    ],
-   "w7": "vs. Prepetente is the GOAT! · -14.8 · 68% to win · Week 15, consolation bracket",
+   "w7": "vs. Prepetente is the GOAT! · -3.6 · 55% to win · Week 15, consolation bracket · Trails 14.30 to 24.58 after Thursday",
    "inj": [
-    "Ollie Gordon II (ankle, questionable, benched)",
+    "Ollie Gordon II (ankle, questionable, starting)",
     "Jeremiyah Love (ankle, ir, starting)",
     "T.J. Hockenson (illness, questionable, starting)",
-    "Wan'Dale Robinson (ankle, IR)",
-    "Rachaad White (illness, questionable, benched)"
+    "Wan'Dale Robinson (ankle, IR)"
    ],
    "body": [
     "Buccaneer51 finished the regular season 7-7, 7th in the standings, with 1622.00 points (8th in the league) and a 67-86-1 all-play record. Missed the playoffs; $25 from the Week 14 payout.",
     "Week 14: lost 146.54 to 140.84 to 50 Shades of Rae, the fourth-best score of the week. Chris Olave 27.60, Jared Goff 26.84, DJ Moore 20.00, Ladd McConkey 18.00. Finished 7-7 and lost the 6 seed to Hurts So Good on points, 1778.18 to 1622.00.",
-    "Week 15: Prepetente is the GOAT! in the consolation bracket, a 14.8-point favorite, though Sleeper projects it dead even. T.J. Hockenson (chest/illness) missed Wednesday's walkthrough and Jeremiyah Love starts at FLEX while still on IR; Arizona says he should be ready Sunday. Renamed from I Believe in Love this week. Owns all of its 2027-2029 firsts."
+    "Week 15: Prepetente is the GOAT! in the consolation bracket, trailing 14.30 to 24.58 after Thursday (Ladd McConkey 4.30, San Francisco 49ers D/ST 10.00; Keenan Allen 3.30 on the bench). Still a 3.6-point favorite. Jeremiyah Love was limited again Thursday, is still on IR and starts at FLEX. Owns all of its 2027-2029 firsts."
    ]
   },
   {
@@ -744,17 +743,17 @@
     "Someone's gotta do it (2023, 1-13)",
     "Why do I torture myself (2020, 1-12)"
    ],
-   "w7": "vs. Mean Machine · +23.0 · 23% to win · Week 15, consolation bracket",
+   "w7": "vs. Mean Machine · +25.1 · 21% to win · Week 15, consolation bracket · Trails 0.00 to 16.60 after Thursday",
    "inj": [
     "Malik Washington (knee - acl, IR)",
-    "Darius Cooper (knee, questionable, benched)",
+    "Darius Cooper (knee, out, benched)",
     "Kenny Gainwell (shoulder, IR)",
     "Malik Davis (hip, IR)"
    ],
    "body": [
     "G8rDuc finished the regular season 4-10, 9th in the standings, with 1458.20 points (10th in the league) and a 51-103 all-play record. Missed the playoffs; $25 from the Week 14 payout.",
     "Week 14: lost 175.26 to 110.98 to Lemon Squeezy, the biggest margin of the week. Bryce Young 29.18, Travis Kelce 23.00, Kyle Monangai 16.20. Sam Darnold scored 30.36 on the bench.",
-    "Week 15: Mean Machine in the consolation bracket. No 2027 first, second or third-round pick."
+    "Week 15: Mean Machine in the consolation bracket, trailing 0.00 to 16.60 after Thursday with all ten starters still to play. No 2027 first, second or third-round pick."
    ]
   },
   {
@@ -775,9 +774,10 @@
     "Marky Mark's Funky Bunch (2020, as Besch42)",
     "Saved By Le Bell (2019, runner-up, as Besch42)"
    ],
-   "w7": "vs. I Believe in Despair · +14.8 · 32% to win · Week 15, consolation bracket",
+   "w7": "vs. I Believe in Despair · +3.6 · 45% to win · Week 15, consolation bracket · Leads 24.58 to 14.30 after Thursday",
    "inj": [
     "Jayden Higgins (knee - acl, IR)",
+    "Rhamondre Stevenson (knee, questionable, starting)",
     "Xavier Hutchinson (hip, questionable, starting)",
     "Terry McLaurin (knee, ir, benched)",
     "Jaxson Dart (knee - meniscus, IR)",
@@ -790,7 +790,7 @@
    "body": [
     "Marco_Polo finished the regular season 4-10, 10th in the standings, with 1415.42 points (11th in the league) and a 41-113 all-play record. Missed the playoffs; $25 from the Week 14 payout.",
     "Week 14: lost 138.20 to 116.08 to Trevor Have I Ever. Carnell Tate 24.20, Khalil Shakir 21.30, Brock Purdy 20.48, J.K. Dobbins 10.70 in his Jaguars debut. The Indianapolis Colts D/ST scored 19.00 on the bench while the Chicago Bears D/ST started for 3.00.",
-    "Week 15: I Believe in Despair in the consolation bracket. Owns its 2027, 2028 and 2029 firsts."
+    "Week 15: I Believe in Despair in the consolation bracket, leading 24.58 to 14.30 after Brock Purdy's 327 yards and three touchdowns Thursday. A 3.6-point underdog the rest of the way. Owns its 2027, 2028 and 2029 firsts."
    ]
   },
   {
@@ -809,23 +809,24 @@
     "RB's We have THE MEATS! (2022)",
     "Dirty Fuckin' Dangles! (2019)"
    ],
-   "w7": "vs. Hanging with Hernandez · -23.0 · 77% to win · Week 15, consolation bracket",
+   "w7": "vs. Hanging with Hernandez · -25.1 · 79% to win · Week 15, consolation bracket · Leads 16.60 to 0.00 after Thursday",
    "inj": [
     "Xavier Legette (knee, IR)",
     "Ricky Pearsall (knee - pcl, IR)",
     "Quinshon Judkins (concussion, questionable, benched)",
     "Jaylin Noel (toe, IR)",
     "LaJohntay Wester (undisclosed, out, on taxi)",
-    "Mike Evans (achilles, questionable, starting)",
+    "Mike Evans (achilles, out, starting)",
     "Josh Jacobs (finger, questionable, starting)",
+    "Joe Burrow (ribs, questionable, starting)",
     "Kyle Pitts Sr. (foot, questionable, benched)",
-    "Kyren Williams (toe, questionable, benched)",
+    "Isiah Pacheco (ankle, questionable, benched)",
     "Zay Flowers (foot, questionable, starting)"
    ],
    "body": [
     "BertDirty finished the regular season 6-8, 8th in the standings, with 1779.62 points (6th in the league) and a 72-82 all-play record. Missed the playoffs; $25 from the Week 14 payout.",
     "Week 14: lost the play-in 122.44 to 101.78 after leading 101.78 to 85.54 going into Monday. Brenton Strange scored 0.00. Zay Flowers 19.80, Josh Jacobs 18.10, Nico Collins 15.30. Baker Mayfield scored 28.24 on the bench while Joe Burrow started for 14.68, the third straight week Mayfield outscored him from there.",
-    "Week 15: Hanging with Hernandez in the consolation bracket. Mike Evans (Achilles) is questionable and starting Thursday night; Mack Hollins is on the bench. Won Mack Hollins on waivers for $200 on Wednesday ($400 of $1000 spent this season). 2027 first-round pick belongs to TotesMagoat; BertDirty owns RedDevil904's instead."
+    "Week 15: Hanging with Hernandez in the consolation bracket, leading 16.60 to 0.00 after Mike Evans caught five passes for 106 yards Thursday before leaving with a left Achilles injury. Mack Hollins ($200 on waivers) is on the bench. 2027 first-round pick belongs to TotesMagoat; BertDirty owns RedDevil904's instead."
    ]
   },
   {
@@ -843,9 +844,7 @@
    "w7": "Consolation bracket bye · Week 15",
    "inj": [
     "Jalen Royals (ankle, ir, benched)",
-    "Adonai Mitchell (hip, questionable, starting)",
     "Malik Willis (groin, IR)",
-    "Konata Mumpfield (chest, questionable, starting)",
     "Jack Bech (concussion, questionable, starting)",
     "Chris Brazzell II (knee, ir, on taxi)",
     "Trey Benson (knee, IR)",
@@ -864,15 +863,15 @@
  "rumors": [
   {
    "src": "Breaking",
-   "t": "RedDevil904 reportedly fixed his lineup after reading Wednesday's edition, making him the first manager in league history to take this site's advice. The editors are said to be shaken and have scheduled an internal review."
+   "t": "RedDevil904 has reportedly asked Sleeper whether a tight end the Eagles ruled out can score \"emotional points.\" Sleeper says no. RedDevil904 says the Eagles said that about the playoffs, too."
   },
   {
    "src": "Developing",
-   "t": "Bill_Buttlicker reportedly moved George Pickens back into his lineup only after Sleeper sent him a push notification reading \"Are you OK?\" Sleeper denies having that notification. Bill_Buttlicker says it has been sending it since Week 1."
+   "t": "Bill_Buttlicker reportedly watched George Kittle's touchdown Thursday night and immediately announced he had 'scripted the first drive.' He was then asked to name the 49ers' quarterback and said 'the guy from the Mahomes game.'"
   },
   {
    "src": "Sources say",
-   "t": "Bill_Buttlicker has reportedly scheduled the Week 12 tight end ruling for \"right after the championship,\" which by his math is also \"right before the 2027 rookie draft,\" which is also \"basically on time.\""
+   "t": "Bill_Buttlicker has reportedly moved the Week 12 tight end ruling to a 'Thursday Night Football watch-party format,' meaning he'll rule on it during a game he isn't watching, sometime after the league stops asking."
   },
   {
    "src": "Unconfirmed",
@@ -880,7 +879,7 @@
   },
   {
    "src": "Per a league source",
-   "t": "RedDevil904 has reportedly framed the Sleeper screenshot showing Trevor Have I Ever in the playoff bracket and hung it above his fireplace, next to a smaller frame holding the 2027 first-round pick he no longer owns."
+   "t": "TotesMagoat reportedly scored 72.04 points on Thursday night during a bye week and has asked Sleeper to apply them to Week 16 'like rollover minutes.' Sleeper is said to be considering it, because nobody there has ever told him no either."
   },
   {
    "src": "Breaking",
@@ -899,25 +898,25 @@
   "trying": [
    [
     "Picken Weiners",
-    "Fixed George Pickens with three days to spare, so credit where it's due. Still starting Patrick Mahomes on a sore hamstring on Monday night with both backups locked Sunday, and the Week 12 tight end ruling is sixteen days old. One job down, two to go."
+    "Leads 13.80 to 9.50 because George Kittle caught one touchdown, and Andy Reid just took the Patrick Mahomes hamstring off everybody's worry list. Bill_Buttlicker spent all week sweating and did nothing to earn either break. Also: the Week 12 tight end ruling is seventeen days old."
    ],
    [
     "Prepetente is the GOAT!",
     "Started the Chicago Bears D/ST for 3.00 in Week 14 with the Indianapolis Colts D/ST's 19.00 on the bench. Finished 4-10 with the 11th-most points in the league. Now a 14.8-point underdog in a consolation game Sleeper calls a coin flip, which is the closest Marco_Polo has been to anything this year."
    ],
    [
-    "Mean Machine",
-    "Outscored Hurts So Good on the season and missed the playoffs anyway. Then woke up Wednesday and spent $200 on Mack Hollins, a 33-year-old receiver Buccaneer51 cut six days earlier, for the consolation bracket. BertDirty did this to himself, twice."
+    "Trevor Have I Ever",
+    "Fixed three lineup spots Wednesday, got a parade on this page, and then the Eagles ruled out Dallas Goedert on Thursday. He's still in the tight end slot. Saturday at 5 PM it locks. RedDevil904 has one more job to do and 32.6 points of spread to cover."
    ]
   ],
   "gfy": [
    [
     "Hurts So Good",
-    "Down 16.24 on Monday morning with two receivers left. Got 36.90. Took the 6 seed with fewer points than the team it beat. MakeItRains started a defense that scored 1.00 and still made it. Go to hell."
+    "Down 13.80 to 9.50 after Thursday with the Los Angeles Chargers D/ST's 14.00 on the bench for the second straight week. Doesn't matter. Jahmyr Gibbs says he's 'good enough' and MakeItRains has been one Monday night away from dead all month. Go to hell."
    ],
    [
     "Lemon Squeezy",
-    "12-2, 2358.08 points, the 1 seed, and 50.7% to win a fifth title. Left 61.08 points of quarterback on the bench in Week 14 and won by 64.28. TotesMagoat is the final boss and he knows it."
+    "On a bye and still dropped 72.04 Thursday night: Christian McCaffrey 29.20, Justin Herbert 22.44, none of it counting. 12-2, the 1 seed, 50.8% to win a fifth title. TotesMagoat is the final boss and he knows it."
    ],
    [
     "Ceedees ships coming! 🏆",
@@ -927,24 +926,32 @@
  },
  "sources": [
   [
-   "Jaguars' Trevor Lawrence: Officially a 'DNP' on Wednesday (CBS Sports, Dec 16, 2026)",
-   "https://www.cbssports.com/fantasy/football/news/jaguars-trevor-lawrence-officially-a-dnp-on-wednesday/"
+   "Brock Purdy, 49ers overpower Chargers for seventh consecutive win (Field Level Media, Dec 17, 2026)",
+   "https://fieldlevelmedia.com/nfl/brock-purdy-49ers-overpower-chargers-for-seventh-consecutive-win/"
   ],
   [
-   "Lions, Vikings Week 15 injury report: Jahmyr Gibbs practices on Wednesday (Yahoo Sports, Dec 16, 2026)",
-   "https://sports.yahoo.com/nfl/articles/lions-vikings-week-15-injury-211657278.html"
+   "Seahawks vs. Eagles Injury Report, Week 15 (PhiladelphiaEagles.com, Dec 2026)",
+   "https://www.philadelphiaeagles.com/news/seahawks-vs-eagles-injury-report-2026-week-15"
   ],
   [
-   "Lenoir ruled out, four questionable vs. Chargers (49ers.com, Dec 16, 2026)",
-   "https://www.49ers.com/news/lenoir-ruled-out-four-questionable-vs-chargers-practice-report-sfvslac"
+   "Chiefs' Reid shares huge Patrick Mahomes injury news before Patriots 'MNF' game (Yahoo Sports, Dec 17, 2026)",
+   "https://sports.yahoo.com/nfl/articles/chiefs-reid-shares-huge-patrick-210056137.html"
   ],
   [
-   "Cardinals reveal 'smart' plan for RB Jeremiyah Love for Week 15 vs. Jets (Yahoo Sports, Dec 16, 2026)",
-   "https://sports.yahoo.com/nfl/articles/cardinals-reveal-smart-plan-rb-192735097.html"
+   "Jahmyr Gibbs limited again in Thursday practice, says ankle feels 'really good' (ProFootballTalk, Dec 17, 2026)",
+   "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-limited-again-in-thursday-practice-says-ankle-feels-really-good"
   ],
   [
-   "Mahomes (hamstring) expects to play vs. Patriots (NBC Sports, Dec 14, 2026)",
-   "https://www.nbcsports.com/fantasy/football/player-news/2026-12-14/mahomes-hamstring-expects-to-play-vs-patriots"
+   "Jaguars' Trevor Lawrence: Absent from Thursday's practice (CBS Sports, Dec 17, 2026)",
+   "https://www.cbssports.com/fantasy/football/news/jaguars-trevor-lawrence-absent-from-thursdays-practice/"
+  ],
+  [
+   "Bhayshul Tuten (ankle/foot) limited again on Thu. (NBC Sports, Dec 17, 2026)",
+   "https://www.nbcsports.com/fantasy/football/player-news/2026-12-17/bhayshul-tuten-ankle-foot-limited-again-on-thu"
+  ],
+  [
+   "Jeremiyah Love (ankle) logs second limited session (NBC Sports, Dec 17, 2026)",
+   "https://www.nbcsports.com/fantasy/football/player-news/2026-12-17/jeremiyah-love-ankle-logs-second-limited-session"
   ],
   [
    "Sleeper league matchups, Week 15 (Sleeper API)",
@@ -1003,16 +1010,16 @@
  ],
  "columns": [
   {
-   "id": "dd-mouth39",
+   "id": "dd-mouth40",
    "by": "mouth",
    "kicker": "Opinion",
-   "title": "TWELVE AND TWO! 2358 POINTS! TotesMagoat IS GOING FOR THREE STRAIGHT AND NOBODY IN THIS LEAGUE CAN STOP HIM!",
-   "dek": "Lemon Squeezy finishes 12‑2 with 171.90 more points than anyone else. The duopoly is 78.8% to make it eight for eight.",
+   "title": "HE'S OUT! THE EAGLES SAID SO! AND DALLAS GOEDERT IS STILL IN THE Trevor Have I Ever LINEUP!",
+   "dek": "RedDevil904 fixed three spots on Wednesday. The Eagles broke a fourth on Thursday. Saturday at 5 is the deadline.",
    "body": [
-    "TWO THOUSAND THREE HUNDRED FIFTY-EIGHT POINTS! Lemon Squeezy SCORED 171.90 MORE THAN THE SECOND-BEST TEAM! JAXON SMITH-NJIGBA HAS 343.3 POINTS THIS SEASON! CHRISTIAN McCAFFREY HAS 287.7! AND THE GUY SITS JUSTIN HERBERT!",
-    "FOUR TITLES! 2021! 2022! 2024! 2025! IF HE WINS THIS ONE IT'S FIVE AND IT'S THREE STRAIGHT! superdog91 HAS THREE! NOBODY ELSE HAS ONE! SEVEN SEASONS! TWO WINNERS! THE MODEL SAYS 78.8% IT'S ONE OF THEM AGAIN!",
-    "Ceedees ships coming! 🏆! YOU'RE 15.9%! Picken Weiners! 3.2%! Hurts So Good! 1.3%! Trevor Have I Ever! ZERO POINT EIGHT! RedDevil904 WAITED EIGHT YEARS TO MAKE THE PLAYOFFS AND THE COMPUTER GAVE HIM LESS THAN ONE PERCENT! I'M FURIOUS ON HIS BEHALF!",
-    "SOMEBODY BEAT THIS MAN! 50 Shades of Rae DID IT IN WEEK 4, 188.52 TO 157.68! Ceedees ships coming! 🏆 DID IT IN WEEK 12! IT CAN BE DONE! IT JUST USUALLY ISN'T!"
+    "I GAVE THIS MAN A PARADE! WEDNESDAY! KIRK COUSINS IN! COLBY PARKINSON IN! WASHINGTON D/ST OFF WAIVERS! I SAID RedDevil904 IS THE ONLY MANAGER IN THIS LEAGUE WHO READS! AND THEN THURSDAY THE EAGLES RULE OUT DALLAS GOEDERT AND HE'S STILL STARTING AT TIGHT END!",
+    "THREE STRAIGHT GAMES MISSED! SHOULDER! RULED OUT ON THE OFFICIAL REPORT! AND THE PLAYOFF GAME IS AGAINST Ceedees ships coming! 🏆, A TEAM THAT AVERAGES 156.16! YOU CAN'T SPOT ChuckJ10 A WHOLE POSITION! YOU CAN'T SPOT HIM A KICKER AND WE DON'T EVEN HAVE KICKERS!",
+    "NATE BOERKIRCHER! 2.47 PROJECTED! I'VE NEVER BEEN SO EXCITED ABOUT 2.47 IN MY LIFE! PUT HIM IN! KICKOFF IS 5 PM SATURDAY IN PHILADELPHIA! AFTER THAT THE SLOT LOCKS AND IT'S A ZERO FOREVER!",
+    "AND Bill_Buttlicker! YOU'RE UP 13.80 TO 9.50 BECAUSE GEORGE KITTLE CAUGHT ONE TOUCHDOWN! DON'T ACT LIKE YOU PLANNED IT! YOU SPENT ALL WEEK SWEATING A HAMSTRING AND ANDY REID SAID NOBODY'S HURT! YOU GOT LUCKY TWICE IN ONE NIGHT! THAT'S YOUR WHOLE CAREER IN ONE SENTENCE!"
    ]
   },
   {
@@ -1043,16 +1050,16 @@
    ]
   },
   {
-   "id": "dd-gary40",
+   "id": "dd-gary41",
    "by": "gary",
    "kicker": "Analytics",
-   "title": "Ivana's Lineup Correction Index: RedDevil904 Recovered 8.95 Projected Points, Bill_Buttlicker 4.12, and Only One of Them Moved the Line",
-   "dek": "Ivana scored every lineup fix since Wednesday. The commissioner's was the most efficient, because it did nothing.",
+   "title": "Ivana's Bye-Week Waste Index: Lemon Squeezy Scored 72.04 Thursday Night and Every Point Went Straight in the Trash",
+   "dek": "Ivana measured how much each team scored Thursday versus how much of it counted. TotesMagoat leads the league in both, depending how you squint.",
    "body": [
-    "Method: the Sleeper Week 15 projection of each player moved into a lineup minus the player he replaced. I call it Points Recovered.",
-    "Trevor Have I Ever: Colby Parkinson 8.02 for Tucker Kraft 0.00, plus Kirk Cousins 17.73 for Trevor Lawrence 16.80. Total: 8.95. The line moved from 33.6 to 29.6, so RedDevil904 bought 0.45 points of spread per projected point. Ivana calls that a Correction Efficiency of 0.45 and considers it elite for a 9-5 team.",
-    "Picken Weiners: George Pickens 13.85 for Jordan Addison 9.73. Total: 4.12. The line moved 0.0, because this staff sets lines off season averages and Pickens was never removed from those. Correction Efficiency: zero. By Ivana's math the commissioner's best decision of the week had no measurable effect, which she notes is consistent with the rest of his week.",
-    "Remaining Uncorrected Exposure: Patrick Mahomes, 17.45 projected, over Cam Ward, 18.40. That's minus 0.95, a negative correction Bill_Buttlicker is choosing to keep. Ivana calls it the Loyalty Tax. It's due Monday night."
+    "Method: total Thursday-night fantasy points on each roster, starters and bench, minus the points that count toward a Week 15 matchup. I call it Wasted Production.",
+    "Lemon Squeezy: Christian McCaffrey 29.20, Justin Herbert 22.44, David Njoku 11.80, Omarion Hampton 8.60. Total 72.04, counted 0.00, because the 1 seed is on a bye. Wasted Production: 72.04, a league high. Ivana considers this a sign of depth. TotesMagoat considers it Thursday.",
+    "Hurts So Good: Deebo Samuel Sr. 9.50 counted. The Los Angeles Chargers D/ST 14.00 and Kaelon Black 9.10 did not. Wasted Production: 23.10, the most of any team still alive in round one. It's the second straight week the Chargers D/ST put up double digits on the Hurts So Good bench, after 15.00 in Week 14. This week's 14.00 is 3.26 times MakeItRains' round-one deficit of 4.30. Ivana calls that a Deficit Coverage Ratio and thinks it's predictive of nothing.",
+    "Picken Weiners: George Kittle 13.80 counted, 0.00 wasted. Wasted Production: zero. Ivana would like it on the record that the commissioner had the most efficient Thursday in the league. She would also like it on the record that he had exactly one player in the game."
    ]
   }
  ],
@@ -1065,12 +1072,12 @@
   {
    "p": "Cam Ward",
    "team": "Picken Weiners",
-   "t": "22.54 on the Picken Weiners bench in Week 14 behind Patrick Mahomes' 13.92, after 25.42 and 28.10 the two weeks before. Now he's the backup in a playoff game where he'll be locked on Sunday before the starter takes the field Monday night."
+   "t": "22.54 on the Picken Weiners bench in Week 14 behind Patrick Mahomes' 13.92, after 25.42 and 28.10 the two weeks before. Sleeper projects him for 18.36 this week to Mahomes' 17.47, and Andy Reid just said nobody in Kansas City is hurt. He's the backup again, in a playoff game, for a quarterback he's outscored three weeks running."
   },
   {
    "p": "Justin Herbert",
    "team": "Lemon Squeezy",
-   "t": "Benched twelve straight weeks by TotesMagoat, Weeks 3 through 14, for 141.74 points nobody counted. Scored 33.58 on the bench in Week 14 while C.J. Stroud started for 13.26. He plays tonight against San Francisco with Lemon Squeezy on a bye, so for once, nobody can bench him."
+   "t": "Benched twelve straight weeks by TotesMagoat, Weeks 3 through 14, for 141.74 points nobody counted. Then threw for 291 yards and two touchdowns Thursday night, 22.44 points, with Lemon Squeezy on a bye. Thirteen straight weeks of points that didn't count. He'd like to go somewhere they do."
   },
   {
    "p": "Raheim Sanders",
@@ -1560,7 +1567,7 @@
     "w": 12,
     "c": "Not So Tight End: TE with the most receptions",
     "win": "",
-    "detail": "Tie at 6 catches among starting TEs: Tyler Warren (MakeItRains, 6 for 63) and Trey McBride (ChuckJ10, 6 for 67). Final, and Sleeper's stats still show the tie. The most catches by any TE was Greg Dulcich's 7, on the Hurts So Good bench. The rules don't cover a tie, so the commish has to rule: split it, or break it on yards (McBride) or fantasy points (McBride, 18.70 to 12.30). Still waiting on Bill_Buttlicker, sixteen days and counting, and the regular season is over.",
+    "detail": "Tie at 6 catches among starting TEs: Tyler Warren (MakeItRains, 6 for 63) and Trey McBride (ChuckJ10, 6 for 67). Final, and Sleeper's stats still show the tie. The most catches by any TE was Greg Dulcich's 7, on the Hurts So Good bench. The rules don't cover a tie, so the commish has to rule: split it, or break it on yards (McBride) or fantasy points (McBride, 18.70 to 12.30). Still waiting on Bill_Buttlicker, seventeen days and counting, and the regular season is over.",
     "st": "ruling"
    },
    {
@@ -8528,7 +8535,7 @@
   ]
  },
  "picks": {
-  "sub": "Playoff round one · Week 15 · updated Thursday",
+  "sub": "Playoff round one · Week 15 · updated Friday",
   "items": [
    {
     "type": "Matchup of the Week",
@@ -8536,12 +8543,12 @@
     "a": "Picken Weiners",
     "b": "Hurts So Good",
     "fav": "Picken Weiners",
-    "line": "-5.1",
-    "proj": "131.2–126.0",
-    "prob": 57,
-    "note": "George Pickens is back in the Picken Weiners lineup. Patrick Mahomes is still in it, on a sore hamstring, playing Monday night after both backups are locked. Jahmyr Gibbs was limited Wednesday and Dan Campbell says playing him is the plan.",
-    "live": "",
-    "when": "Week 15 · Thursday, Dec 17 · Doors at 8:15 PM (George Kittle and Deebo Samuel Sr.) · Last call Monday 8:15 PM",
+    "line": "-8.5",
+    "proj": "130.8–122.3",
+    "prob": 61,
+    "note": "George Kittle beat Deebo Samuel Sr. 13.80 to 9.50 on Thursday and Patrick Mahomes is off the injury report. Now it's Saquon Barkley and the Seattle Seahawks D/ST in Philadelphia Saturday against Jahmyr Gibbs on Sunday night.",
+    "live": "13.80 to 9.50 after Thursday",
+    "when": "Week 15 · Saturday, Dec 19 · Doors at 5 PM (Saquon Barkley, D'Andre Swift and the Seattle Seahawks D/ST) · Last call Monday 8:15 PM",
     "last": {
      "w": 14,
      "a": "Hurts So Good",
@@ -8557,12 +8564,12 @@
     "a": "I Believe in Despair",
     "b": "Prepetente is the GOAT!",
     "fav": "I Believe in Despair",
-    "line": "-14.8",
-    "proj": "115.9–101.1",
-    "prob": 68,
-    "note": "Consolation bracket, lowest projected total of the week. Sleeper has it 113.61 to 113.54 for Prepetente is the GOAT!, and Buccaneer51 is starting Jeremiyah Love while he's still on IR. Arizona says Love should be ready Sunday; I Believe in Despair has been ready for the offseason since Monday.",
-    "live": "",
-    "when": "Week 15 · Thursday, Dec 17 · Doors at 8:15 PM (Brock Purdy, Ladd McConkey, Keenan Allen) · Last call Monday 8:15 PM",
+    "line": "-3.6",
+    "proj": "108.9–105.4",
+    "prob": 55,
+    "note": "Brock Purdy threw three touchdowns and Prepetente is the GOAT! leads a consolation game by 10.28, which is the most Marco_Polo has led anything since October. Buccaneer51 is still starting Jeremiyah Love off IR and benched Keenan Allen's 3.30 to start Ladd McConkey's 4.30. Genius by a point.",
+    "live": "14.30 to 24.58 after Thursday",
+    "when": "Week 15 · Sunday, Dec 20 · Doors at 1 PM (Matthew Stafford, Cam Skattebo, Jeremiyah Love) · Last call Sunday night (T.J. Hockenson)",
     "last": {
      "w": 14,
      "a": "Trevor Have I Ever",
@@ -8578,12 +8585,12 @@
     "a": "Ceedees ships coming! 🏆",
     "b": "Trevor Have I Ever",
     "fav": "Ceedees ships coming! 🏆",
-    "line": "-29.6",
-    "proj": "156.2–126.5",
-    "prob": 83,
-    "note": "RedDevil904 fixed everything: Kirk Cousins for Trevor Lawrence, Colby Parkinson for Tucker Kraft, the Washington Commanders D/ST off waivers. It still isn't close on paper. Ceedees ships coming! 🏆 gets Dak Prescott and CeeDee Lamb back from bye.",
+    "line": "-32.6",
+    "proj": "156.2–123.5",
+    "prob": 85,
+    "note": "The Eagles ruled out Dallas Goedert and he's still the Trevor Have I Ever tight end. Until RedDevil904 swaps him for Nate Boerkircher, Ceedees ships coming! 🏆 is playing ten on nine.",
     "live": "",
-    "when": "Week 15 · Sunday, Dec 20 · Doors at 1 PM · Last call Monday 8:15 PM (Kenneth Walker III and the Kansas City Chiefs D/ST)",
+    "when": "Week 15 · Saturday, Dec 19 · Doors Saturday (James Cook III vs. Chicago; Dallas Goedert ruled out) · Last call Monday 8:15 PM (Kenneth Walker III and the Kansas City Chiefs D/ST)",
     "last": {
      "w": 14,
      "a": "Picken Weiners",
@@ -8596,7 +8603,7 @@
   ]
  },
  "proj": {
-  "sub": "Regular season final · title odds from 50,000 bracket simulations · updated Thursday",
+  "sub": "Regular season final · title odds from 50,000 bracket simulations · updated Friday",
   "rows": [
    {
     "team": "Lemon Squeezy",
@@ -8695,7 +8702,7 @@
     "seed": "—"
    }
   ],
-  "out": "I Believe in Despair, Mean Machine, Prepetente is the GOAT!, Hanging with Hernandez, Chubb So Big I Waddle and Young Love Hunters: 0%, eliminated. The regular season is over and every seed is final. Title odds from 50,000 runs of the real Sleeper bracket, each team's weekly score drawn from its own 2026 average and spread (Week 15 nudged for Jahmyr Gibbs; Trevor Have I Ever nudged all three weeks for Tucker Kraft): Lemon Squeezy 50.7%, 50 Shades of Rae 28.4%, Ceedees ships coming! 🏆 15.7%, Picken Weiners 3.1%, Hurts So Good 1.4%, Trevor Have I Ever 0.8%."
+  "out": "I Believe in Despair, Mean Machine, Prepetente is the GOAT!, Hanging with Hernandez, Chubb So Big I Waddle and Young Love Hunters: 0%, eliminated. The regular season is over and every seed is final. Title odds from 50,000 runs of the real Sleeper bracket with Thursday's Week 15 points locked in and season averages for the starters still to play, each team's weekly score drawn from its own 2026 average and spread (nudged for Jahmyr Gibbs and for Dallas Goedert sitting out in the Trevor Have I Ever lineup): Lemon Squeezy 50.8%, 50 Shades of Rae 28.4%, Ceedees ships coming! 🏆 16.1%, Picken Weiners 3.0%, Hurts So Good 1.1%, Trevor Have I Ever 0.7%."
  },
  "rip": {
   "title": "R.I.P.",
