@@ -1,9 +1,6 @@
 {
- "kicker": "The League Office",
- "title": "House Rules",
- "dek": "The constitution of The League of Ordinary Gentlemen. Every gentleman in the club plays by these, and nobody gets to say he didn't know.",
- "updated": "Updated Dec 27, 2026",
- "note": "Changes are voted on in the Sleeper chat and added to the Amendment History at the bottom.",
+ "updated": "Last amended December 27, 2026",
+ "note": "Amendments are voted on in the Sleeper chat and entered in the Record of Amendments.",
  "sections": [
   {
    "id": "officers",
@@ -496,7 +493,7 @@
   },
   {
    "id": "history",
-   "t": "Amendment History",
+   "t": "Record of Amendments",
    "sub": "Every change, newest first",
    "blocks": [
     {
@@ -611,5 +608,16 @@
     }
    ]
   }
+ ],
+ "preamble": "We the Gentlemen of the League, in order to form a more competitive league, establish fair trades, insure honest lineups, provide for the common trash talk, promote the general welfare of our rosters, and secure the trophy for ourselves and our dynasties, do ordain and establish this Constitution for The League of Ordinary Gentlemen.",
+ "keepers": [
+  [
+   "Tyler Allen",
+   "Commissioner"
+  ],
+  [
+   "Charlie Jones",
+   "Co-Commissioner"
+  ]
  ]
 }
