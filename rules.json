@@ -69,14 +69,14 @@
         "$50"
        ],
        [
-        "Weekly payout, weeks 1 to 14",
-        "$20 a week ($280 total)"
+        "Weekly payouts, weeks 1 to 14 (two in week 14)",
+        "$20 each, 15 payouts ($300 total)"
        ]
       ]
      }
     },
     {
-     "pending": "The payouts above add up to $580, so $20 of the $600 pot isn't assigned yet. The weekly $20 is assumed to go to the top scorer that week."
+     "p": "The whole pot is paid out: $250 + $50 + $300 = $600. Each weekly $20 goes to the top scorer that week, and in week 14 the top two scorers each get $20."
     },
     {
      "ul": [
@@ -173,7 +173,7 @@
         "Regular season FAAB resets to $1,000"
        ],
        [
-        "Week 11 or week 13 (still being decided)",
+        "Week 13",
         "Trade deadline"
        ],
        [
@@ -186,9 +186,6 @@
        ]
       ]
      }
-    },
-    {
-     "pending": "Trade deadline: week 11 or week 13."
     }
    ]
   },
@@ -277,13 +274,74 @@
      }
     },
     {
+     "p": "**Starting in 2027,** the draft is linear. Round 1 follows the table above. Rounds 2 to 5 all use the order below, which goes by pairs of finish, worst pair first. Inside each pair, the team that picked earlier in round 1 picks first."
+    },
+    {
+     "table": {
+      "head": [
+       "Pick",
+       "Rounds 2 to 5 (from 2027)"
+      ],
+      "rows": [
+       [
+        "1",
+        "12th"
+       ],
+       [
+        "2",
+        "11th"
+       ],
+       [
+        "3",
+        "9th"
+       ],
+       [
+        "4",
+        "10th"
+       ],
+       [
+        "5",
+        "7th"
+       ],
+       [
+        "6",
+        "8th"
+       ],
+       [
+        "7",
+        "5th"
+       ],
+       [
+        "8",
+        "6th"
+       ],
+       [
+        "9",
+        "3rd"
+       ],
+       [
+        "10",
+        "4th"
+       ],
+       [
+        "11",
+        "2nd"
+       ],
+       [
+        "12",
+        "1st"
+       ]
+      ]
+     }
+    },
+    {
      "ul": [
-      "**Starting in 2027,** the draft is linear. Round 1 follows the table above. Rounds 2 to 5 go in straight reverse order of finish every round, so 12th place picks first and the champion picks last.",
+      "**2026 draft:** a snake, with round 1 from the first table.",
       "Draft picks can be traded, up to 3 drafts ahead, including conditional picks. Trades can include picks, players and FAAB."
      ]
     },
     {
-     "pending": "Rounds 2 to 5 in reverse order of finish, and the 2026 draft staying a snake with round 1 from the table above."
+     "pending": "Whether the 2026 draft stays a snake."
     }
    ]
   },
@@ -454,11 +512,11 @@
       "rows": [
        [
         "12-27-26",
-        "Constitution rewritten and cleaned up"
+        "Constitution rewritten and cleaned up; trade deadline confirmed at week 13"
        ],
        [
         "12-27-26",
-        "Round 1 draft order set by final finish; linear draft starting 2027"
+        "Round 1 draft order set by final finish; linear draft starting 2027, rounds 2 to 5 by pairs of finish"
        ],
        [
         "12-27-26",
@@ -482,7 +540,7 @@
        ],
        [
         "12-27-26",
-        "Buy-in and payouts posted by the commissioner before each season"
+        "Buy-in and payouts posted by the commissioner before each season; week 14 pays two weekly payouts"
        ],
        [
         "4/2024",
