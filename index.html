@@ -482,7 +482,9 @@ tr.file>td{background:var(--deep)!important;padding:0}
 .cn table.t{margin:6px 0 18px;font-family:"IM Fell English",Georgia,serif;font-size:16px}
 .cn table.t th{color:var(--brn);border-bottom:1px solid var(--brn);font:400 14px/1.2 "IM Fell English SC",Georgia,serif;letter-spacing:.06em;text-transform:none}
 .cn table.t td{border-bottom:1px solid rgba(110,75,31,.35);color:var(--ink);white-space:normal}
-.cn table.t tr:nth-child(even) td{background:rgba(110,75,31,.06)}
+.cn table.t tbody tr:nth-child(even){background:rgba(110,75,31,.08)}
+.cn table.t td.nw{white-space:nowrap}
+.cn-vow{margin:22px auto 0;max-width:46ch;text-align:center;font:italic 400 19px/1.5 "IM Fell English",Georgia,serif;color:var(--ink)}
 .cn-pend{margin:0 0 14px;padding:10px 14px;border:1px dashed #8C2F1C;color:#7A2414;font-style:italic}
 .cn-link{color:#7A2414}
 .cn-attest{margin-top:40px;padding-top:18px;border-top:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;text-align:center}
@@ -928,13 +930,14 @@ h1,h3,.hl{overflow-wrap:anywhere}
         var sec=function(t){n++;return '<p class="cn-sec"><span class="n">Section '+n+'.</span>'+rlText(t)+'</p>';};
         if(b.ul) return b.ul.map(sec).join("");
         if(b.ol) return b.ol.map(sec).join("");
-        if(b.table) return '<div class="scroll"><table class="t"><thead><tr>'+b.table.head.map(function(c){return '<th>'+esc(c)+'</th>';}).join("")+'</tr></thead><tbody>'+b.table.rows.map(function(r){return '<tr>'+r.map(function(c){return '<td>'+esc(c)+'</td>';}).join("")+'</tr>';}).join("")+'</tbody></table></div>';
+        if(b.table) return '<div class="scroll"><table class="t"><thead><tr>'+b.table.head.map(function(c){return '<th>'+esc(c)+'</th>';}).join("")+'</tr></thead><tbody>'+b.table.rows.map(function(r){return '<tr>'+r.map(function(c){return '<td'+(String(c).length<=10?' class="nw"':'')+'>'+esc(c)+'</td>';}).join("")+'</tr>';}).join("")+'</tbody></table></div>';
         if(b.pending) return '<p class="cn-pend">Not yet ratified: '+rlText(b.pending)+'</p>';
         var m=/^\*\*([^*]+)\*\*$/.exec(b.p);
         if(m) return '<h3>'+esc(m[1].replace(/\.$/,""))+'</h3>'+(b.taxi&&taxi?'<p class="cn-sec"><a class="cn-link" href="#taxi">See every taxi squad at The Taxi Stand</a></p>':'');
         return sec(b.p);}).join("");}
     arts.forEach(function(x,i){h+='<section class="cn-art" id="rl-'+esc(x.id)+'"><h2><small>Article '+roman(i+1)+'</small>'+esc(x.t)+'</h2>'+blocks(x.blocks)+'</section>';});
     if(hist) h+='<section class="cn-art" id="rl-history"><h2><small>The Record</small>'+esc(hist.t)+'</h2>'+blocks(hist.blocks)+'</section>';
+    if(RL.vow) h+='<p class="cn-vow">'+esc(RL.vow)+'</p>';
     h+='<div class="cn-attest">'+(RL.keepers||[]).map(function(k){return '<div>'+esc(k[0])+'<small>'+esc(k[1])+'</small></div>';}).join("")+'</div><p class="cn-foot">'+esc(RL.updated)+'. '+esc(RL.note)+'</p></article></div>';
     return h;
   }
