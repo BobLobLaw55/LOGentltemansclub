@@ -452,6 +452,37 @@ tr.file>td{background:var(--deep)!important;padding:0}
 @media (max-width:560px){.wall,.mill{grid-template-columns:1fr}.sec-head h2{font-size:26px}}
 </style>
 
+<style id="taxi">
+.tx-sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:6px 0 18px}
+.tx-sum div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.tx-sum b{display:block;font:700 30px/1 var(--display);color:var(--fg)}
+.tx-sum small{display:block;margin-top:4px;font-size:11px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--dim)}
+.tx-sum .over b{color:#FF8A7A}
+.tx-alert{border:1px solid #A3321B;background:var(--velvet);border-radius:10px;padding:12px 14px;margin:0 0 18px}
+.tx-alert h3{margin:0 0 6px;font:700 20px/1.15 var(--display);letter-spacing:.02em;color:#FFD2C8}
+.tx-alert ul{margin:0;padding-left:18px;color:var(--soft)}
+.tx-teams{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.tx-team{background:var(--panel);border:1px solid var(--line);border-top:2px solid var(--ink-line);border-radius:10px;padding:12px 14px;min-width:0}
+.tx-team.has-over{border-top-color:#FF8A7A}
+.tx-th{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:6px}
+.tx-th h3{margin:0;font:700 21px/1.15 var(--display);letter-spacing:.02em;min-width:0;overflow-wrap:anywhere}
+.tx-th h3 a{text-decoration:none}
+.tx-th .own{display:block;font:400 12px/1.3 var(--body);color:var(--dim);letter-spacing:0}
+.tx-spots{flex:none;font-size:12px;font-weight:700;color:var(--soft);white-space:nowrap}
+.tx-list{list-style:none;margin:0;padding:0}
+.tx-list li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 0;border-top:1px solid var(--line)}
+.tx-p{min-width:0}
+.tx-p b{display:block;font-weight:700;overflow-wrap:anywhere}
+.tx-p small{display:block;font-size:12px;color:var(--dim)}
+.tx-yr{flex:none;font-weight:800;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;padding:3px 9px;border:1px solid currentColor;border-radius:4px;white-space:nowrap}
+.tx-yr.y1{color:var(--green)} .tx-yr.y2{color:var(--gold)}
+.tx-yr.over{color:#FFD2C8;background:#A3321B;border-color:#A3321B}
+.tx-yr.unk{color:var(--dim)}
+.tx-empty{margin:4px 0 0;color:var(--dim);font-size:14px}
+.tx-rule{margin-top:18px;padding:12px 14px;border:1px dashed var(--sign);border-radius:10px;color:var(--soft);font-size:14px}
+.tx-rule b{color:var(--fg)}
+@media (max-width:720px){.tx-teams{grid-template-columns:1fr}.tx-sum b{font-size:26px}}
+</style>
 <style id="playoffs">
 /* VIP Room (brackets, title odds), Bounced, Back Room games, sponsors, bottom tab bar */
 body{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
@@ -665,6 +696,7 @@ h1,h3,.hl{overflow-wrap:anywhere}
   <section class="page" id="p-bracket" hidden></section>
   <section class="page" id="p-where" hidden></section>
   <section class="page" id="p-games" hidden></section>
+  <section class="page" id="p-taxi" hidden></section>
   <div class="share-end"><button class="share" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M8 7.5 12 3.5l4 4M5 12v8h14v-8"/></svg><span>Share</span></button></div>
 </main>
 
@@ -868,7 +900,96 @@ h1,h3,.hl{overflow-wrap:anywhere}
     var Y=D.dyn; if(!Y) return home();
     var h='<div class="sec">'+head("Pick Ledger",Y.picksNote)+'<div class="scroll"><table class="t"><thead><tr><th>Team</th>'+Y.years.map(function(y){return '<th>'+esc(y)+'</th>';}).join("")+'<th>1sts</th></tr></thead><tbody>'+Y.picks.map(function(r){return '<tr><td class="tm">'+tlink(r[0])+'<span class="own">'+esc(r[1])+'</span></td>'+r[2].map(function(c){return '<td class="pk">'+esc(c)+'</td>';}).join("")+'<td class="num">'+esc(r[3])+'</td></tr>';}).join("")+'</tbody></table></div></div>';
     h+='<div class="sec">'+head("Window Check",Y.windowNote)+'<div class="scroll"><table class="t"><thead><tr><th>Team</th><th>Record</th><th>Core age</th><th>Window</th><th>The take</th></tr></thead><tbody>'+Y.window.map(function(r){return '<tr><td class="tm">'+tlink(r[0])+'<span class="own">'+esc(r[1])+'</span></td><td class="num">'+esc(r[2])+'</td><td class="num">'+esc(r[3])+'</td><td><span class="win '+esc(r[4]).toLowerCase().replace(/[^a-z]/g,"")+'">'+esc(r[4])+'</span></td><td class="take">'+esc(r[5])+'</td></tr>';}).join("")+'</tbody></table></div></div>';
-    if(Y.taxi&&Y.taxi.length) h+='<div class="sec">'+head("Taxi Squad Watch",Y.taxiNote)+'<div class="grid">'+Y.taxi.map(function(x){return '<div class="item"><div class="kicker">'+esc(x.tag)+'</div><h3>'+esc(x.p)+'</h3><p>'+esc(x.t)+'</p></div>';}).join("")+'</div></div>';
+    if(Y.taxi&&Y.taxi.length) h+='<div class="sec">'+head("Taxi Squad Watch",Y.taxiNote,["Every taxi squad","#taxi"])+'<div class="grid">'+Y.taxi.map(function(x){return '<div class="item"><div class="kicker">'+esc(x.tag)+'</div><h3>'+esc(x.p)+'</h3><p>'+esc(x.t)+'</p></div>';}).join("")+'</div></div>';
+    return h;
+  }
+  /* ---------- The Taxi Stand: every taxi squad, live from Sleeper ----------
+     The counting rule lives in taxi.json (maxYears, the rule text, and per-player fixes),
+     so changing how years count never means touching this file. */
+  var TX={state:"idle",teams:null,rule:null,err:""};
+  function txJ(u){return fetch(u).then(function(r){if(!r.ok) throw new Error(r.status);return r.json();});}
+  function txPlayer(id){
+    var key="ogclub-taxi-p-"+id,c=null;
+    try{c=JSON.parse(localStorage.getItem(key)||"null");}catch(e){}
+    if(c&&c.at>Date.now()-864e5) return Promise.resolve(c.p);
+    return txJ("https://api.sleeper.com/players/nfl/"+encodeURIComponent(id)).then(function(p){
+      var keep={first_name:p.first_name,last_name:p.last_name,position:p.position,team:p.team,years_exp:p.years_exp,rookie_year:p.rookie_year||(p.metadata&&p.metadata.rookie_year)||null};
+      try{localStorage.setItem(key,JSON.stringify({at:Date.now(),p:keep}));}catch(e){}
+      return keep;}).catch(function(){return c?c.p:null;});
+  }
+  function loadTaxi(){
+    if(TX.state==="loading") return; TX.state="loading";
+    var S="https://api.sleeper.app/v1/",rule;
+    txJ("taxi.json?"+Date.now()).catch(function(){return {};}).then(function(r){
+      rule=r||{};rule.maxYears=+rule.maxYears||2;rule.overrides=rule.overrides||{};
+      return Promise.all([txJ(S+"state/nfl"),txJ(S+"league/"+LEAGUE)]);
+    }).then(function(a){
+      var st=a[0],lg=a[1],id=LEAGUE;
+      /* After the league rolls over to a new season in Sleeper, follow it to the new league */
+      if(+st.league_season>+lg.season){
+        return txJ(S+"league/"+LEAGUE+"/users").then(function(U){
+          var boss=U.filter(function(u){return u.is_owner;})[0];if(!boss) return [st,lg];
+          return txJ(S+"user/"+boss.user_id+"/leagues/nfl/"+st.league_season).then(function(L){
+            var nx=L.filter(function(x){return x.previous_league_id===LEAGUE;})[0];return [st,nx||lg];}).catch(function(){return [st,lg];});
+        });}
+      return [st,lg];
+    }).then(function(a){
+      var st=a[0],lg=a[1],id=lg.league_id;
+      rule.season=+lg.season;rule.nflSeason=+st.season||rule.season;
+      rule.slots=(lg.settings&&lg.settings.taxi_slots)||rule.slots||5;
+      return Promise.all([txJ(S+"league/"+id+"/rosters"),txJ(S+"league/"+id+"/users")]);
+    }).then(function(a){
+      var R=a[0],U={};a[1].forEach(function(u){U[u.user_id]=u;});
+      var ids=[];R.forEach(function(r){(r.taxi||[]).forEach(function(p){ids.push(p);});});
+      var P={};
+      return Promise.all(ids.map(function(id){return txPlayer(id).then(function(p){P[id]=p;});})).then(function(){
+        TX.teams=R.map(function(r){
+          var u=U[r.owner_id]||{},un=u.display_name||"Open seat",nm=teamOf(un)||(u.metadata&&u.metadata.team_name)||un;
+          return {team:nm,own:un,players:(r.taxi||[]).map(function(id){return txYear(id,P[id],rule);}).sort(function(x,y){return (y.year||0)-(x.year||0);})};});
+        var order=(D.standings||[]).map(function(x){return x[1];});
+        TX.teams.sort(function(x,y){var i=order.indexOf(x.own),j=order.indexOf(y.own);return (i<0?99:i)-(j<0?99:j);});
+        TX.rule=rule;TX.state="ok";
+      });
+    }).catch(function(e){TX.state="err";TX.err=String(e&&e.message||e);}).then(function(){
+      var el=document.getElementById("p-taxi");if(el&&!el.hidden){el.innerHTML=taxiPage();lightSigns(el);}
+    });
+  }
+  /* Year 1 = the player's rookie NFL season, year 2 = his second, and so on.
+     Sleeper doesn't record the day a player went on taxi, so NFL experience is the count. */
+  function txYear(id,p,rule){
+    var o=rule.overrides[id]||{},x={id:id,name:o.name||"Player "+id,pos:"",nfl:"",rookie:null,year:null,note:o.note||""};
+    if(p){x.name=o.name||((p.first_name||"")+" "+(p.last_name||"")).trim()||x.name;x.pos=p.position||"";x.nfl=p.team||"FA";
+      x.rookie=+p.rookie_year||(p.years_exp!=null?rule.nflSeason-(+p.years_exp):null);}
+    if(o.rookie) x.rookie=+o.rookie;
+    if(x.rookie) x.year=rule.season-x.rookie+1;
+    if(o.year) x.year=+o.year;
+    return x;
+  }
+  function txBadge(x,max){
+    if(!x.year) return '<span class="tx-yr unk">Year ?</span>';
+    if(x.year>max) return '<span class="tx-yr over">Over · Yr '+x.year+'</span>';
+    return '<span class="tx-yr y'+(x.year===1?1:2)+'">Year '+x.year+'</span>';
+  }
+  function taxiPage(){
+    var top='<div class="sec"><div class="kicker">Fresh Talent</div><h1>The Taxi Stand</h1><p class="dek">Every rookie in the club waiting on a ride to the main floor. Who just got here, who\'s on his last year, and who\'s overstayed his welcome.</p>';
+    if(TX.state!=="ok"){
+      if(TX.state==="idle"||TX.state==="loading"){loadTaxi();return top+'<p class="tx-empty">Calling Sleeper for every taxi squad…</p></div>';}
+      return top+'<p class="tx-empty">Couldn\'t reach Sleeper just now. Refresh the page to try again.</p></div>';}
+    var r=TX.rule,max=r.maxYears,all=[];TX.teams.forEach(function(t){t.players.forEach(function(x){all.push([x,t]);});});
+    var n=function(f){return all.filter(function(a){return f(a[0]);}).length;};
+    var over=all.filter(function(a){return a[0].year>max;});
+    var h=top+'<div class="tx-sum"><div><b>'+n(function(x){return x.year===1;})+'</b><small>Year 1</small></div><div><b>'+n(function(x){return x.year===max;})+'</b><small>Year '+max+' · last year</small></div><div class="over"><b>'+over.length+'</b><small>Over '+max+' years</small></div></div>';
+    if(over.length) h+='<div class="tx-alert"><h3>Overstayed: promote or drop</h3><ul>'+over.map(function(a){return '<li><b>'+esc(a[0].name)+'</b> on '+esc(a[1].team)+' ('+esc(a[1].own)+'), year '+a[0].year+'</li>';}).join("")+'</ul></div>';
+    h+='<div class="tx-teams">'+TX.teams.map(function(t){
+      var bad=t.players.some(function(x){return x.year>max;});
+      return '<div class="tx-team'+(bad?' has-over':'')+'"><div class="tx-th"><h3>'+tlink(t.team)+'<span class="own">'+esc(t.own)+'</span></h3><span class="tx-spots">'+t.players.length+' of '+r.slots+' spots</span></div>'+
+        (t.players.length?'<ul class="tx-list">'+t.players.map(function(x){
+          var sub=[x.pos,x.nfl].filter(Boolean).join(" · ")+(x.rookie?' · '+x.rookie+' rookie':'');
+          if(x.year===max) sub+=' · promote or drop before next season';
+          if(x.note) sub+=' · '+x.note;
+          return '<li><div class="tx-p"><b>'+esc(x.name)+'</b><small>'+esc(sub)+'</small></div>'+txBadge(x,max)+'</li>';}).join("")+'</ul>':'<p class="tx-empty">Nobody waiting on a cab.</p>')+'</div>';}).join("")+'</div>';
+    h+='<div class="tx-rule"><b>House rule:</b> '+esc(r.ruleText||"Rookies only. A player can stay on taxi for "+max+" years, then he has to be rostered or dropped.")+' '+esc(r.countText||"")+'</div>';
+    h+='<p class="disclaim">Pulled live from Sleeper every time you open this page.</p></div>';
     return h;
   }
   /* ---------- playoff edition ---------- */
@@ -951,7 +1072,7 @@ h1,h3,.hl{overflow-wrap:anywhere}
       LIVE.wb=a[1];LIVE.lb=a[2];
       [15,16,17].forEach(function(w,i){if(a[3+i]){var o={};a[3+i].forEach(function(m){o[m.roster_id]=m.points;});var any=a[3+i].some(function(m){return m.points>0;});if(any) LIVE.scores[w]=o;}});
       route(true);});}
-  var pages=["games","bracket","where","home","recap","rankings","teams","team","rumors","trades","history","lines","story","opinion","col","payouts","hof","commish","rip","dynasty","deals"];
+  var pages=["games","bracket","where","taxi","home","recap","rankings","teams","team","rumors","trades","history","lines","story","opinion","col","payouts","hof","commish","rip","dynasty","deals"];
   function route(keep){
     if(!D) return; keep=keep===true;
     var h=(location.hash||"#home").slice(1), view=h, arg=null;
@@ -967,7 +1088,7 @@ h1,h3,.hl{overflow-wrap:anywhere}
     if(view==="rumors") view="opinion";
     if(view==="trades"||view==="lines"||view==="commish") view="home";
     if(pages.indexOf(view)<0) view="home";
-    var html={games:function(){return window.FPGames?FPGames.page(arg):home();},bracket:bracketPage,where:function(){return wherePage(arg);},home:home,recap:recap,rankings:rankings,teams:teams,team:function(){return team(arg);},rumors:rumors,trades:trades,history:history,lines:home,story:function(){return story(arg);},opinion:opinion,col:function(){return column(arg);},payouts:payouts,hof:hof,commish:home,rip:ring,dynasty:dynasty,deals:deals}[view]();
+    var html={games:function(){return window.FPGames?FPGames.page(arg):home();},bracket:bracketPage,where:function(){return wherePage(arg);},taxi:taxiPage,home:home,recap:recap,rankings:rankings,teams:teams,team:function(){return team(arg);},rumors:rumors,trades:trades,history:history,lines:home,story:function(){return story(arg);},opinion:opinion,col:function(){return column(arg);},payouts:payouts,hof:hof,commish:home,rip:ring,dynasty:dynasty,deals:deals}[view]();
     pages.forEach(function(p){var el=document.getElementById("p-"+p);el.hidden=(p!==view);if(p===view){ el.innerHTML=html; try{ mark(el); }catch(e){} lightSigns(el); if(window.FPAds) FPAds.place(el,view,keep); }});
     if(window.FPGames){if(view==="games"){if(arg) FPGames.start(arg);else FPGames.rec();}else FPGames.stop();}
     if(!keep) window.scrollTo(0,0);
@@ -1049,8 +1170,9 @@ h1,h3,.hl{overflow-wrap:anywhere}
     <li><a href="#payouts"><b>The Tip Jar</b><small>Weekly payouts</small></a></li>
     <li><a href="#deals"><b>Private Dances</b><small>Trade history</small></a></li>
     <li><a href="#dynasty"><b>Fresh Talent</b><small>Picks, windows, taxi</small></a></li>
+    <li><a href="#taxi"><b>The Taxi Stand</b><small>Every taxi squad, year by year</small></a></li>
     <li><a href="#hof"><b>Legends' Lounge</b><small>Hall of Fame and history</small></a></li>
-    <li class="wide"><a href="#rip"><b>Last Call</b><small>R.I.P., former members</small></a></li>
+    <li><a href="#rip"><b>Last Call</b><small>R.I.P., former members</small></a></li>
   </ul>
 </div>
 <script>

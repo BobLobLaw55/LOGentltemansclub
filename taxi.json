@@ -1,0 +1,8 @@
+{
+  "about": "Settings for The Taxi Stand page (#taxi). The page reads every taxi squad live from Sleeper each time it opens and uses these settings to count years. To fix one player, add his Sleeper player ID under overrides, e.g. \"12345\": {\"year\": 1, \"note\": \"commish ruling\"}. You can also set \"rookie\" (his rookie season) or \"name\".",
+  "maxYears": 2,
+  "ruleText": "Rookies only. A taxi player can stay on taxi for 2 years. After that he has to be rostered or dropped.",
+  "countText": "How years count here: a player's rookie NFL season is year 1, his second season is year 2, and year 3 or later is over the limit. Sleeper doesn't record when a player was put on taxi, so the count comes from NFL experience.",
+  "slots": 5,
+  "overrides": {}
+}
