@@ -1,0 +1,624 @@
+{
+ "updated": "Last amended December 27, 2026",
+ "note": "Amendments are voted on in the Sleeper chat and entered in the Record of Amendments.",
+ "sections": [
+  {
+   "id": "officers",
+   "t": "Officers",
+   "sub": "Who runs the room",
+   "blocks": [
+    {
+     "ul": [
+      "**Commissioner:** Tyler Allen",
+      "**Co-Commissioner:** Charlie Jones"
+     ]
+    },
+    {
+     "p": "The commissioner and co-commissioner rule together on anything this constitution doesn't cover. Any manager can appeal that ruling to a league vote, and a majority of the league (7 of 12) overturns it."
+    },
+    {
+     "p": "Rule changes are proposed, voted on and announced in the Sleeper league chat, then added to the Amendment History."
+    }
+   ]
+  },
+  {
+   "id": "members",
+   "t": "Membership",
+   "sub": "Twelve seats, no standing room",
+   "blocks": [
+    {
+     "ol": [
+      "The league has twelve (12) teams.",
+      "Managers in good standing are invited back each year.",
+      "New managers are added by the commissioner, from other managers' suggestions or his own. The league keeps at least 2 alternates on standby.",
+      "Changing the league size is decided at the offseason meeting and needs every manager to agree.",
+      "To leave, tell the commissioner or co-commissioner. Your roster goes to the next alternate right away.",
+      "If a team is abandoned midseason after week 4, the alternate takes it over. That alternate can win the championship but can't get the last place trophy or punishment."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "t": "Buy-in and Payouts",
+   "sub": "The cover charge and the tip jar",
+   "blocks": [
+    {
+     "p": "Before each season, the commissioner posts that year's buy-in and payouts in the Sleeper chat and on this site. That year's posted numbers are the ones that count, and they can change from year to year."
+    },
+    {
+     "table": {
+      "head": [
+       "2026 season",
+       "Amount"
+      ],
+      "rows": [
+       [
+        "Buy-in, per team",
+        "$50 ($600 total)"
+       ],
+       [
+        "Champion",
+        "$250"
+       ],
+       [
+        "Runner-up",
+        "$50"
+       ],
+       [
+        "Weekly payouts, weeks 1 to 14 (two in week 14)",
+        "$20 each, 15 payouts ($300 total)"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "The whole pot is paid out: $250 + $50 + $300 = $600. Each weekly $20 goes to the top scorer that week, and in week 14 the top two scorers each get $20."
+    },
+    {
+     "ul": [
+      "The buy-in is due by the start of the rookie draft. Late payments add $5 for each month late, and that money goes to the winner.",
+      "Raising the buy-in takes a league vote: 75% for a raise of $20 or less, and every manager for a raise of more than $20."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trophy",
+   "t": "The Trophy",
+   "sub": "Handle with care",
+   "blocks": [
+    {
+     "ul": [
+      "The champion keeps the trophy until the next championship game.",
+      "After that game, last year's champion has one week to set up getting the trophy to the new champion, and pays to transport it. The two champions work out the handoff together so it arrives on time.",
+      "Anyone who loses or damages the trophy pays to replace it."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conduct",
+   "t": "Conduct",
+   "sub": "Dress code: show up",
+   "blocks": [
+    {
+     "p": "Every manager is expected to be active and to play to win. Managers who ignore their team or the league will be removed."
+    },
+    {
+     "ul": [
+      "Set a lineup every week.",
+      "Vote in every league poll.",
+      "Check the league at least once a week during the season and at least once a month in the offseason.",
+      "Use the league chat to talk to the league, and check it for announcements.",
+      "Stay active on waivers, in trade talks and in the chat all year.",
+      "Collusion is never acceptable and gets a manager removed from the league."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "calendar",
+   "t": "League Calendar",
+   "sub": "The club's hours",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "When",
+       "What happens"
+      ],
+      "rows": [
+       [
+        "Last weekend in April",
+        "Offseason meeting"
+       ],
+       [
+        "Before the rookie draft",
+        "Commissioner posts buy-in and payouts"
+       ],
+       [
+        "Day before the rookie draft",
+        "Rosters expand to 40"
+       ],
+       [
+        "Last weekend in May",
+        "Rookie draft starts (slow draft)"
+       ],
+       [
+        "One week after the rookie draft",
+        "Waivers open, offseason FAAB set to $1,000"
+       ],
+       [
+        "Wednesday after preseason game 1",
+        "Cut roster to 35"
+       ],
+       [
+        "Wednesday after preseason game 2",
+        "Cut roster to 30"
+       ],
+       [
+        "Wednesday after preseason game 3",
+        "Cut roster to 25, taxi deadline"
+       ],
+       [
+        "Tuesday before opening Thursday",
+        "Waivers switch to regular season waivers"
+       ],
+       [
+        "Opening day of the NFL season",
+        "Regular season FAAB resets to $1,000"
+       ],
+       [
+        "Week 13",
+        "Trade deadline"
+       ],
+       [
+        "Weeks 15 to 17",
+        "Playoffs, championship in week 17"
+       ],
+       [
+        "Monday after week 18",
+        "Trading reopens"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "playoffs",
+   "t": "Playoffs and Final Standings",
+   "sub": "Who gets the VIP room",
+   "blocks": [
+    {
+     "ol": [
+      "Six (6) teams make the playoffs, which run weeks 15 to 17. The top two seeds get a first-round bye.",
+      "The other six teams play in the toilet bowl.",
+      "Places 1 to 6 come from the playoff bracket. Places 7 to 12 come from the toilet bowl bracket.",
+      "If a place can't be settled by a bracket game, the team with more total points finishes higher."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "draft",
+   "t": "Rookie Draft",
+   "sub": "Fresh talent, fair order",
+   "blocks": [
+    {
+     "p": "Each offseason the league holds a 5-round rookie and free agent draft. It has been a slow draft since 2023, with 24 hours per pick unless the commissioner posts a different clock before the draft."
+    },
+    {
+     "p": "The first round goes by where each team finished. Finishing near the top still pays off, and teams that win late in the season pick ahead of teams that lose out, so there's no reason to tank."
+    },
+    {
+     "table": {
+      "head": [
+       "Finish",
+       "Round 1 pick"
+      ],
+      "rows": [
+       [
+        "1st",
+        "12"
+       ],
+       [
+        "2nd",
+        "11"
+       ],
+       [
+        "3rd",
+        "9"
+       ],
+       [
+        "4th",
+        "10"
+       ],
+       [
+        "5th",
+        "7"
+       ],
+       [
+        "6th",
+        "8"
+       ],
+       [
+        "7th",
+        "1"
+       ],
+       [
+        "8th",
+        "6"
+       ],
+       [
+        "9th",
+        "4"
+       ],
+       [
+        "10th",
+        "5"
+       ],
+       [
+        "11th",
+        "3"
+       ],
+       [
+        "12th",
+        "2"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "**Starting in 2026,** the draft is linear. Round 1 follows the table above. Rounds 2 to 5 all use the order below, which goes by pairs of finish, worst pair first. Inside each pair, the team that picked earlier in round 1 picks first."
+    },
+    {
+     "table": {
+      "head": [
+       "Pick",
+       "Rounds 2 to 5 (from 2026)"
+      ],
+      "rows": [
+       [
+        "1",
+        "12th"
+       ],
+       [
+        "2",
+        "11th"
+       ],
+       [
+        "3",
+        "9th"
+       ],
+       [
+        "4",
+        "10th"
+       ],
+       [
+        "5",
+        "7th"
+       ],
+       [
+        "6",
+        "8th"
+       ],
+       [
+        "7",
+        "5th"
+       ],
+       [
+        "8",
+        "6th"
+       ],
+       [
+        "9",
+        "3rd"
+       ],
+       [
+        "10",
+        "4th"
+       ],
+       [
+        "11",
+        "2nd"
+       ],
+       [
+        "12",
+        "1st"
+       ]
+      ]
+     }
+    },
+    {
+     "ul": [
+      "Draft picks can be traded, up to 3 drafts ahead, including conditional picks. Trades can include picks, players and FAAB."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scoring",
+   "t": "Scoring",
+   "sub": "Keep score in Sleeper",
+   "blocks": [
+    {
+     "ul": [
+      "Scoring is set in Sleeper.",
+      "Scoring can only change between the Super Bowl and the rookie draft. Most changes go to a league vote, and small fixes can be pushed by the commissioner."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rosters",
+   "t": "Rosters",
+   "sub": "Who's on the floor",
+   "blocks": [
+    {
+     "p": "**Roster size.** During the season each team has 25 roster spots (9 starters and 16 bench), plus 4 IR spots and 5 taxi spots that don't count toward the 25. In the offseason the roster expands to 40 and is cut back to 25 before the season (see League Calendar)."
+    },
+    {
+     "p": "**Starting lineup.** 9 starters: 1 QB, 2 RB, 2 WR, 1 TE, 2 Flex (RB/WR/TE) and 1 DEF. Kickers were removed in 2024."
+    },
+    {
+     "p": "**Setting lineups.**"
+    },
+    {
+     "ul": [
+      "Every manager must start a competitive lineup every week.",
+      "A manager who keeps starting players on bye, or misses two lineups in total, can be removed by the commissioner with no refund.",
+      "Not setting a lineup gets one warning. After that, or if it was on purpose, the fine is $200 FAAB. If the team has less than $200 FAAB, the rest comes out of next year's regular season FAAB."
+     ]
+    },
+    {
+     "p": "**IR.**"
+    },
+    {
+     "ul": [
+      "IR spots are for players on the NFL's injured reserve or suspended.",
+      "A player listed only as OUT can't go on IR."
+     ]
+    },
+    {
+     "p": "**Taxi squad.**",
+     "taxi": true
+    },
+    {
+     "ol": [
+      "Each team has 5 taxi spots.",
+      "Only rookies can be added to the taxi squad, and only up to the taxi deadline (the Wednesday after preseason game 3).",
+      "A player can stay on the taxi squad for 2 seasons total: his rookie season and the season after. By the taxi deadline of his third season he must be promoted or dropped.",
+      "The 2 seasons count from the player's rookie year, not from when a team got him. A traded taxi player keeps his count.",
+      "Taxi players can be promoted to the active roster at any time. Once promoted, they can't go back to the taxi squad.",
+      "A taxi spot that's empty after the deadline stays empty for the rest of the season."
+     ]
+    },
+    {
+     "p": "**Roster cut deadlines.** A team that's over the limit after a cut deadline loses $100 FAAB for every 2 days it stays over."
+    }
+   ]
+  },
+  {
+   "id": "trades",
+   "t": "Trades",
+   "sub": "Private dances are encouraged",
+   "blocks": [
+    {
+     "p": "Trading is the best way to improve your team or rebuild, and it's encouraged."
+    },
+    {
+     "ol": [
+      "A trade goes through as soon as it's accepted.",
+      "**Collusion.** The commissioner and co-commissioner review any trade that looks like collusion. If one of them is in the trade, the other one reviews it. If collusion is suspected, the league votes. The teams in the trade don't vote, and it takes 60% of the managers who vote to rule it collusion (6 of 10 in a two-team trade). A trade ruled as collusion is reversed, and the managers involved can be removed from the league.",
+      "Trades can include draft picks up to 3 drafts ahead, conditional picks, players and FAAB.",
+      "A player traded between two teams can't be traded back to the same team for 2 weeks.",
+      "**Forgiveness rule.** If a manager accepts a trade or drops a player by mistake and tells the commissioner within 5 minutes, it's reversed, no questions asked. After 5 minutes, it stands."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "waivers",
+   "t": "Waivers and FAAB",
+   "sub": "Bidding at the bar",
+   "blocks": [
+    {
+     "ul": [
+      "**Regular season:** each team gets a $1,000 FAAB budget. The highest bid wins. Ties go by waiver order, and the last manager to win a claim drops to 12th priority.",
+      "**Offseason:** each team gets a separate $1,000 FAAB budget, and the highest bid wins.",
+      "Players dropped between midnight Wednesday (when bids first run) and Sunday at noon are locked for 24 hours and go through waivers."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "punishment",
+   "t": "Punishment",
+   "sub": "Last place pays",
+   "blocks": [
+    {
+     "ul": [
+      "Last place gets a punishment.",
+      "Before each regular season, the commissioner collects punishment ideas from every manager, and the punishment is decided before the season starts.",
+      "The punishment must be done before the next season starts. A long-term punishment is worn or shown off until the next season's playoffs."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "enforcement",
+   "t": "Enforcement",
+   "sub": "Take it up with the manager",
+   "blocks": [
+    {
+     "ul": [
+      "Any manager who thinks a rule is being broken should bring it to the commissioner, who looks into it and makes a ruling.",
+      "A manager who disagrees with a ruling can bring it to the whole league in the chat. What the league decides there can be voted in as an amendment.",
+      "A vote of 10 of 12 managers can replace the commissioner with another manager."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discipline",
+   "t": "Discipline",
+   "sub": "Three strikes and you're bounced",
+   "blocks": [
+    {
+     "ol": [
+      "First violation: a warning.",
+      "Second violation: $200 FAAB taken away.",
+      "Third violation: removal from the league with no refund."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "amendments",
+   "t": "Amendments",
+   "sub": "How the house rules change",
+   "blocks": [
+    {
+     "ol": [
+      "Amendments are never retroactive.",
+      "In the offseason, an amendment is added or removed by a 2/3 league vote (8 of 12).",
+      "During the season, a rule can change right away only if it doesn't affect rosters or scoring (for example, offseason bidding or draft size).",
+      "A change proposed during the season that affects rosters or scoring takes effect after the championship game.",
+      "Every amendment, passed or failed, is reviewed at the next offseason meeting."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "t": "Record of Amendments",
+   "sub": "Every change, newest first",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Date",
+       "Change"
+      ],
+      "rows": [
+       [
+        "12-27-26",
+        "Constitution rewritten and cleaned up; trade deadline confirmed at week 13"
+       ],
+       [
+        "12-27-26",
+        "Round 1 draft order set by final finish; linear draft starting 2026, rounds 2 to 5 by pairs of finish"
+       ],
+       [
+        "12-27-26",
+        "Taxi: 5 spots, rookies only, 2 seasons total"
+       ],
+       [
+        "12-27-26",
+        "Roster cuts by the Wednesday after preseason games 1, 2 and 3"
+       ],
+       [
+        "12-27-26",
+        "Lineup fine set at $200 FAAB"
+       ],
+       [
+        "12-27-26",
+        "Collusion vote: teams in the trade sit out, 60% of the rest needed"
+       ],
+       [
+        "12-27-26",
+        "Commissioner and co-commissioner rule on anything not covered"
+       ],
+       [
+        "12-27-26",
+        "Buy-in and payouts posted by the commissioner before each season; week 14 pays two weekly payouts"
+       ],
+       [
+        "4/2024",
+        "Weekly payouts set before each season ($20 weekly)"
+       ],
+       [
+        "4/2024",
+        "Buy-in raised to $50"
+       ],
+       [
+        "5-23-23",
+        "Buy-in raised to $30"
+       ],
+       [
+        "5-23-23",
+        "Kickers removed starting 2024"
+       ],
+       [
+        "5-23-23",
+        "Slow draft"
+       ],
+       [
+        "6-30-22",
+        "Suspended players can go on IR"
+       ],
+       [
+        "6-9-21",
+        "Taxi increased to 5"
+       ],
+       [
+        "6-9-21",
+        "Punishment rule added"
+       ],
+       [
+        "6-9-21",
+        "Draft time increased to 3 minutes"
+       ],
+       [
+        "6-9-21",
+        "Playoffs moved to weeks 15 to 17"
+       ],
+       [
+        "6-9-21",
+        "Trade deadline moved to week 11 (was 10)"
+       ],
+       [
+        "1-7-21",
+        "IR spots kept at 4"
+       ],
+       [
+        "1-7-21",
+        "40-yard bonus added (was TD only)"
+       ],
+       [
+        "1-7-21",
+        "Trade deadline moved to week 13"
+       ],
+       [
+        "2021",
+        "2020 COVID rules changed back"
+       ],
+       [
+        "2020",
+        "4 IR spots because of COVID-19; taxi deadline and roster cut exceptions because there were no preseason games"
+       ],
+       [
+        "2020",
+        "Buy-in $20 (also 2019)"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "preamble": "We the Gentlemen of the League, in order to form a more competitive league, establish fair trades, insure honest lineups, provide for the common trash talk, promote the general welfare of our rosters, and secure the trophy for ourselves and our dynasties, do ordain and establish this Constitution for The League of Ordinary Gentlemen.",
+ "keepers": [
+  [
+   "Tyler Allen",
+   "Commissioner"
+  ],
+  [
+   "Charlie Jones",
+   "Co-Commissioner"
+  ]
+ ],
+ "vow": "Unlike the US Constitution, this one will be upheld and honored by the people in power."
+}
