@@ -274,13 +274,13 @@
      }
     },
     {
-     "p": "**Starting in 2027,** the draft is linear. Round 1 follows the table above. Rounds 2 to 5 all use the order below, which goes by pairs of finish, worst pair first. Inside each pair, the team that picked earlier in round 1 picks first."
+     "p": "**Starting in 2026,** the draft is linear. Round 1 follows the table above. Rounds 2 to 5 all use the order below, which goes by pairs of finish, worst pair first. Inside each pair, the team that picked earlier in round 1 picks first."
     },
     {
      "table": {
       "head": [
        "Pick",
-       "Rounds 2 to 5 (from 2027)"
+       "Rounds 2 to 5 (from 2026)"
       ],
       "rows": [
        [
@@ -336,12 +336,8 @@
     },
     {
      "ul": [
-      "**2026 draft:** a snake, with round 1 from the first table.",
       "Draft picks can be traded, up to 3 drafts ahead, including conditional picks. Trades can include picks, players and FAAB."
      ]
-    },
-    {
-     "pending": "Whether the 2026 draft stays a snake."
     }
    ]
   },
@@ -516,7 +512,7 @@
        ],
        [
         "12-27-26",
-        "Round 1 draft order set by final finish; linear draft starting 2027, rounds 2 to 5 by pairs of finish"
+        "Round 1 draft order set by final finish; linear draft starting 2026, rounds 2 to 5 by pairs of finish"
        ],
        [
         "12-27-26",
