@@ -452,6 +452,24 @@ tr.file>td{background:var(--deep)!important;padding:0}
 @media (max-width:560px){.wall,.mill{grid-template-columns:1fr}.sec-head h2{font-size:26px}}
 </style>
 
+<style id="rules">
+/* House Rules: the league constitution, from rules.json */
+.rl-jump{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 4px}
+.rl-jump button{font:800 11px/1 var(--body);letter-spacing:1.5px;text-transform:uppercase;color:var(--soft);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:8px 12px;cursor:pointer}
+.rl-jump button:hover,.rl-jump button:focus-visible{color:var(--fg);border-color:var(--ink-line)}
+.rl{max-width:72ch;margin:0 auto;color:var(--soft);font-size:16px}
+.rl p{margin:0 0 14px}
+.rl ul,.rl ol{margin:0 0 16px;padding-left:22px}
+.rl li{margin:0 0 8px}
+.rl li::marker{color:var(--gold);font-weight:700}
+.rl b{color:var(--fg)}
+.rl table.t{margin:4px 0 18px}
+.rl table.t td{white-space:normal}
+.rl-pend{margin:0 0 18px;padding:12px 14px;border:1px dashed var(--red);border-radius:10px;background:var(--ember);color:var(--fg);font-size:15px}
+.rl-pend b{display:block;margin-bottom:4px;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--red)}
+.rl-link{display:inline-block;margin:0 0 14px;font-weight:800;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--red);text-decoration:none}
+.rl-link:hover{text-decoration:underline}
+</style>
 <style id="playoffs">
 /* VIP Room (brackets, title odds), Bounced, Back Room games, sponsors, bottom tab bar */
 body{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
@@ -662,6 +680,7 @@ h1,h3,.hl{overflow-wrap:anywhere}
   <section class="page" id="p-rip" hidden></section>
   <section class="page" id="p-dynasty" hidden></section>
   <section class="page" id="p-deals" hidden></section>
+  <section class="page" id="p-rules" hidden></section>
   <section class="page" id="p-bracket" hidden></section>
   <section class="page" id="p-where" hidden></section>
   <section class="page" id="p-games" hidden></section>
@@ -871,6 +890,27 @@ h1,h3,.hl{overflow-wrap:anywhere}
     if(Y.taxi&&Y.taxi.length) h+='<div class="sec">'+head("Taxi Squad Watch",Y.taxiNote)+'<div class="grid">'+Y.taxi.map(function(x){return '<div class="item"><div class="kicker">'+esc(x.tag)+'</div><h3>'+esc(x.p)+'</h3><p>'+esc(x.t)+'</p></div>';}).join("")+'</div></div>';
     return h;
   }
+  /* ---------- House Rules: the constitution lives in rules.json ---------- */
+  var RL=null;
+  function rlText(t){return esc(t).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>");}
+  function rulesPage(){
+    if(!RL){fetch("rules.json",{cache:"no-store"}).then(function(r){if(!r.ok) throw 0;return r.json();}).then(function(j){RL=j;}).catch(function(){RL={err:1};}).then(function(){var el=document.getElementById("p-rules");if(el&&!el.hidden){el.innerHTML=rulesPage();lightSigns(el);}});
+      return '<div class="sec"><div class="kicker">The League Office</div><h1>House Rules</h1><p class="dek">Pulling the rule book…</p></div>';}
+    if(RL.err) return '<div class="sec"><div class="kicker">The League Office</div><h1>House Rules</h1><p class="dek">Couldn\'t load the rule book. Refresh the page to try again.</p></div>';
+    var taxi=document.getElementById("p-taxi");
+    var h='<div class="sec"><div class="kicker">'+esc(RL.kicker)+'</div><h1>'+esc(RL.title)+'</h1><p class="dek">'+esc(RL.dek)+'</p><div class="rl-jump">'+RL.sections.map(function(x){return '<button type="button" data-rl="'+esc(x.id)+'">'+esc(x.t)+'</button>';}).join("")+'</div><p class="disclaim">'+esc(RL.updated)+'. '+esc(RL.note)+'</p></div>';
+    RL.sections.forEach(function(x){
+      h+='<div class="sec" id="rl-'+esc(x.id)+'">'+head(x.t,x.sub)+'<div class="rl">'+x.blocks.map(function(b){
+        if(b.ul) return '<ul>'+b.ul.map(function(i){return '<li>'+rlText(i)+'</li>';}).join("")+'</ul>';
+        if(b.ol) return '<ol>'+b.ol.map(function(i){return '<li>'+rlText(i)+'</li>';}).join("")+'</ol>';
+        if(b.table) return '<div class="scroll"><table class="t"><thead><tr>'+b.table.head.map(function(c){return '<th>'+esc(c)+'</th>';}).join("")+'</tr></thead><tbody>'+b.table.rows.map(function(r){return '<tr>'+r.map(function(c){return '<td>'+esc(c)+'</td>';}).join("")+'</tr>';}).join("")+'</tbody></table></div>';
+        if(b.pending) return '<div class="rl-pend"><b>Still being decided</b>'+rlText(b.pending)+'</div>';
+        /* The Taxi Stand link shows only once that page is on the site */
+        if(b.taxi) return '<p>'+rlText(b.p)+'</p>'+(taxi?'<a class="rl-link" href="#taxi">See every taxi squad at The Taxi Stand →</a>':'');
+        return '<p>'+rlText(b.p)+'</p>';}).join("")+'</div></div>';});
+    return h;
+  }
+  document.addEventListener("click",function(e){var b=e.target.closest("[data-rl]");if(!b) return;var t=document.getElementById("rl-"+b.dataset.rl);if(t) t.scrollIntoView({behavior:"smooth",block:"start"});});
   /* ---------- playoff edition ---------- */
   var RID={Bill_Buttlicker:1,Marco_Polo:2,G8rDuc:3,Buccaneer51:4,superdog91:5,MakeItRains:6,TotesMagoat:7,RobMeyers:8,BeatULikeABoss:9,RedDevil904:10,BertDirty:11,ChuckJ10:12};
   var PO={scores:{},where:[]}, LIVE={scores:{},wb:null,lb:null,week:0};
@@ -951,7 +991,7 @@ h1,h3,.hl{overflow-wrap:anywhere}
       LIVE.wb=a[1];LIVE.lb=a[2];
       [15,16,17].forEach(function(w,i){if(a[3+i]){var o={};a[3+i].forEach(function(m){o[m.roster_id]=m.points;});var any=a[3+i].some(function(m){return m.points>0;});if(any) LIVE.scores[w]=o;}});
       route(true);});}
-  var pages=["games","bracket","where","home","recap","rankings","teams","team","rumors","trades","history","lines","story","opinion","col","payouts","hof","commish","rip","dynasty","deals"];
+  var pages=["games","bracket","where","home","recap","rankings","teams","team","rumors","trades","history","lines","story","opinion","col","payouts","hof","commish","rip","dynasty","deals","rules"];
   function route(keep){
     if(!D) return; keep=keep===true;
     var h=(location.hash||"#home").slice(1), view=h, arg=null;
@@ -967,7 +1007,7 @@ h1,h3,.hl{overflow-wrap:anywhere}
     if(view==="rumors") view="opinion";
     if(view==="trades"||view==="lines"||view==="commish") view="home";
     if(pages.indexOf(view)<0) view="home";
-    var html={games:function(){return window.FPGames?FPGames.page(arg):home();},bracket:bracketPage,where:function(){return wherePage(arg);},home:home,recap:recap,rankings:rankings,teams:teams,team:function(){return team(arg);},rumors:rumors,trades:trades,history:history,lines:home,story:function(){return story(arg);},opinion:opinion,col:function(){return column(arg);},payouts:payouts,hof:hof,commish:home,rip:ring,dynasty:dynasty,deals:deals}[view]();
+    var html={games:function(){return window.FPGames?FPGames.page(arg):home();},bracket:bracketPage,where:function(){return wherePage(arg);},home:home,recap:recap,rankings:rankings,teams:teams,team:function(){return team(arg);},rumors:rumors,trades:trades,history:history,lines:home,story:function(){return story(arg);},opinion:opinion,col:function(){return column(arg);},payouts:payouts,hof:hof,commish:home,rip:ring,dynasty:dynasty,deals:deals,rules:rulesPage}[view]();
     pages.forEach(function(p){var el=document.getElementById("p-"+p);el.hidden=(p!==view);if(p===view){ el.innerHTML=html; try{ mark(el); }catch(e){} lightSigns(el); if(window.FPAds) FPAds.place(el,view,keep); }});
     if(window.FPGames){if(view==="games"){if(arg) FPGames.start(arg);else FPGames.rec();}else FPGames.stop();}
     if(!keep) window.scrollTo(0,0);
@@ -1050,7 +1090,8 @@ h1,h3,.hl{overflow-wrap:anywhere}
     <li><a href="#deals"><b>Private Dances</b><small>Trade history</small></a></li>
     <li><a href="#dynasty"><b>Fresh Talent</b><small>Picks, windows, taxi</small></a></li>
     <li><a href="#hof"><b>Legends' Lounge</b><small>Hall of Fame and history</small></a></li>
-    <li class="wide"><a href="#rip"><b>Last Call</b><small>R.I.P., former members</small></a></li>
+    <li><a href="#rules"><b>House Rules</b><small>The league constitution</small></a></li>
+    <li><a href="#rip"><b>Last Call</b><small>R.I.P., former members</small></a></li>
   </ul>
 </div>
 <script>
